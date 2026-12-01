@@ -5,12 +5,12 @@ import { db } from "@/lib/db/client";
 import { abroadEnquiries } from "@/lib/db/schema";
 import { getRequestLocation } from "@/lib/geo";
 
-export const ALLOWED_ABROAD_COURSES = [
+const ALLOWED_ABROAD_COURSES = [
   "Diploma - Advance Diploma in Industrial Safety",
   "B.Sc. - Honors (Fire and Industrial Safety)",
 ] as const;
 
-export const abroadEnquirySchema = z.object({
+const abroadEnquirySchema = z.object({
   name: z
     .string()
     .trim()
@@ -36,8 +36,8 @@ export const abroadEnquirySchema = z.object({
   state: z
     .string()
     .trim()
-    .min(2, "Enter your state or province")
-    .max(100, "Keep state name under 100 characters"),
+    .max(100, "Keep state name under 100 characters")
+    .default(""),
   city: z
     .string()
     .trim()
@@ -47,8 +47,6 @@ export const abroadEnquirySchema = z.object({
     error: "Select one of the two sanctioned courses",
   }),
 });
-
-export type AbroadEnquiryValues = z.infer<typeof abroadEnquirySchema>;
 
 const SII_PORTAL_URL = "https://studyinindia.gov.in/Courses/ViewCoursesDetails";
 
@@ -97,6 +95,7 @@ export async function POST(request: NextRequest) {
         ALTER TABLE nifs.abroad_enquiries ADD COLUMN IF NOT EXISTS country TEXT DEFAULT '';
         ALTER TABLE nifs.abroad_enquiries ADD COLUMN IF NOT EXISTS state TEXT DEFAULT '';
         ALTER TABLE nifs.abroad_enquiries ADD COLUMN IF NOT EXISTS city TEXT DEFAULT '';
+        ALTER TABLE nifs.abroad_enquiries ADD COLUMN IF NOT EXISTS location TEXT DEFAULT '';
       `);
 
       await db.insert(abroadEnquiries).values({
@@ -111,6 +110,10 @@ export async function POST(request: NextRequest) {
       });
     } catch (fallbackErr) {
       console.error("[abroad-enquiry] Failed to persist to database:", fallbackErr || err);
+      return NextResponse.json(
+        { error: "We couldn’t save your enquiry. Please try again in a moment." },
+        { status: 503 },
+      );
     }
   }
 

@@ -243,7 +243,7 @@ export default function AbroadStudentsPage() {
               </span>
               <h4 className="mt-4 font-semibold text-sm">Register Profile</h4>
               <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                Enter your name, international contact number, email, country, and state in the form above.
+                Select your course and enter your name, country, international phone number, and email in the form above.
               </p>
             </div>
             <div className="rounded-2xl border border-border bg-card p-6 shadow-xs">
