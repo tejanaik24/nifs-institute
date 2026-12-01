@@ -4,6 +4,7 @@ import { z } from "zod";
 import { db } from "@/lib/db/client";
 import { abroadEnquiries } from "@/lib/db/schema";
 import { getRequestLocation } from "@/lib/geo";
+import { isAbroadCountryCode, isTestEnquiryEmail, normalizeInternationalPhone } from "@/lib/abroad-enquiry-validation";
 
 const ALLOWED_ABROAD_COURSES = [
   "Diploma - Advance Diploma in Industrial Safety",
@@ -11,6 +12,7 @@ const ALLOWED_ABROAD_COURSES = [
 ] as const;
 
 const abroadEnquirySchema = z.object({
+  website: z.literal("").optional(),
   name: z
     .string()
     .trim()
@@ -21,18 +23,18 @@ const abroadEnquirySchema = z.object({
     .trim()
     .min(7, "Enter a valid international contact number")
     .max(35, "Contact number is too long")
-    .regex(/^[+\d\s().-]+$/, "Enter a valid contact number with country code"),
+    .refine((value) => normalizeInternationalPhone(value) !== null, "Enter your phone with the international country code"),
   email: z
     .string()
     .trim()
     .toLowerCase()
     .max(200, "Email is too long")
-    .pipe(z.email("Enter a valid email address")),
+    .pipe(z.email("Enter a valid email address"))
+    .refine((email) => !isTestEnquiryEmail(email), "Enter your personal or work email address"),
   country: z
     .string()
     .trim()
-    .min(2, "Enter your country of residence")
-    .max(100, "Keep country name under 100 characters"),
+    .refine(isAbroadCountryCode, "Select your current country of residence outside India"),
   state: z
     .string()
     .trim()
