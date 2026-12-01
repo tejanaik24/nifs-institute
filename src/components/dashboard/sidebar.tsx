@@ -10,6 +10,7 @@ import {
   Building2,
   ExternalLink,
   FileText,
+  Globe,
   GraduationCap,
   Home,
   Inbox,
@@ -28,6 +29,7 @@ import { useEffect, useState } from "react";
 const STAFF_NAV_ITEMS = [
   { href: "/dashboard", label: "Dashboard Home", icon: LayoutDashboard },
   { href: "/dashboard/enquiries", label: "Callbacks & Leads", icon: PhoneCall },
+  { href: "/dashboard/abroad-students", label: "Abroad Students", icon: Globe },
   { href: "/dashboard/free-course-leads", label: "Free Course Leads", icon: BookOpen },
   { href: "/dashboard/center-applications", label: "Center Proposals", icon: Building2 },
   { href: "/dashboard/course-exams", label: "Course Certificates", icon: GraduationCap },
