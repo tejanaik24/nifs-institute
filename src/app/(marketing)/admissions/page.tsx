@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/sections/page-hero";
 import { EnquiryForm } from "@/components/sections/enquiry-form";
 
@@ -45,6 +46,12 @@ export default function AdmissionsPage() {
 
         <div className="order-1 lg:order-2">
           <h2 className="font-display text-2xl italic">Enquire Now</h2>
+          <Link
+            href="/courses/abroad-students/"
+            className="mt-4 inline-flex rounded-md bg-primary px-4 py-2 font-semibold text-primary-foreground hover:bg-primary/90"
+          >
+            International Students
+          </Link>
           <div className="mt-6">
             <EnquiryForm />
           </div>

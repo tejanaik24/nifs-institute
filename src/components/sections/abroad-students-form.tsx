@@ -31,8 +31,6 @@ export function AbroadStudentsForm() {
   const [contactNo, setContactNo] = useState("");
   const [email, setEmail] = useState("");
   const [country, setCountry] = useState("");
-  const [state, setState] = useState("");
-  const [city, setCity] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "redirecting" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
 
@@ -56,10 +54,6 @@ export function AbroadStudentsForm() {
       setErrorMessage("Please enter your country of residence.");
       return;
     }
-    if (!state.trim() || state.trim().length < 2) {
-      setErrorMessage("Please enter your state or province.");
-      return;
-    }
     if (!selectedCourse) {
       setErrorMessage("Please select one of the two programs.");
       return;
@@ -76,8 +70,6 @@ export function AbroadStudentsForm() {
           contactNo: contactNo.trim(),
           email: email.trim(),
           country: country.trim(),
-          state: state.trim(),
-          city: city.trim(),
           course: selectedCourse,
         }),
       });
@@ -200,12 +192,12 @@ export function AbroadStudentsForm() {
             </div>
           </div>
 
-          {/* Form Fields Grid: Name, Contact No, Mail ID, Country, State, City */}
+          {/* Form Fields Grid: Name, Phone, Email, Country */}
           <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
             {/* Full Name */}
             <div>
               <label htmlFor="abroad-name" className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Full Name (As in Passport / Official ID) <span className="text-primary">*</span>
+                Full Name <span className="text-primary">*</span>
               </label>
               <input
                 id="abroad-name"
@@ -240,7 +232,7 @@ export function AbroadStudentsForm() {
             {/* Email Address */}
             <div>
               <label htmlFor="abroad-email" className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Mail ID / Email Address <span className="text-primary">*</span>
+                Email Address <span className="text-primary">*</span>
               </label>
               <input
                 id="abroad-email"
@@ -269,36 +261,6 @@ export function AbroadStudentsForm() {
               />
             </div>
 
-            {/* State / Province */}
-            <div>
-              <label htmlFor="abroad-state" className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                State / Province <span className="text-primary">*</span>
-              </label>
-              <input
-                id="abroad-state"
-                type="text"
-                required
-                value={state}
-                onChange={(e) => setState(e.target.value)}
-                placeholder="e.g. Dubai, Riyadh Province, Bagmati, California, England"
-                className="mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-base sm:text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-colors"
-              />
-            </div>
-
-            {/* City / Town */}
-            <div>
-              <label htmlFor="abroad-city" className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                City / Town <span className="text-xs font-normal text-muted-foreground">(Optional)</span>
-              </label>
-              <input
-                id="abroad-city"
-                type="text"
-                value={city}
-                onChange={(e) => setCity(e.target.value)}
-                placeholder="e.g. Deira, Kathmandu, London, Nairobi"
-                className="mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-base sm:text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-colors"
-              />
-            </div>
           </div>
 
           {/* Error Message */}

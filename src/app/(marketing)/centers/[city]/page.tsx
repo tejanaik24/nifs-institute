@@ -673,7 +673,7 @@ export default async function DynamicCenterPage({
         <div className="border-b border-border bg-card">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-4 px-6 py-6 sm:flex-row lg:px-10">
             <a
-              href={`https://wa.me/918374340999?text=${encodeURIComponent(`Hi NIFS, I am looking for Fire & Safety courses in ${cityName}. Please provide fee and batch details.`)}`}
+              href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I am looking for Fire & Safety courses in ${cityName}. Please provide fee and batch details.`)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] px-6 py-2.5 text-sm font-bold text-white shadow-md transition-all"
@@ -795,7 +795,7 @@ export default async function DynamicCenterPage({
               </div>
               <div className="pt-2">
                 <a
-                  href={`https://wa.me/918374340999?text=${encodeURIComponent(`Hi NIFS, I want to visit the ${cityName} center or enroll for safety courses.`)}`}
+                  href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I want to visit the ${cityName} center or enroll for safety courses.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] px-6 py-3 text-sm font-bold text-white transition-all"

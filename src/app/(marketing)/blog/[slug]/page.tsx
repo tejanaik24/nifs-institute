@@ -299,7 +299,7 @@ export default async function BlogPostPage({
                   Apply Now →
                 </Link>
                 <a
-                  href="https://wa.me/918374340999"
+                  href="https://wa.me/917093058594"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-xs font-bold uppercase tracking-wider text-white shadow-lg transition-transform hover:scale-105"

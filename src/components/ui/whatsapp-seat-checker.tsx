@@ -34,7 +34,7 @@ export default function WhatsAppSeatChecker({
     ? `Hi NIFS, I want to check Acharya Nagarjuna University (ANU) degree seat availability, fee structure, and eligibility for ${courseName} at the ${selectedCenter} center.`
     : `Hi NIFS, I want to check admission seat availability, syllabus, and fee structure for ${courseName} at the ${selectedCenter} center.`;
 
-  const waUrl = `https://wa.me/918374340999?text=${encodeURIComponent(message)}`;
+  const waUrl = `https://wa.me/917093058594?text=${encodeURIComponent(message)}`;
 
   return (
     <div className="rounded-2xl border-2 border-[#25D366]/40 bg-[#25D366]/5 p-6 sm:p-8 shadow-sm">

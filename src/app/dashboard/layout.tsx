@@ -1,6 +1,9 @@
 import { Sidebar } from "@/components/dashboard/sidebar";
 import { getSession } from "@/lib/auth/session";
 
+// Dashboard pages read authenticated data at request time.
+export const dynamic = "force-dynamic";
+
 export default async function DashboardLayout({
   children,
 }: {

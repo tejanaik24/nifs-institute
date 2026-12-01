@@ -32,7 +32,7 @@ import { useState } from "react";
 const LOCAL_PHONE = "+91-8881-099-904";
 const LOCAL_TEL = "tel:+918881099904";
 const WHATSAPP_URL =
-  "https://wa.me/918374340999?text=" +
+  "https://wa.me/917093058594?text=" +
   encodeURIComponent(
     "Hi NIFS, I am interested in Fire and Safety courses at the Kanpur center. Please share fee structure and batch details.",
   );

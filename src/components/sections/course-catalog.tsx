@@ -75,7 +75,7 @@ export function CourseCatalog() {
                             <span>Call +91 8374 340 999</span>
                           </a>
                           <a
-                            href={`https://wa.me/918374340999?text=${encodeURIComponent(
+                            href={`https://wa.me/917093058594?text=${encodeURIComponent(
                               `Hi NIFS, I am confused about choosing between courses. I want guidance regarding ${course.name}.`,
                             )}`}
                             target="_blank"

@@ -505,7 +505,7 @@ export default function SafetyOfficerCourseAfter12thPage() {
             </p>
             <div className="pt-4 flex flex-wrap items-center gap-4">
               <a
-                href="https://wa.me/918374340999?text=Hi%20NIFS%2C%20I%20passed%2012th%20and%20want%20to%20know%20about%20Safety%20Officer%20course%20admissions%20and%20fees."
+                href="https://wa.me/917093058594?text=Hi%20NIFS%2C%20I%20passed%2012th%20and%20want%20to%20know%20about%20Safety%20Officer%20course%20admissions%20and%20fees."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#25D366]/30 transition-all"

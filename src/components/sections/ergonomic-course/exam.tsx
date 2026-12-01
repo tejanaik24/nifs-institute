@@ -101,7 +101,7 @@ export function ExamPanel({ token, state, onState }: { token: string; state: Cou
             </p>
             <div className="mt-3 flex flex-wrap items-center gap-3">
               <a
-                href="https://wa.me/918374340999?text=Hello%20NIFS%2C%20I%20have%20completed%20the%20Ergonomic%20Safety%20evaluation%20and%20want%20to%20apply%20for%20the%20Advance%20Diploma%20(ADIS)%20/%20B.Sc.%20Degree."
+                href="https://wa.me/917093058594?text=Hello%20NIFS%2C%20I%20have%20completed%20the%20Ergonomic%20Safety%20evaluation%20and%20want%20to%20apply%20for%20the%20Advance%20Diploma%20(ADIS)%20/%20B.Sc.%20Degree."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 bg-[#25D366] hover:bg-[#20ba59] text-black text-xs font-bold px-3.5 py-1.5 rounded transition-all shadow-sm"

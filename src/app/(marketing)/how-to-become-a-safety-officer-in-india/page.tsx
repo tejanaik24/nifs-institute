@@ -605,7 +605,7 @@ export default function HowToBecomeSafetyOfficerPage() {
             {/* CTAs */}
             <div className="pt-6 flex flex-wrap items-center gap-4">
               <a
-                href="https://wa.me/918374340999?text=Hi%20NIFS%2C%20I%20read%20the%20Safety%20Officer%20career%20guide%20and%20want%20counseling%20on%20how%20to%20enroll."
+                href="https://wa.me/917093058594?text=Hi%20NIFS%2C%20I%20read%20the%20Safety%20Officer%20career%20guide%20and%20want%20counseling%20on%20how%20to%20enroll."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#25D366]/30 transition-all"

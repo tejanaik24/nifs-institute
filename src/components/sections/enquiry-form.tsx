@@ -55,7 +55,7 @@ export function EnquiryForm() {
   const [fastTrackCenter, setFastTrackCenter] = useState(ADMISSION_CENTERS[0]);
 
   const fastTrackMsg = `Hi NIFS, I want to check admission eligibility, fee structure, and seat availability for ${fastTrackCourse} at the ${fastTrackCenter} center.`;
-  const fastTrackWaUrl = `https://wa.me/918374340999?text=${encodeURIComponent(fastTrackMsg)}`;
+  const fastTrackWaUrl = `https://wa.me/917093058594?text=${encodeURIComponent(fastTrackMsg)}`;
 
   const {
     register,

@@ -535,7 +535,7 @@ export default async function JobDetailPage({ params }: Props) {
                   </p>
                   <div className="mt-6 space-y-3">
                     <a
-                      href={`https://wa.me/918374340999?text=${encodeURIComponent(`Hi NIFS, I saw the ${job.companyName} placement drive in ${job.location}. I want to know about course admissions and how to qualify for upcoming campus placement drives.`)}`}
+                      href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I saw the ${job.companyName} placement drive in ${job.location}. I want to know about course admissions and how to qualify for upcoming campus placement drives.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3.5 text-center text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-primary/90"
