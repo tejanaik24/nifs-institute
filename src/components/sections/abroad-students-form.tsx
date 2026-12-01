@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, Globe2, ShieldCheck, Sparkles, Building2, ExternalLink } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { abroadCountries, normalizeInternationalPhone } from "@/lib/abroad-enquiry-validation";
 
 const COURSES = [
   {
@@ -34,15 +35,16 @@ export function AbroadStudentsForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "redirecting" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const website = new FormData(e.currentTarget).get("website");
     setErrorMessage("");
 
     if (!name.trim() || name.trim().length < 2) {
       setErrorMessage("Please enter your full name (at least 2 characters).");
       return;
     }
-    if (!contactNo.trim() || contactNo.trim().length < 7) {
+    if (!normalizeInternationalPhone(contactNo)) {
       setErrorMessage("Please enter a valid international contact number with country code.");
       return;
     }
@@ -66,6 +68,7 @@ export function AbroadStudentsForm() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          website,
           name: name.trim(),
           contactNo: contactNo.trim(),
           email: email.trim(),
@@ -248,19 +251,24 @@ export function AbroadStudentsForm() {
             {/* Country */}
             <div>
               <label htmlFor="abroad-country" className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Country <span className="text-primary">*</span>
+                Current country of residence <span className="text-primary">*</span>
               </label>
-              <input
+              <select
                 id="abroad-country"
-                type="text"
                 required
                 value={country}
                 onChange={(e) => setCountry(e.target.value)}
-                placeholder="e.g. United Arab Emirates, Saudi Arabia, Nepal, UK, USA"
-                className="mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-base sm:text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-colors"
-              />
+                className="mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-base sm:text-sm text-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+              >
+                <option value="">Select your country outside India</option>
+                {abroadCountries.map(({ code, name }) => <option key={code} value={code}>{name}</option>)}
+              </select>
             </div>
 
+          </div>
+
+          <div hidden aria-hidden="true">
+            <label>Website <input name="website" tabIndex={-1} autoComplete="off" /></label>
           </div>
 
           {/* Error Message */}

@@ -1,6 +1,7 @@
 import { desc } from "drizzle-orm";
 import { db } from "@/lib/db/client";
 import { abroadEnquiries } from "@/lib/db/schema";
+import { isTestEnquiryEmail, normalizeInternationalPhone, resolveAbroadCountry } from "@/lib/abroad-enquiry-validation";
 
 const dateFormat = new Intl.DateTimeFormat("en-IN", {
   dateStyle: "medium",
@@ -9,7 +10,7 @@ const dateFormat = new Intl.DateTimeFormat("en-IN", {
 });
 
 export default async function AbroadStudentsPage() {
-  const rows = await db
+  const submissions = await db
     .select({
       id: abroadEnquiries.id,
       name: abroadEnquiries.name,
@@ -25,6 +26,14 @@ export default async function AbroadStudentsPage() {
       console.error("[dashboard/abroad-students] Could not load international enquiries:", error);
       return null;
     });
+
+  const rows = submissions?.flatMap((row) => {
+    const country = resolveAbroadCountry(row.country);
+    const phone = normalizeInternationalPhone(row.phone);
+    return country && phone && !isTestEnquiryEmail(row.email)
+      ? [{ ...row, country, phone }]
+      : [];
+  }) ?? null;
 
   return (
     <section aria-labelledby="international-enquiries">
