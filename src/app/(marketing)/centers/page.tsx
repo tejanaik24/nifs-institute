@@ -29,7 +29,7 @@ export default function CentersPage() {
             Call +91 83743 40999
           </a>
           <a
-            href="https://wa.me/918374340999"
+            href="https://wa.me/917093058594"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full border border-border px-5 py-2.5 text-sm font-semibold"

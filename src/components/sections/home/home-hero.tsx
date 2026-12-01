@@ -394,7 +394,7 @@ export default function HomeHero() {
           {/* Hero CTAs: Primary WhatsApp-First + Secondary Courses */}
           <div className="flex flex-wrap items-center gap-3 pt-2 w-full">
             <a
-              href="https://wa.me/918374340999?text=Hi%20NIFS%2C%20I%20want%20to%20know%20more%20about%20Fire%20%26%20Industrial%20Safety%20courses%2C%20eligibility%20and%20admissions."
+              href="https://wa.me/917093058594?text=Hi%20NIFS%2C%20I%20want%20to%20know%20more%20about%20Fire%20%26%20Industrial%20Safety%20courses%2C%20eligibility%20and%20admissions."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#075E54] hover:bg-[#054239] text-white px-6 py-3.5 text-sm sm:text-base font-bold shadow-lg shadow-[#075E54]/30 hover:scale-[1.03] active:scale-[0.98] transition-all duration-200"

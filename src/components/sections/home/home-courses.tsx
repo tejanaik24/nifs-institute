@@ -84,7 +84,7 @@ const LEN = COURSES.length;
 const MOBILE_AUTOPLAY_MS = 3500;
 
 function waHref(title: string) {
-  return `https://wa.me/918374340999?text=${encodeURIComponent(`Hi, I'm interested in ${title}`)}`;
+  return `https://wa.me/917093058594?text=${encodeURIComponent(`Hi, I'm interested in ${title}`)}`;
 }
 
 function calculateGap(width: number) {

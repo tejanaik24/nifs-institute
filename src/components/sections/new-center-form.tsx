@@ -96,7 +96,7 @@ export function NewCenterForm() {
     const waMsg = encodeURIComponent(
       `Hi NIFS Directorate, I have submitted an application for starting a new NIFS Center in ${v.location} (Ref: ${successData.applicationId}). My name is ${v.name} (${v.phone}). Please review my proposal.`
     );
-    const waUrl = `https://wa.me/918374340999?text=${waMsg}`;
+    const waUrl = `https://wa.me/917093058594?text=${waMsg}`;
 
     return (
       <div className="rounded-3xl border border-emerald-500/40 bg-gradient-to-b from-emerald-950/30 via-slate-900/80 to-slate-950 p-8 sm:p-12 shadow-2xl backdrop-blur-xl">

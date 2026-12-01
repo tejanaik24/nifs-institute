@@ -166,7 +166,7 @@ export default function SafetyOfficerCoursePage() {
                 Apply Now
               </Link>
               <a
-                href="https://wa.me/918374340999?text=I want to know more about Safety Officer courses at NIFS"
+                href="https://wa.me/917093058594?text=I want to know more about Safety Officer courses at NIFS"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-border px-7 py-3.5 text-sm font-medium hover:bg-muted"
@@ -287,7 +287,7 @@ export default function SafetyOfficerCoursePage() {
             .
           </p>
           <a
-            href="https://wa.me/918374340999?text=Please share the fee for the Safety Officer course at NIFS"
+            href="https://wa.me/917093058594?text=Please share the fee for the Safety Officer course at NIFS"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-5 inline-flex items-center gap-2 bg-primary px-6 py-3 text-sm font-medium text-primary-foreground"

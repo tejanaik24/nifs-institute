@@ -476,7 +476,7 @@ export function SiteHeader() {
 
           <div className="mt-8 flex flex-col gap-3">
             <a
-              href="https://wa.me/918374340999?text=Hi%20NIFS%2C%20I%20want%20to%20know%20about%20Fire%20%26%20Industrial%20Safety%20courses."
+              href="https://wa.me/917093058594?text=Hi%20NIFS%2C%20I%20want%20to%20know%20about%20Fire%20%26%20Industrial%20Safety%20courses."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 w-full rounded-full bg-[#075E54] py-3.5 text-center text-sm font-bold uppercase tracking-wider text-white shadow-lg shadow-[#075E54]/30"

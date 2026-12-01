@@ -83,7 +83,7 @@ export function ApplyNewCenterBanner() {
             </a>
 
             <a
-              href="https://wa.me/918374340999?text=Hi%20NIFS%20Directorate%2C%20I%20am%20interested%20in%20applying%20to%20open%20a%20new%20NIFS%20Training%20Center%20in%20my%20city."
+              href="https://wa.me/917093058594?text=Hi%20NIFS%20Directorate%2C%20I%20am%20interested%20in%20applying%20to%20open%20a%20new%20NIFS%20Training%20Center%20in%20my%20city."
               target="_blank"
               rel="noopener noreferrer"
               className="text-center text-xs text-slate-400 hover:text-emerald-300 transition-colors sm:ml-2"

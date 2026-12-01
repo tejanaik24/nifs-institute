@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { MessageCircle, Send } from "lucide-react";
 
-const WA_URL = `https://wa.me/918374340999?text=${encodeURIComponent("Hi NIFS, I am doing the free Ergonomic Safety course (NIFS ES). ")}`;
+const WA_URL = `https://wa.me/917093058594?text=${encodeURIComponent("Hi NIFS, I am doing the free Ergonomic Safety course (NIFS ES). ")}`;
 
 export function SuggestionBox({ token }: { token: string }) {
   const [msg, setMsg] = useState("");

@@ -197,7 +197,7 @@ export default async function CourseDetailPage({
               Transparent Govt-Approved Fee Structure with Flexible Installment / EMI options across all 60+ centers.
             </span>
             <a
-              href={`https://wa.me/918374340999?text=${encodeURIComponent(`Hi NIFS, I want to know the 2026 fee structure, installment plans, and syllabus for ${course.name}.`)}`}
+              href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I want to know the 2026 fee structure, installment plans, and syllabus for ${course.name}.`)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="font-bold text-primary hover:underline inline-flex items-center gap-1 shrink-0"
@@ -477,7 +477,7 @@ export default async function CourseDetailPage({
           {/* Action Bar */}
           <div className="mt-16 flex flex-wrap items-center gap-4 border-t border-border pt-10">
             <a
-              href={`https://wa.me/918374340999?text=${encodeURIComponent(`Hi NIFS, I want to know more about ${course.name}, course fees, eligibility and admissions.`)}`}
+              href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I want to know more about ${course.name}, course fees, eligibility and admissions.`)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2.5 rounded-sm bg-[#25D366] hover:bg-[#20bd5a] px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#25D366]/25 transition-all duration-200"

@@ -269,7 +269,7 @@ export default function AbroadStudentsPage() {
           <div className="mt-10 rounded-2xl border border-primary/20 bg-primary/5 p-5 text-center text-xs text-muted-foreground">
             Need immediate international admission counseling? Contact our dedicated desk via WhatsApp at{" "}
             <a
-              href="https://wa.me/918374340999?text=Hi%20NIFS%2C%20I%20am%20an%20international%20student%20inquiring%20about%20admissions."
+              href="https://wa.me/917093058594?text=Hi%20NIFS%2C%20I%20am%20an%20international%20student%20inquiring%20about%20admissions."
               target="_blank"
               rel="noopener noreferrer"
               className="font-bold text-primary underline hover:text-primary/80 transition-colors"
