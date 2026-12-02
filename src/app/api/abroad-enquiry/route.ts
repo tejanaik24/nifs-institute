@@ -4,6 +4,7 @@ import { z } from "zod";
 import { db } from "@/lib/db/client";
 import { abroadEnquiries } from "@/lib/db/schema";
 import { getRequestLocation } from "@/lib/geo";
+import { queueLeadWhatsApp, wakeVachas } from "@/lib/lead-whatsapp";
 import { isAbroadCountryCode, isTestEnquiryEmail, normalizeInternationalPhone } from "@/lib/abroad-enquiry-validation";
 
 const ALLOWED_ABROAD_COURSES = [
@@ -13,6 +14,7 @@ const ALLOWED_ABROAD_COURSES = [
 
 const abroadEnquirySchema = z.object({
   website: z.literal("").optional(),
+  whatsappOptIn: z.boolean().optional(),
   name: z
     .string()
     .trim()
@@ -61,12 +63,12 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: message }, { status: 400 });
   }
 
-  const { name, contactNo, email, country, state, city, course } = parsed.data;
+  const { name, contactNo, email, country, state, city, course, whatsappOptIn } = parsed.data;
   const edgeGeo = getRequestLocation(request);
   const locationCombined = [city, state, country].filter(Boolean).join(", ");
 
-  try {
-    await db.insert(abroadEnquiries).values({
+  const save = () => db.transaction(async (tx) => {
+    const [lead] = await tx.insert(abroadEnquiries).values({
       name,
       phone: contactNo,
       email,
@@ -75,7 +77,14 @@ export async function POST(request: NextRequest) {
       city: city || edgeGeo.city || "",
       location: locationCombined,
       course,
+    }).returning({ id: abroadEnquiries.id });
+    await queueLeadWhatsApp(tx, {
+      source: "international", sourceId: lead.id, phone: contactNo, name, course, optedIn: whatsappOptIn,
     });
+  });
+
+  try {
+    await save();
   } catch (err: unknown) {
     try {
       await db.execute(sql`
@@ -100,16 +109,7 @@ export async function POST(request: NextRequest) {
         ALTER TABLE nifs.abroad_enquiries ADD COLUMN IF NOT EXISTS location TEXT DEFAULT '';
       `);
 
-      await db.insert(abroadEnquiries).values({
-        name,
-        phone: contactNo,
-        email,
-        country,
-        state,
-        city: city || edgeGeo.city || "",
-        location: locationCombined,
-        course,
-      });
+      await save();
     } catch (fallbackErr) {
       console.error("[abroad-enquiry] Failed to persist to database:", fallbackErr || err);
       return NextResponse.json(
@@ -119,6 +119,7 @@ export async function POST(request: NextRequest) {
     }
   }
 
+  wakeVachas(whatsappOptIn);
   return NextResponse.json({
     ok: true,
     redirectUrl: SII_PORTAL_URL,

@@ -85,6 +85,19 @@ export const enquiries = pgTable("enquiries", {
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
+export const leadWhatsApp = pgTable("lead_whatsapp", {
+  id: serial("id").primaryKey(),
+  source: text("source").notNull(),
+  sourceId: integer("source_id").notNull(),
+  phone: text("phone").notNull(),
+  name: text("name").notNull(),
+  course: text("course").notNull(),
+  optedInAt: timestamp("opted_in_at", { withTimezone: true }).notNull().defaultNow(),
+  state: text("state").notNull().default("pending"),
+  attemptedAt: timestamp("attempted_at", { withTimezone: true }),
+  messageId: text("message_id"),
+});
+
 // Logged by /api/track/whatsapp-click — every wa.me link on the site is
 // wired through WhatsAppClickTracker (see
 // src/components/analytics/whatsapp-click-tracker.tsx), so this counts

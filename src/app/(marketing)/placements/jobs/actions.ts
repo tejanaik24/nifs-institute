@@ -3,6 +3,7 @@
 import { createJobApplication, getJobApplicationsByPhone, getJobById } from "@/lib/db/jobs";
 import { uploadApplicantResume } from "@/lib/storage/images";
 import { normalizePhone } from "@/lib/phone";
+import { leadWhatsAppPhone, wakeVachas } from "@/lib/lead-whatsapp";
 
 const DUPLICATE_WINDOW_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 const RATE_LIMIT_WINDOW_MS = 60 * 1000; // 1 minute
@@ -41,6 +42,10 @@ export async function submitApplicationAction(formData: FormData): Promise<{ err
     }
 
     const phone = applicantPhone.slice(-10);
+    const whatsappOptIn = formData.get("whatsappOptIn") === "on";
+    if (whatsappOptIn && !leadWhatsAppPhone(phone)) {
+      return { error: "Enter a valid WhatsApp mobile number." };
+    }
 
     const recent = await getJobApplicationsByPhone(
       jobId,
@@ -78,7 +83,9 @@ export async function submitApplicationAction(formData: FormData): Promise<{ err
       applicantName,
       applicantPhone: phone,
       resumeUrl,
+      ...(whatsappOptIn && { whatsappJobTitle: `Job application at ${job.companyName}` }),
     });
+    wakeVachas(whatsappOptIn);
 
     return { success: true };
   } catch (e) {

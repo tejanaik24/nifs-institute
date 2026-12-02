@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { trackEvent } from "@/lib/enquiry";
+import { WhatsAppOptIn } from "@/components/sections/whatsapp-opt-in";
 
 // Must match TOKEN_KEY in ergonomic-course/course-app.tsx: the course page reads
 // this key on load and, if the token is valid, opens the course already signed in.
@@ -31,7 +32,7 @@ export function FreeCourseBlogSignup() {
       const res = await fetch("/api/free-course/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...Object.fromEntries(form), pagePath: window.location.pathname }),
+        body: JSON.stringify({ ...Object.fromEntries(form), whatsappOptIn: form.has("whatsappOptIn"), pagePath: window.location.pathname }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.token) throw new Error(data.error || "Something went wrong. Please try again.");
@@ -72,6 +73,7 @@ export function FreeCourseBlogSignup() {
             <input id={`${id}-email`} name="email" type="email" required maxLength={200} autoComplete="email" placeholder="for your certificate" className={input} />
           </div>
         </div>
+        <WhatsAppOptIn />
         {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
         <button
           type="submit"

@@ -3,6 +3,7 @@ import { and, eq, gt, or } from "drizzle-orm";
 import { db } from "@/lib/db/client";
 import { centerApplications } from "@/lib/db/schema";
 import { centerApplicationSchema, isSpamApplication, type CenterApplicationValues } from "@/lib/center-application";
+import { leadWhatsAppPhone, queueLeadWhatsApp, wakeVachas } from "@/lib/lead-whatsapp";
 
 export { centerApplicationSchema, type CenterApplicationValues };
 
@@ -23,6 +24,9 @@ export async function POST(request: NextRequest) {
   // Bots get a normal-looking success so they don't adapt; nothing is stored or mailed.
   if (isSpamApplication(data)) {
     return NextResponse.json({ ok: true, applicationId: "NIFS-CTR-PENDING", directorEmail: DIRECTOR_EMAIL });
+  }
+  if (data.whatsappOptIn && !leadWhatsAppPhone(data.phone)) {
+    return NextResponse.json({ ok: false, error: "Enter a WhatsApp number with its country code." }, { status: 400 });
   }
 
   // One application per phone or email per hour.
@@ -48,22 +52,29 @@ export async function POST(request: NextRequest) {
 
   try {
     // 1. Permanently store in PostgreSQL (nifs.center_applications)
-    const [inserted] = await db
-      .insert(centerApplications)
-      .values({
-        name: data.name,
-        phone: data.phone,
-        email: data.email,
-        city: city,
-        state: state,
-        profession: "",
-        carpetArea: "",
-        investmentCapacity: "",
-        timeline: "",
-        message: data.message || "",
-        status: "new",
-      })
-      .returning({ id: centerApplications.id, createdAt: centerApplications.createdAt });
+    const inserted = await db.transaction(async (tx) => {
+      const [lead] = await tx
+        .insert(centerApplications)
+        .values({
+          name: data.name,
+          phone: data.phone,
+          email: data.email,
+          city: city,
+          state: state,
+          profession: "",
+          carpetArea: "",
+          investmentCapacity: "",
+          timeline: "",
+          message: data.message || "",
+          status: "new",
+        })
+        .returning({ id: centerApplications.id, createdAt: centerApplications.createdAt });
+      await queueLeadWhatsApp(tx, {
+        source: "centre", sourceId: lead.id, phone: data.phone, name: data.name, course: "Training centre application", optedIn: data.whatsappOptIn,
+      });
+      return lead;
+    });
+    wakeVachas(data.whatsappOptIn);
 
     const appId = inserted ? `NIFS-CTR-${String(inserted.id).padStart(5, "0")}` : "NIFS-CTR-PENDING";
 

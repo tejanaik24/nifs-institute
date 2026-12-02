@@ -5,6 +5,12 @@ const values = { name: "Test Applicant", phone: "9876543210", course: "DFS" };
 afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers(); });
 
 describe("enquiry validation", () => {
+  it("accepts explicit WhatsApp consent and rejects string consent", () => {
+    expect(enquirySchema.parse(values).whatsappOptIn).toBeUndefined();
+    expect(enquirySchema.parse({ ...values, whatsappOptIn: false }).whatsappOptIn).toBe(false);
+    expect(enquirySchema.parse({ ...values, whatsappOptIn: true }).whatsappOptIn).toBe(true);
+    expect(enquirySchema.safeParse({ ...values, whatsappOptIn: "true" }).success).toBe(false);
+  });
   it.each(["9876543210", "+91 98765 43210", "0091-9876543210", "919876543210", "09876543210"])("accepts and normalizes %s", (phone) => {
     expect(enquirySchema.parse({ ...values, phone }).phone).toBe("9876543210");
   });

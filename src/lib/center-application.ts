@@ -1,6 +1,7 @@
 import { z } from "zod";
 
 export const centerApplicationSchema = z.object({
+  whatsappOptIn: z.boolean().optional(),
   name: z
     .string()
     .trim()

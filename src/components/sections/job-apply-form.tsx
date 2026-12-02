@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { submitApplicationAction } from "@/app/(marketing)/placements/jobs/actions";
 import { trackEvent } from "@/lib/enquiry";
+import { WhatsAppOptIn } from "@/components/sections/whatsapp-opt-in";
 import { JobWithPositions } from "@/lib/db/jobs";
 import { CheckCircle2, Upload, AlertCircle, Send } from "lucide-react";
 
@@ -147,6 +148,7 @@ export function JobApplyForm({ job }: { job: JobWithPositions }) {
           By applying, you confirm that the details provided are true and allow NIFS Placement Cell to share your profile with {job.companyName}.
         </p>
 
+        <WhatsAppOptIn />
         <button
           type="submit"
           disabled={submitting}

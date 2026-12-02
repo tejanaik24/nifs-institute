@@ -1,6 +1,7 @@
 import { and, asc, desc, eq, gt, isNull, or } from "drizzle-orm";
 import { db } from "./client";
 import { jobApplications, jobPositions, jobs, users } from "./schema";
+import { queueLeadWhatsApp } from "@/lib/lead-whatsapp";
 
 export type JobPositionInput = {
   id?: number;
@@ -324,20 +325,27 @@ export type ApplicationInput = {
   applicantName: string;
   applicantPhone: string;
   resumeUrl?: string;
+  whatsappJobTitle?: string;
 };
 
 export async function createJobApplication(data: ApplicationInput) {
-  const [app] = await db
-    .insert(jobApplications)
-    .values({
-      jobId: data.jobId,
-      positionId: data.positionId ?? null,
-      applicantName: data.applicantName,
-      applicantPhone: data.applicantPhone,
-      resumeUrl: data.resumeUrl ?? "",
-    })
-    .returning();
-  return app;
+  return db.transaction(async (tx) => {
+    const [app] = await tx
+      .insert(jobApplications)
+      .values({
+        jobId: data.jobId,
+        positionId: data.positionId ?? null,
+        applicantName: data.applicantName,
+        applicantPhone: data.applicantPhone,
+        resumeUrl: data.resumeUrl ?? "",
+      })
+      .returning();
+    await queueLeadWhatsApp(tx, {
+      source: "job", sourceId: app.id, name: data.applicantName, phone: data.applicantPhone,
+      course: data.whatsappJobTitle ?? "Job application", optedIn: data.whatsappJobTitle !== undefined,
+    });
+    return app;
+  });
 }
 
 export async function getJobApplicationsByPhone(jobId: number, phone: string, since: Date) {

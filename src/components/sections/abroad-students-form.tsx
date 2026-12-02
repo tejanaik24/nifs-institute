@@ -1,5 +1,7 @@
 "use client";
 
+import { WhatsAppOptIn } from "@/components/sections/whatsapp-opt-in";
+
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, Globe2, ShieldCheck, Sparkles, Building2, ExternalLink } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -37,7 +39,9 @@ export function AbroadStudentsForm() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const website = new FormData(e.currentTarget).get("website");
+    const fields = new FormData(e.currentTarget);
+    const website = fields.get("website");
+    const whatsappOptIn = fields.has("whatsappOptIn");
     setErrorMessage("");
 
     if (!name.trim() || name.trim().length < 2) {
@@ -74,6 +78,7 @@ export function AbroadStudentsForm() {
           email: email.trim(),
           country: country.trim(),
           course: selectedCourse,
+          whatsappOptIn,
         }),
       });
 
@@ -280,6 +285,7 @@ export function AbroadStudentsForm() {
 
           {/* Action Button */}
           <div className="mt-8 flex flex-col gap-3">
+            <WhatsAppOptIn />
             <button
               type="submit"
               disabled={status === "submitting"}

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Send } from "lucide-react";
+import { WhatsAppOptIn } from "@/components/sections/whatsapp-opt-in";
 
 const field = "mt-1.5 w-full rounded-md border border-border bg-background px-4 py-3 text-base outline-none transition-shadow focus:border-primary focus:shadow-[0_0_0_3px_color-mix(in_oklab,var(--primary)_20%,transparent)]";
 
@@ -15,10 +16,11 @@ export function PlacementLeadForm() {
     setStatus("busy");
     setError("");
     try {
+      const fields = new FormData(form);
       const res = await fetch("/api/placements/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        body: JSON.stringify({ ...Object.fromEntries(fields), whatsappOptIn: fields.has("whatsappOptIn") }),
       });
       const j = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(j.error || "Could not send. Please try again.");
@@ -60,6 +62,7 @@ export function PlacementLeadForm() {
           </label>
           {error && <p role="alert" className="text-sm text-destructive sm:col-span-2">{error}</p>}
           <div className="sm:col-span-2">
+            <WhatsAppOptIn />
             <button type="submit" disabled={status === "busy"} className="inline-flex min-h-12 items-center gap-2 rounded-md bg-primary px-8 text-base font-semibold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60">
               <Send className="h-4 w-4" aria-hidden /> {status === "busy" ? "Sending..." : "Submit"}
             </button>

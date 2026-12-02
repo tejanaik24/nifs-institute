@@ -1,5 +1,7 @@
 "use client";
 
+import { WhatsAppOptIn } from "@/components/sections/whatsapp-opt-in";
+
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -46,6 +48,7 @@ export function NewCenterForm() {
       email: "",
       message: "",
       website: "",
+      whatsappOptIn: false,
     },
   });
 
@@ -290,6 +293,7 @@ export function NewCenterForm() {
 
         {/* Submit Button */}
         <div>
+          <WhatsAppOptIn {...register("whatsappOptIn")} />
           <button
             type="submit"
             disabled={isSubmitting}

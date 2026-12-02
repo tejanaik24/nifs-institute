@@ -4,6 +4,7 @@ import { z } from "zod";
 import { db } from "@/lib/db/client";
 import { courseRegistrations as t, enquiries } from "@/lib/db/schema";
 import { enquirySchema } from "@/lib/enquiry";
+import { queueLeadWhatsApp } from "@/lib/lead-whatsapp";
 import { COURSE_TAG } from "@/components/sections/ergonomic-course/course-data";
 import { EXAM_MS, GRACE_MS, TOTAL, answeredCount, deadline, scoreExam } from "./exam";
 
@@ -13,6 +14,7 @@ export const registerSchema = z.object({
   email: z.string().trim().toLowerCase().max(200, "Email is too long").pipe(z.email("Enter a valid email address")),
   country: z.string().trim().min(2, "Enter your country").max(100, "Country is too long").default("India"),
   pagePath: z.string().trim().max(500).optional(),
+  whatsappOptIn: enquirySchema.shape.whatsappOptIn,
 });
 
 export const tokenSchema = z.object({ token: z.string().length(48) });
@@ -63,14 +65,20 @@ export async function getByToken(token: string): Promise<Row | null> {
 
 export async function registerStudent(v: z.output<typeof registerSchema>, city: string, state: string): Promise<Row> {
   const [existing] = await db.select().from(t).where(and(eq(t.course, "ergonomic-safety"), eq(t.phone, v.phone), eq(t.email, v.email))).limit(1);
-  if (existing) return existing;
-  const [row] = await db.insert(t).values({
-    name: v.name,
-    phone: v.phone,
-    email: v.email,
-    country: v.country || "India",
-    token: randomBytes(24).toString("hex"),
-  }).returning();
+  const row = await db.transaction(async (tx) => {
+    const [registered] = existing ? [existing] : await tx.insert(t).values({
+      name: v.name,
+      phone: v.phone,
+      email: v.email,
+      country: v.country || "India",
+      token: randomBytes(24).toString("hex"),
+    }).returning();
+    await queueLeadWhatsApp(tx, {
+      source: "free-course", sourceId: registered.id, phone: v.phone, name: v.name, course: COURSE_TAG, optedIn: v.whatsappOptIn,
+    });
+    return registered;
+  });
+  if (existing) return row;
   // Keep the lead in the existing callbacks list too.
   const leadCity = v.country && v.country.toLowerCase() !== "india" ? `${city || ""}, ${v.country}` : city;
   await db.insert(enquiries).values({ name: v.name, phone: v.phone, course: COURSE_TAG, city: leadCity, state, pagePath: v.pagePath || null }).catch(() => {});

@@ -1,6 +1,6 @@
-import { desc, eq, ne } from "drizzle-orm";
+import { and, desc, eq, getTableColumns, ne } from "drizzle-orm";
 import { db } from "@/lib/db/client";
-import { courseRegistrations, enquiries, leadFeedback } from "@/lib/db/schema";
+import { courseRegistrations, enquiries, leadFeedback, leadWhatsApp } from "@/lib/db/schema";
 import { ExportButton } from "@/components/dashboard/export-button";
 import { COURSE_TAG } from "@/components/sections/ergonomic-course/course-data";
 import { getLeadStatusResolver } from "@/lib/lead-status";
@@ -26,6 +26,13 @@ const exportCols = [
   { key: "dateReceived", label: "Date Received" },
 ];
 
+const whatsappLabels: Record<string, string> = {
+  pending: "Queued",
+  uncertain: "Check Vachas",
+  sent: "Sent",
+  skipped: "Skipped",
+};
+
 /** Free-course sign-ups are also written to `enquiries` (tagged COURSE_TAG, see
  * lib/free-course/db.ts), so the two lead lists are split on that tag. */
 export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
@@ -33,8 +40,9 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
   // sign-ups piled up); add paging if a list passes a few thousand rows.
   const [rows, leadStatus] = await Promise.all([
     db
-      .select()
+      .select({ ...getTableColumns(enquiries), whatsappState: leadWhatsApp.state })
       .from(enquiries)
+      .leftJoin(leadWhatsApp, and(eq(leadWhatsApp.source, "callback"), eq(leadWhatsApp.sourceId, enquiries.id)))
       .where(freeCourse ? eq(enquiries.course, COURSE_TAG) : ne(enquiries.course, COURSE_TAG))
       .orderBy(desc(enquiries.createdAt)),
     getLeadStatusResolver(),
@@ -138,6 +146,7 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
                 <th className="px-4 py-2 font-medium">City</th>
                 <th className="px-4 py-2 font-medium">State</th>
                 <th className="px-4 py-2 font-medium">Feedback</th>
+                {!freeCourse && <th className="px-4 py-2 font-medium">WhatsApp</th>}
                 <th className="px-4 py-2 font-medium">Received</th>
                 <th className="px-4 py-2 font-medium"></th>
               </tr>
@@ -167,6 +176,11 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
                       initialFeedback={feedbackByEnquiryId.get(row.id) ?? null}
                     />
                   </td>
+                  {!freeCourse && (
+                    <td className="whitespace-nowrap px-4 py-2">
+                      {whatsappLabels[row.whatsappState ?? ""] ?? "—"}
+                    </td>
+                  )}
                   <td className="px-4 py-2 text-[var(--dash-text-muted)]">
                     {row.createdAt.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}
                   </td>

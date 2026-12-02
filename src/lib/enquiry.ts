@@ -8,6 +8,7 @@ export const enquirySchema = z.object({
     .pipe(z.string().regex(/^[6-9]\d{9}$/, "Enter a 10-digit Indian mobile number; +91 is also accepted")),
   course: z.string().trim().max(200, "Keep the course name under 200 characters").optional(),
   pagePath: z.string().trim().max(500, "Keep page path under 500 characters").optional(),
+  whatsappOptIn: z.boolean().optional(),
 });
 
 export type EnquiryValues = z.output<typeof enquirySchema>;
