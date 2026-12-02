@@ -5,15 +5,66 @@ import { ArrowLeft, Building2, Globe2, GraduationCap, Award, FileCheck2, Compass
 import { AbroadStudentsForm } from "@/components/sections/abroad-students-form";
 
 export const metadata: Metadata = {
-  title: "Abroad & International Students Admissions | NIFS India",
+  title: "Fire & Safety Course in India for International Students | NIFS",
   description:
-    "Admissions for abroad and international students at NIFS India in academic collaboration with Acharya Nagarjuna University (ANU). Advance Diploma in Industrial Safety and B.Sc. (Honours).",
+    "Study fire and industrial safety in India as a foreign student. Advance Diploma in Industrial Safety (1 year, USD 750) and B.Sc. Honours Fire & Industrial Safety (4 years, USD 2,000), listed on the Study in India portal under Acharya Nagarjuna University.",
   alternates: { canonical: "/courses/abroad-students/" },
+};
+
+// Facts below are from the Study in India portal (studyinindia.gov.in), 2026-27 listing, checked 2026-12-02.
+const FAQS = [
+  {
+    q: "Can international students study fire and safety in India?",
+    a: "Yes. NIFS India's two international programs, the Advance Diploma in Industrial Safety and the B.Sc. Honours (Fire and Industrial Safety), are listed on the Government of India Study in India portal under Acharya Nagarjuna University, Guntur, for the 2026-27 year.",
+  },
+  {
+    q: "What is the fee for foreign students?",
+    a: "As listed on the Study in India portal for 2026-27: Advance Diploma in Industrial Safety USD 750 (12 months) and B.Sc. Honours (Fire and Industrial Safety) USD 2,000 (48 months). The university lists international hostel accommodation at about USD 1,000 per year. Confirm the latest fee with the NIFS international desk before you apply.",
+  },
+  {
+    q: "Do I need to register on the Study in India portal?",
+    a: "Yes. From the 2025-26 academic year, every foreign student coming to India for higher studies must register on the Study in India portal and get an SII ID. You need this SII ID for your student visa application.",
+  },
+  {
+    q: "Which visa do I need to study in India?",
+    a: "Students registered on the Study in India portal can apply for an Indian student visa, including the e-student visa, using their SII ID and the offer letter from the institution.",
+  },
+  {
+    q: "What do I do after I land in India?",
+    a: "Register with the FRRO (Foreigners Regional Registration Office) through e-FRRO within 14 days of arrival, using your SII ID.",
+  },
+  {
+    q: "Is Acharya Nagarjuna University recognised?",
+    a: "Acharya Nagarjuna University is a public state university in Andhra Pradesh, established in 1976. It holds a NAAC A+ grade and is ranked 97 in the NIRF Overall category, and it has a hostel for international students.",
+  },
+];
+
+const STEPS = [
+  { t: "Send your details", d: "Fill the form on this page so the NIFS international desk can guide you." },
+  { t: "Get your SII ID", d: "Register on the Study in India portal. The SII ID is compulsory for every foreign student." },
+  { t: "Apply to the course", d: "Find Acharya Nagarjuna University on the portal and apply for your chosen program." },
+  { t: "Receive offer letter", d: "Accept the offer letter issued for your program." },
+  { t: "Apply for student visa", d: "Apply for the Indian student visa or e-student visa with your SII ID and offer letter." },
+  { t: "Register with FRRO", d: "Within 14 days of landing in India, register on e-FRRO using your SII ID." },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
 };
 
 export default function AbroadStudentsPage() {
   return (
     <div className="min-h-screen bg-background text-foreground pb-24">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       {/* Clean, Elevated Campus Photographic Hero Section */}
       <section className="relative overflow-hidden border-b border-border/80 pt-32 sm:pt-40 md:pt-44 pb-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -37,7 +88,7 @@ export default function AbroadStudentsPage() {
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-muted-foreground font-normal leading-relaxed">
-              Welcome to NIFS India. International students can enroll in our flagship safety engineering programs officially recognized in collaboration with Acharya Nagarjuna University (ANU).
+              Study fire and industrial safety in India. Our two international programs are listed on the Government of India Study in India portal under Acharya Nagarjuna University (ANU), Guntur, a NAAC A+ public university.
             </p>
 
             {/* Quick Badges */}
@@ -46,7 +97,7 @@ export default function AbroadStudentsPage() {
                 <Building2 className="h-3.5 w-3.5 text-primary" /> Acharya Nagarjuna University (ANU) Affiliated
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-border/90 bg-card px-3.5 py-1.5 shadow-xs">
-                <GraduationCap className="h-3.5 w-3.5 text-primary" /> 2 Sanctioned International Programs
+                <GraduationCap className="h-3.5 w-3.5 text-primary" /> 2 Programs on Study in India Portal
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-border/90 bg-card px-3.5 py-1.5 shadow-xs">
                 <Award className="h-3.5 w-3.5 text-primary" /> Global Placement Assistance
@@ -141,7 +192,7 @@ export default function AbroadStudentsPage() {
                 <ul className="mt-6 space-y-2.5 text-xs text-foreground/90">
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />
-                    <span>Recognized under statutory Factory Acts &amp; HSE regulations</span>
+                    <span>Built around Indian Factories Act &amp; HSE safety requirements</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />
@@ -157,8 +208,8 @@ export default function AbroadStudentsPage() {
 
             <div className="p-6 sm:p-7 pt-0 border-t border-border/60 mt-4">
               <div className="flex items-center justify-between text-xs text-muted-foreground">
-                <span>Official Code on SII Portal</span>
-                <span className="font-semibold text-primary">Sanctioned</span>
+                <span>Fee on Study in India portal (2026-27)</span>
+                <span className="font-semibold text-primary">USD 750 · 12 months</span>
               </div>
             </div>
           </div>
@@ -200,11 +251,11 @@ export default function AbroadStudentsPage() {
                 <ul className="mt-6 space-y-2.5 text-xs text-foreground/90">
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />
-                    <span>UGC Recognized full university degree with global academic equivalence</span>
+                    <span>University degree from Acharya Nagarjuna University (NAAC A+, NIRF 97)</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />
-                    <span>Eligible for Master&apos;s degrees globally and overseas corporate safety posts</span>
+                    <span>Pathway to postgraduate study and safety officer careers</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />
@@ -216,8 +267,8 @@ export default function AbroadStudentsPage() {
 
             <div className="p-7 pt-0 border-t border-border/60 mt-4">
               <div className="flex items-center justify-between text-xs text-muted-foreground">
-                <span>Official Code on SII Portal</span>
-                <span className="font-semibold text-primary">Sanctioned</span>
+                <span>Fee on Study in India portal (2026-27)</span>
+                <span className="font-semibold text-primary">USD 2,000 · 48 months</span>
               </div>
             </div>
           </div>
@@ -229,42 +280,24 @@ export default function AbroadStudentsPage() {
         <div className="rounded-3xl border border-border bg-muted/40 p-8 sm:p-12 shadow-sm">
           <div className="text-center">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-primary">
-              <Compass className="h-3.5 w-3.5" /> 3-Step Enrollment Guide
+              <Compass className="h-3.5 w-3.5" /> 6-Step Admission Guide
             </span>
             <h2 className="font-display mt-2 text-2xl italic sm:text-3xl text-foreground">
-              How International Admission Works
+              How to Apply from Abroad: SII ID, Visa and FRRO
             </h2>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-3 text-left">
-            <div className="rounded-2xl border border-border bg-card p-6 shadow-xs">
-              <span className="font-display flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-sm italic text-primary font-bold">
-                1
-              </span>
-              <h4 className="mt-4 font-semibold text-sm">Register Profile</h4>
-              <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                Select your course and enter your name, country, international phone number, and email in the form above.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-border bg-card p-6 shadow-xs">
-              <span className="font-display flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-sm italic text-primary font-bold">
-                2
-              </span>
-              <h4 className="mt-4 font-semibold text-sm">Study in India Portal</h4>
-              <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                You will be diverted directly to the Government of India portal to inspect course details and university sanction.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-border bg-card p-6 shadow-xs">
-              <span className="font-display flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-sm italic text-primary font-bold">
-                3
-              </span>
-              <h4 className="mt-4 font-semibold text-sm">Visa &amp; Enrollment</h4>
-              <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                NIFS International Desk issues your provisional admission letter to facilitate Indian Student Visa processing.
-              </p>
-            </div>
-          </div>
+          <ol className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 text-left">
+            {STEPS.map((step, i) => (
+              <li key={step.t} className="rounded-2xl border border-border bg-card p-6 shadow-xs">
+                <span className="font-display flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-sm italic text-primary font-bold">
+                  {i + 1}
+                </span>
+                <h3 className="mt-4 font-semibold text-sm">{step.t}</h3>
+                <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">{step.d}</p>
+              </li>
+            ))}
+          </ol>
 
           <div className="mt-10 rounded-2xl border border-primary/20 bg-primary/5 p-5 text-center text-xs text-muted-foreground">
             Need immediate international admission counseling? Contact our dedicated desk via WhatsApp at{" "}
@@ -274,7 +307,7 @@ export default function AbroadStudentsPage() {
               rel="noopener noreferrer"
               className="font-bold text-primary underline hover:text-primary/80 transition-colors"
             >
-              +91 8374 340 999
+              +91 70930 58594
             </a>{" "}
             or email{" "}
             <a href="mailto:headoffice@nifsindia.com" className="font-bold text-primary underline hover:text-primary/80 transition-colors">
@@ -283,6 +316,30 @@ export default function AbroadStudentsPage() {
             .
           </div>
         </div>
+      </section>
+
+      {/* FAQ for international students */}
+      <section className="mx-auto mt-28 max-w-4xl px-6 lg:px-10">
+        <div className="text-center">
+          <span className="text-xs font-bold uppercase tracking-widest text-primary">FAQ</span>
+          <h2 className="font-display mt-2 text-2xl italic sm:text-3xl text-foreground">
+            Fire &amp; Safety Course in India for Foreign Students: Questions Answered
+          </h2>
+        </div>
+        <div className="mt-10 divide-y divide-border rounded-2xl border border-border bg-card">
+          {FAQS.map((f) => (
+            <details key={f.q} className="group p-6">
+              <summary className="cursor-pointer list-none font-semibold text-sm text-foreground flex items-center justify-between gap-4">
+                {f.q}
+                <span className="text-primary transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{f.a}</p>
+            </details>
+          ))}
+        </div>
+        <p className="mt-4 text-center text-[11px] text-muted-foreground">
+          Fees and university details as listed on the Study in India portal (studyinindia.gov.in) for 2026-27.
+        </p>
       </section>
     </div>
   );

@@ -11,22 +11,24 @@ const COURSES = [
   {
     id: "Diploma - Advance Diploma in Industrial Safety",
     name: "Diploma - Advance Diploma in Industrial Safety",
-    shortBadge: "1 Year · Advanced Diploma",
-    level: "Technical Postgraduate / Advanced Diploma",
+    shortBadge: "1 Year · USD 750",
+    level: "Diploma (12 months) · Acharya Nagarjuna University",
     highlights: "Statutory Factory Safety, Hazard Identification & Risk Assessment, Industrial Hygiene",
     suitability: "Graduates, engineers, & working professionals seeking statutory safety qualifications",
   },
   {
     id: "B.Sc. - Honors (Fire and Industrial Safety)",
     name: "B.Sc. - Honors (Fire and Industrial Safety)",
-    shortBadge: "4 Years · Full Honours Degree",
+    shortBadge: "4 Years · USD 2,000",
     level: "Undergraduate Honours Degree (Acharya Nagarjuna University)",
     highlights: "Comprehensive Fire Dynamics, Structural HSE Management, Environmental Safety & Disaster Mitigation",
     suitability: "10+2 / High School graduates aiming for executive global safety leadership careers",
   },
 ] as const;
 
-const SII_URL = "https://studyinindia.gov.in/Courses/ViewCoursesDetails";
+// Opens Acharya Nagarjuna University's listing on the Study in India portal (checked live 2026-12-02).
+const SII_URL =
+  "https://studyinindia.gov.in/CourseSearchResult?courseType=&courseName=&stateid=&instituteName=Acharya-Nagarjuna-University";
 
 export function AbroadStudentsForm() {
   const [selectedCourse, setSelectedCourse] = useState<string>(COURSES[0].id);
@@ -149,7 +151,7 @@ export function AbroadStudentsForm() {
               Select Your Program <span className="text-primary">*</span>
             </label>
             <p className="mt-1 text-xs text-muted-foreground">
-              NIFS offers two officially sanctioned programs for international students under the Study in India initiative:
+              Both programs are listed on the Government of India Study in India portal under Acharya Nagarjuna University (Guntur). Fees shown are as listed on the portal for 2026-27:
             </p>
 
             <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -316,7 +318,7 @@ export function AbroadStudentsForm() {
             </div>
             <div className="flex items-center gap-2">
               <ShieldCheck className="h-4 w-4 text-primary shrink-0" />
-              <span>Government of India SII Partner</span>
+              <span>Listed on Study in India portal (via ANU)</span>
             </div>
             <div className="flex items-center gap-2">
               <Sparkles className="h-4 w-4 text-primary shrink-0" />

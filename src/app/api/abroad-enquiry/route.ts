@@ -52,7 +52,9 @@ const abroadEnquirySchema = z.object({
   }),
 });
 
-const SII_PORTAL_URL = "https://studyinindia.gov.in/Courses/ViewCoursesDetails";
+// Acharya Nagarjuna University's listing on the Study in India portal (checked live 2026-12-02).
+const SII_PORTAL_URL =
+  "https://studyinindia.gov.in/CourseSearchResult?courseType=&courseName=&stateid=&instituteName=Acharya-Nagarjuna-University";
 
 export async function POST(request: NextRequest) {
   const body = (await request.json().catch(() => null)) as unknown;
