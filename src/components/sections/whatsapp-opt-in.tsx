@@ -1,10 +1,7 @@
-import type { ComponentProps } from "react";
-
-export function WhatsAppOptIn(props: ComponentProps<"input">) {
+export function WhatsAppOptIn() {
   return (
-    <label className="flex items-start gap-3 text-sm">
-      <input name="whatsappOptIn" {...props} type="checkbox" className="mt-1 size-4 shrink-0" />
-      <span>Send me a WhatsApp message from NIFS about this submission (optional).</span>
-    </label>
+    <p className="text-xs text-muted-foreground">
+      By submitting, you agree NIFS may contact you on WhatsApp and phone about this request.
+    </p>
   );
 }

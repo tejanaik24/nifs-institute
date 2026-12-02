@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
   const { city, state } = getRequestLocation(request);
   try {
     const row = await registerStudent(parsed.data, city, state);
-    wakeVachas(parsed.data.whatsappOptIn);
+    wakeVachas();
     return NextResponse.json({ ok: true, token: row.token, state: stateOf(row) });
   } catch {
     return NextResponse.json({ error: "Could not register right now. Please try again." }, { status: 500 });

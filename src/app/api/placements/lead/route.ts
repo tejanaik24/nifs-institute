@@ -31,10 +31,10 @@ export async function POST(request: NextRequest) {
         .onConflictDoUpdate({ target: [placementLeads.phone, placementLeads.email], set: { name: values.name, dob: values.dob, location: values.location } })
         .returning({ id: placementLeads.id });
       await queueLeadWhatsApp(tx, {
-        source: "placement", sourceId: lead.id, phone: values.phone, name: values.name, course: "Placement updates", optedIn: whatsappOptIn,
+        source: "placement", sourceId: lead.id, phone: values.phone, name: values.name, course: "Placement updates",
       });
     });
-    wakeVachas(whatsappOptIn);
+    wakeVachas();
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json({ error: "Could not save right now. Please try again." }, { status: 500 });

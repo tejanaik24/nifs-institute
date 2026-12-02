@@ -63,7 +63,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: message }, { status: 400 });
   }
 
-  const { name, contactNo, email, country, state, city, course, whatsappOptIn } = parsed.data;
+  const { name, contactNo, email, country, state, city, course } = parsed.data;
   const edgeGeo = getRequestLocation(request);
   const locationCombined = [city, state, country].filter(Boolean).join(", ");
 
@@ -79,7 +79,7 @@ export async function POST(request: NextRequest) {
       course,
     }).returning({ id: abroadEnquiries.id });
     await queueLeadWhatsApp(tx, {
-      source: "international", sourceId: lead.id, phone: contactNo, name, course, optedIn: whatsappOptIn,
+      source: "international", sourceId: lead.id, phone: contactNo, name, course,
     });
   });
 
@@ -119,7 +119,7 @@ export async function POST(request: NextRequest) {
     }
   }
 
-  wakeVachas(whatsappOptIn);
+  wakeVachas();
   return NextResponse.json({
     ok: true,
     redirectUrl: SII_PORTAL_URL,

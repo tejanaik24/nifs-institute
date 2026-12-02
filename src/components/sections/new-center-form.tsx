@@ -293,7 +293,7 @@ export function NewCenterForm() {
 
         {/* Submit Button */}
         <div>
-          <WhatsAppOptIn {...register("whatsappOptIn")} />
+          <WhatsAppOptIn />
           <button
             type="submit"
             disabled={isSubmitting}

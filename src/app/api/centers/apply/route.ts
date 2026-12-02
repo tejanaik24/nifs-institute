@@ -70,11 +70,11 @@ export async function POST(request: NextRequest) {
         })
         .returning({ id: centerApplications.id, createdAt: centerApplications.createdAt });
       await queueLeadWhatsApp(tx, {
-        source: "centre", sourceId: lead.id, phone: data.phone, name: data.name, course: "Training centre application", optedIn: data.whatsappOptIn,
+        source: "centre", sourceId: lead.id, phone: data.phone, name: data.name, course: "Training centre application",
       });
       return lead;
     });
-    wakeVachas(data.whatsappOptIn);
+    wakeVachas();
 
     const appId = inserted ? `NIFS-CTR-${String(inserted.id).padStart(5, "0")}` : "NIFS-CTR-PENDING";
 

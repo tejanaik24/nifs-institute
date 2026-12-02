@@ -18,7 +18,7 @@ export async function POST(request: NextRequest) {
   if (!parsed.success) {
     return NextResponse.json({ error: "invalid payload" }, { status: 400 });
   }
-  const { name, phone, course, pagePath, whatsappOptIn } = parsed.data;
+  const { name, phone, course, pagePath } = parsed.data;
   const draftId = typeof raw?.draftId === "number" ? raw.draftId : null;
   const draftToken = typeof raw?.draftToken === "string" ? raw.draftToken : null;
   const { city, state } = getRequestLocation(request);
@@ -49,7 +49,7 @@ export async function POST(request: NextRequest) {
         updated = await tx.insert(enquiries).values(values).returning({ id: enquiries.id });
       }
       await queueLeadWhatsApp(tx, {
-        source: "callback", sourceId: updated[0].id, name, phone, course: values.course, optedIn: whatsappOptIn,
+        source: "callback", sourceId: updated[0].id, name, phone, course: values.course,
       });
     });
   } catch (error) {
@@ -68,6 +68,6 @@ export async function POST(request: NextRequest) {
       .catch(() => {});
     return NextResponse.json({ error: "could not save" }, { status: 500 });
   }
-  wakeVachas(whatsappOptIn);
+  wakeVachas();
   return NextResponse.json({ ok: true });
 }

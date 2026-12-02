@@ -74,7 +74,7 @@ export async function registerStudent(v: z.output<typeof registerSchema>, city: 
       token: randomBytes(24).toString("hex"),
     }).returning();
     await queueLeadWhatsApp(tx, {
-      source: "free-course", sourceId: registered.id, phone: v.phone, name: v.name, course: COURSE_TAG, optedIn: v.whatsappOptIn,
+      source: "free-course", sourceId: registered.id, phone: v.phone, name: v.name, course: COURSE_TAG,
     });
     return registered;
   });

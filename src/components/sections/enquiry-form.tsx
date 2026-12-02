@@ -65,7 +65,6 @@ export function EnquiryForm() {
     formState: { errors },
   } = useForm<z.input<typeof enquirySchema>, unknown, EnquiryValues>({
     resolver: zodResolver(enquirySchema),
-    defaultValues: { whatsappOptIn: false },
   });
 
   const watchedName = watch("name");
@@ -332,15 +331,11 @@ export function EnquiryForm() {
                 </p>
               )}
             </div>
-            <label className="flex items-start gap-3 text-sm">
-              <input type="checkbox" className="mt-1 size-4 shrink-0" {...register("whatsappOptIn")} />
-              <span>Send me a WhatsApp message from NIFS about this callback request (optional).</span>
-            </label>
           </fieldset>
 
           <p className="text-xs text-muted-foreground">
-            By requesting a callback, you agree that NIFS may contact you about
-            this enquiry.
+            By requesting a callback, you agree NIFS may contact you on WhatsApp
+            and phone about this enquiry.
           </p>
           {status === "error" && (
             <div

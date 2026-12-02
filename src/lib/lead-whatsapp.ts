@@ -15,9 +15,8 @@ export async function queueLeadWhatsApp(tx: Pick<typeof db, "insert">, lead: {
   phone: string;
   name: string;
   course: string;
-  optedIn?: boolean;
 }) {
-  if (!lead.optedIn) return;
+  // Every completed form is queued: each form states that NIFS may contact the person on WhatsApp.
   const phone = leadWhatsAppPhone(lead.phone);
   if (!phone) return;
   await tx.insert(leadWhatsApp).values({
@@ -26,10 +25,10 @@ export async function queueLeadWhatsApp(tx: Pick<typeof db, "insert">, lead: {
   }).onConflictDoNothing();
 }
 
-export function wakeVachas(optedIn?: boolean) {
+export function wakeVachas() {
   const url = process.env.NIFS_VACHAS_LEAD_WAKE_URL;
   const secret = process.env.NIFS_WHATSAPP_BRIDGE_SECRET;
-  if (!optedIn || !url || !secret) return;
+  if (!url || !secret) return;
   after(async () => {
     try {
       const response = await fetch(url, {

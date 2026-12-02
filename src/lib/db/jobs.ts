@@ -342,7 +342,7 @@ export async function createJobApplication(data: ApplicationInput) {
       .returning();
     await queueLeadWhatsApp(tx, {
       source: "job", sourceId: app.id, name: data.applicantName, phone: data.applicantPhone,
-      course: data.whatsappJobTitle ?? "Job application", optedIn: data.whatsappJobTitle !== undefined,
+      course: data.whatsappJobTitle ?? "Job application",
     });
     return app;
   });
