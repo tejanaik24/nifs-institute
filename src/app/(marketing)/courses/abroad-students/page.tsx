@@ -7,7 +7,7 @@ import { AbroadStudentsForm } from "@/components/sections/abroad-students-form";
 export const metadata: Metadata = {
   title: "Fire & Safety Course in India for International Students | NIFS",
   description:
-    "Study fire and industrial safety in India as a foreign student. Advance Diploma in Industrial Safety (1 year, USD 750) and B.Sc. Honours Fire & Industrial Safety (4 years, USD 2,000), listed on the Study in India portal under Acharya Nagarjuna University.",
+    "Study fire and industrial safety in India as a foreign student. Advance Diploma in Industrial Safety (1 year) and B.Sc. Honours Fire & Industrial Safety (4 years), listed on the Study in India portal under Acharya Nagarjuna University.",
   alternates: { canonical: "/courses/abroad-students/" },
 };
 
@@ -19,7 +19,7 @@ const FAQS = [
   },
   {
     q: "What is the fee for foreign students?",
-    a: "As listed on the Study in India portal for 2026-27: Advance Diploma in Industrial Safety USD 750 (12 months) and B.Sc. Honours (Fire and Industrial Safety) USD 2,000 (48 months). The university lists international hostel accommodation at about USD 1,000 per year. Confirm the latest fee with the NIFS international desk before you apply.",
+    a: "Fees are set by Acharya Nagarjuna University and can differ by country. Contact the NIFS international desk for the current fee for your country before you apply.",
   },
   {
     q: "Do I need to register on the Study in India portal?",
@@ -147,10 +147,10 @@ export default function AbroadStudentsPage() {
             Sanctioned Curriculums
           </span>
           <h2 className="font-display mt-2 text-3xl italic sm:text-4xl">
-            Two Premier International Programs
+            Two International Programs
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">
-            Specially structured for international students desiring recognized qualifications built around Indian statutory safety requirements.
+            Two university programs for international students who want a career in fire and industrial safety.
           </p>
         </div>
 
@@ -187,7 +187,7 @@ export default function AbroadStudentsPage() {
                   Diploma - Advance Diploma in Industrial Safety
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                  The premier statutory credential for safety officers across manufacturing, oil &amp; gas, infrastructure, and heavy engineering plants. Covers hazard identification, risk assessment (HIRA), chemical safety, and industrial hygiene.
+                  A one-year diploma for people working in, or moving into, safety roles in manufacturing, oil &amp; gas, infrastructure and heavy engineering. Covers hazard identification, risk assessment (HIRA), chemical safety, and industrial hygiene.
                 </p>
                 <ul className="mt-6 space-y-2.5 text-xs text-foreground/90">
                   <li className="flex items-center gap-2">
@@ -208,8 +208,8 @@ export default function AbroadStudentsPage() {
 
             <div className="p-6 sm:p-7 pt-0 border-t border-border/60 mt-4">
               <div className="flex items-center justify-between text-xs text-muted-foreground">
-                <span>Fee on Study in India portal (2026-27)</span>
-                <span className="font-semibold text-primary">USD 750 · 12 months</span>
+                <span>Duration</span>
+                <span className="font-semibold text-primary">12 months</span>
               </div>
             </div>
           </div>
@@ -267,8 +267,8 @@ export default function AbroadStudentsPage() {
 
             <div className="p-7 pt-0 border-t border-border/60 mt-4">
               <div className="flex items-center justify-between text-xs text-muted-foreground">
-                <span>Fee on Study in India portal (2026-27)</span>
-                <span className="font-semibold text-primary">USD 2,000 · 48 months</span>
+                <span>Duration</span>
+                <span className="font-semibold text-primary">4 years (48 months)</span>
               </div>
             </div>
           </div>
@@ -338,7 +338,7 @@ export default function AbroadStudentsPage() {
           ))}
         </div>
         <p className="mt-4 text-center text-[11px] text-muted-foreground">
-          Fees and university details as listed on the Study in India portal (studyinindia.gov.in) for 2026-27.
+          University details as listed on the Study in India portal (studyinindia.gov.in) for 2026-27.
         </p>
       </section>
     </div>

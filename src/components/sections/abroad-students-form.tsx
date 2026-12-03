@@ -11,15 +11,15 @@ const COURSES = [
   {
     id: "Diploma - Advance Diploma in Industrial Safety",
     name: "Diploma - Advance Diploma in Industrial Safety",
-    shortBadge: "1 Year · USD 750",
+    shortBadge: "1 Year",
     level: "Diploma (12 months) · Acharya Nagarjuna University",
-    highlights: "Statutory Factory Safety, Hazard Identification & Risk Assessment, Industrial Hygiene",
-    suitability: "Graduates, engineers, & working professionals seeking statutory safety qualifications",
+    highlights: "Factory Safety, Hazard Identification & Risk Assessment, Industrial Hygiene",
+    suitability: "Graduates, engineers, & working professionals moving into safety roles",
   },
   {
     id: "B.Sc. - Honors (Fire and Industrial Safety)",
     name: "B.Sc. - Honors (Fire and Industrial Safety)",
-    shortBadge: "4 Years · USD 2,000",
+    shortBadge: "4 Years",
     level: "Undergraduate Honours Degree (Acharya Nagarjuna University)",
     highlights: "Comprehensive Fire Dynamics, Structural HSE Management, Environmental Safety & Disaster Mitigation",
     suitability: "10+2 / High School graduates aiming for executive global safety leadership careers",
@@ -151,7 +151,7 @@ export function AbroadStudentsForm() {
               Select Your Program <span className="text-primary">*</span>
             </label>
             <p className="mt-1 text-xs text-muted-foreground">
-              Both programs are listed on the Government of India Study in India portal under Acharya Nagarjuna University (Guntur). Fees shown are as listed on the portal for 2026-27:
+              Both programs are listed on the Government of India Study in India portal under Acharya Nagarjuna University (Guntur). Choose the program you want:
             </p>
 
             <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
