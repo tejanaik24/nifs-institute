@@ -32,7 +32,7 @@ const WHATSAPP_URL =
   encodeURIComponent(
     "Hi NIFS, I am interested in Fire and Safety courses at the Siwan center. Please share fee structure and batch details.",
   );
-const GOOGLE_REVIEW_URL = "https://g.page/r/nifs-siban/review";
+const GOOGLE_REVIEW_URL: string | null = null;
 
 const RECRUITER_LOGOS = [
   { name: "L&T", logo: "/images/logos/recruiters/lt.png" },
@@ -462,15 +462,17 @@ Siwan
                   <Star className="h-4 w-4 fill-amber-500 text-amber-500" />
                   <span>Google Business Profile</span>
                 </div>
-                <a
-                  href={GOOGLE_REVIEW_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="cursor-pointer text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
-                >
-                  <span>Write Review</span>
-                  <ExternalLink className="h-3 w-3" />
-                </a>
+                {GOOGLE_REVIEW_URL && (
+                  <a
+                    href={GOOGLE_REVIEW_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="cursor-pointer text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                  >
+                    <span>Write Review</span>
+                    <ExternalLink className="h-3 w-3" />
+                  </a>
+                )}
               </div>
 
               <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200">

@@ -4,11 +4,31 @@ import Link from "next/link";
 import { ArrowLeft, Building2, Globe2, GraduationCap, Award, FileCheck2, Compass } from "lucide-react";
 import { AbroadStudentsForm } from "@/components/sections/abroad-students-form";
 
+const title = "Fire & Safety Courses in India for International Students";
+const description =
+  "Study fire and industrial safety in India as a foreign student. Advance Diploma in Industrial Safety (1 year) and B.Sc. Honours Fire & Industrial Safety (4 years), listed on the Study in India portal under Acharya Nagarjuna University.";
+const url = "https://nifsindia.net/courses/abroad-students/";
+
 export const metadata: Metadata = {
-  title: "Fire & Safety Course in India for International Students | NIFS",
-  description:
-    "Study fire and industrial safety in India as a foreign student. Advance Diploma in Industrial Safety (1 year) and B.Sc. Honours Fire & Industrial Safety (4 years), listed on the Study in India portal under Acharya Nagarjuna University.",
-  alternates: { canonical: "/courses/abroad-students/" },
+  title: `${title} | NIFS`,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    type: "website",
+    siteName: "NIFS India",
+    locale: "en_IN",
+    title,
+    description,
+    url,
+    images: [{ url: "/images/og-default.jpg", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/images/og-default.jpg"],
+  },
+  other: { "twitter:url": url },
 };
 
 // Facts below are from the Study in India portal (studyinindia.gov.in), 2026-27 listing, checked 2026-12-02.
@@ -35,7 +55,7 @@ const FAQS = [
   },
   {
     q: "Is Acharya Nagarjuna University recognised?",
-    a: "Acharya Nagarjuna University is a public state university in Andhra Pradesh, established in 1976. It holds a NAAC A+ grade and is ranked 97 in the NIRF Overall category, and it has a hostel for international students.",
+    a: "Acharya Nagarjuna University is a public state university in Andhra Pradesh, established in 1976. It holds a NAAC A+ grade and has a hostel for international students. It ranked 97 overall in NIRF 2024.",
   },
 ];
 
@@ -84,7 +104,7 @@ export default function AbroadStudentsPage() {
             </div>
 
             <h1 className="font-display mt-5 text-3xl sm:text-5xl md:text-6xl italic leading-tight text-foreground">
-              International &amp; Abroad Student Admissions
+              {title}
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-muted-foreground font-normal leading-relaxed">
@@ -137,6 +157,21 @@ export default function AbroadStudentsPage() {
 
       {/* Main Interactive Form Area */}
       <section className="relative z-10 mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 mt-12">
+        <p className="mb-4 text-sm leading-relaxed text-muted-foreground">
+          Check the official listings on{" "}
+          <a href="https://studyinindia.gov.in/courses/exploreallcoruses" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline underline-offset-4">
+            Study in India
+          </a>{" "}
+          and{" "}
+          <a href="https://www.nagarjunauniversity.ac.in/anuisc/ugprograms.php" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline underline-offset-4">
+            Acharya Nagarjuna University
+          </a>
+          .{" "}
+          <Link href="/blog/study-fire-and-safety-in-india-as-an-international-student-guide/" className="font-semibold text-primary underline underline-offset-4">
+            Read the international student guide
+          </Link>
+          .
+        </p>
         <AbroadStudentsForm />
       </section>
 
@@ -251,7 +286,7 @@ export default function AbroadStudentsPage() {
                 <ul className="mt-6 space-y-2.5 text-xs text-foreground/90">
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />
-                    <span>University degree from Acharya Nagarjuna University (NAAC A+, NIRF 97)</span>
+                    <span>University degree from Acharya Nagarjuna University (NAAC A+, NIRF 2024: 97)</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <FileCheck2 className="h-4 w-4 text-primary shrink-0" />

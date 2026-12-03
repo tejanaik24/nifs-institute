@@ -39,7 +39,7 @@ const WHATSAPP_URL =
 const GOOGLE_MAPS_NAV_URL =
   "https://www.google.com/maps/search/?api=1&query=" +
   encodeURIComponent("NIFS Fire and Safety 17/NM/114, 1st Floor, Dr. Jha Lane, Avon Market, Kakadev, Kanpur – 208025");
-const GOOGLE_REVIEW_URL = "https://g.page/r/nifs-kanpur/review";
+const GOOGLE_REVIEW_URL: string | null = null;
 const CENTER_ADDRESS = "17/NM/114, 1st Floor, Dr. Jha Lane, Avon Market, Kakadev, Kanpur – 208025";
 
 const RECRUITER_LOGOS = [
@@ -482,15 +482,17 @@ Kanpur
                   <Star className="h-4 w-4 fill-amber-500 text-amber-500" />
                   <span>Google Business Profile</span>
                 </div>
-                <a
-                  href={GOOGLE_REVIEW_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="cursor-pointer text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
-                >
-                  <span>Write Review</span>
-                  <ExternalLink className="h-3 w-3" />
-                </a>
+                {GOOGLE_REVIEW_URL && (
+                  <a
+                    href={GOOGLE_REVIEW_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="cursor-pointer text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                  >
+                    <span>Write Review</span>
+                    <ExternalLink className="h-3 w-3" />
+                  </a>
+                )}
               </div>
 
               <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200">

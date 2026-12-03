@@ -170,6 +170,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       })),
 
+      // The dynamic city route also accepts these legacy trailing-hyphen slugs.
+      ...["borivali-w-mumbai", "vashi-navi-mumbai"].map((slug) => ({
+        source: `/centers/${slug}-/`,
+        destination: `/centers/${slug}/`,
+        permanent: true,
+      })),
+
       // 2026-09-29: duplicate/cannibalizing pages -> the single surviving
       // URL for that topic (both ranking for the same queries, splitting
       // authority instead of one page ranking higher).

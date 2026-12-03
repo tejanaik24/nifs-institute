@@ -669,6 +669,37 @@ export default async function DynamicCenterPage({
           }
         />
 
+        {normalizedSlug === "mumbai" && (
+          <section aria-labelledby="mumbai-centres" className="border-b border-border">
+            <div className="mx-auto max-w-6xl px-6 py-8 lg:px-10">
+              <h2 id="mumbai-centres" className="font-display text-2xl italic sm:text-3xl">
+                Our Mumbai centres
+              </h2>
+              <ul className="mt-4 divide-y divide-border">
+                {["borivali-w-mumbai", "thane", "vashi-navi-mumbai"].map((slug) => {
+                  const centre = centers.find((c) => slugifyCity(c.city) === slug);
+                  return centre && (
+                    <li key={slug} className="py-3">
+                      <Link href={`/centers/${slug}/`} className="font-semibold text-primary underline underline-offset-4">
+                        {centre.city}
+                      </Link>
+                      <p className="mt-1 text-sm text-muted-foreground">{centre.address}</p>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </section>
+        )}
+
+        {(normalizedSlug === "tambaram" || normalizedSlug === "virungabakkam") && (
+          <div className="mx-auto max-w-6xl px-6 py-6 lg:px-10">
+            <Link href="/centers/chennai/" className="font-semibold text-primary underline underline-offset-4">
+              Visit the NIFS Chennai centre
+            </Link>
+          </div>
+        )}
+
         {/* Quick Contact & WhatsApp Strip */}
         <div className="border-b border-border bg-card">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-4 px-6 py-6 sm:flex-row lg:px-10">
