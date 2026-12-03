@@ -5,9 +5,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: { absolute: "Safety Officer Course: Duration & Eligibility | NIFS" },
+  title: { absolute: "Safety Officer Course 2026: Eligibility, Duration | NIFS" },
   description:
-    "Safety officer courses at NIFS take 3 months to 1 year, or 3 years for the B.Sc. Join after 10th, 10+2 or a diploma. NSDC approved. Contact for fees.",
+    "Safety officer course at NIFS: 3 months to 18 months, or a 3-year B.Sc, after 10th, 10+2 or a diploma. NSDC approved. Contact for fees on WhatsApp.",
   alternates: { canonical: "/courses/safety-officer-course/" },
   openGraph: {
     title: "Safety Officer Course India 2026 | NIFS",
@@ -83,7 +83,7 @@ const courses = [
   {
     name: "Advanced Diploma in Fire & Safety (ADFS)",
     slug: "advanced-diploma-in-fire-safety-adfs",
-    duration: "12 Months",
+    duration: "18 Months",
     eligibility: "10+2 / Diploma",
     tier: "Advanced Diploma",
     highlight: false,
