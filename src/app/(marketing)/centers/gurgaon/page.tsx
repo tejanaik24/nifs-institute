@@ -46,12 +46,12 @@ export const GURGAON_FAQS = [
   {
     question: "Does NIFS provide placement assistance in Gurgaon?",
     answer:
-      `Yes. NIFS provides dedicated placement assistance with over ${SITE.studentsPlaced} alumni working across India. Recruiter partners include L&T, Adani, Maruti Suzuki, Hero MotoCorp, and Bosch. Placement drives and interviews are organized regularly at our regional centers.`,
+      "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
     question: "Are NIFS certifications recognized by the Government and industry?",
     answer:
-      "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU). Certificates are officially accepted across private corporations, public sector undertakings (PSUs), and international industrial compliance standards.",
+      "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU).",
   },
 ];
 

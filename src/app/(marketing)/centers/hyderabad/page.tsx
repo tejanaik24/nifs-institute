@@ -48,12 +48,12 @@ export const HYDERABAD_FAQS = [
   {
     question: "Does NIFS provide placement assistance in Hyderabad?",
     answer:
-      `Yes. NIFS provides dedicated placement assistance with over ${SITE.studentsPlaced} alumni working across India. Graduates are eligible for placements across Pan-India corporate recruiters including L&T, Adani, Tata Projects, ITC, Hetero Drugs, and Dr. Reddy's.`,
+      "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
     question: "Are NIFS Hyderabad certifications recognized by the Government and industry?",
     answer:
-      "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU). Certificates are officially accepted across private corporations, public sector undertakings (PSUs), and international industrial compliance standards.",
+      "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU).",
   },
 ];
 

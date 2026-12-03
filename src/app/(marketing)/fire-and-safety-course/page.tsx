@@ -5,9 +5,9 @@ import { BreadcrumbSchema, FAQSchema } from "@/lib/seo/schema";
 import { SITE } from "@/lib/data/site-constants";
 
 export const metadata: Metadata = {
-  title: "Fire and Safety Course in India: Types, Eligibility, Jobs",
+  title: { absolute: "Fire and Safety Course 2026: Types, Eligibility, Duration" },
   description:
-    "Compare fire and safety courses from certificate to B.Sc. NSDC approved, with an Acharya Nagarjuna University certificate. Contact NIFS for fees.",
+    "Fire and safety course at NIFS: certificate, diploma, advanced diploma and B.Sc after 10th or 12th. NSDC approved. Contact NIFS for fees on WhatsApp.",
   alternates: { canonical: "/fire-and-safety-course/" },
   openGraph: {
     title: "Fire and Safety Course India 2026 | NIFS",
@@ -120,6 +120,12 @@ export default function FireAndSafetyCoursePage() {
               </tbody>
             </table>
           </div>
+
+          {/* Fire safety officer course */}
+          <h2 className="font-display text-3xl italic mt-16">Fire safety officer course</h2>
+          <p className="mt-4 max-w-3xl text-muted-foreground">
+            A fire safety officer course at NIFS starts with the 1-year Diploma in Fire &amp; Safety (DFS) after 10+2 or ITI. You can go on to the 18-month Advanced Diploma (ADFS) or the 3-year B.Sc in Fire &amp; Industrial Safety. Every paid course carries an Acharya Nagarjuna University certificate. Contact NIFS for fees and the next batch.
+          </p>
 
           {/* Why fire and safety */}
           <h2 className="font-display text-3xl italic mt-16">Why Study Fire & Safety in India?</h2>

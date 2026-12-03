@@ -93,9 +93,9 @@ export const courses: Course[] = [
       },
     ],
     seoTitle:
-      "Diploma in Fire & Safety Course 2026: Fees, Eligibility, Syllabus & Admissions | NIFS",
+      "Diploma in Fire and Safety: Duration, Eligibility | NIFS",
     seoDescription:
-      "1-Year NSDC & Govt Approved Diploma in Fire and Safety (DFS) course at NIFS India. Eligibility 10+2/ITI. Practical yard drills, affordable fee structure & dedicated placement assistance.",
+      "NIFS Diploma in Fire and Safety (DFS): a 1-year course after 10+2 or ITI, with practical yard drills and an ANU certificate. Contact for fees.",
     name: "Diploma in Fire & Safety (DFS)",
     shortName: "DFS",
     tier: "Diploma",
@@ -103,7 +103,7 @@ export const courses: Course[] = [
     eligibility: "10+2 / ITI / Any Stream",
     mode: "Classroom / Online",
     summary:
-      "Builds working knowledge of fire engineering and site safety protocols, preparing graduates for supervisory-track roles on industrial and construction sites.",
+      "The Diploma in Fire and Safety (DFS) at NIFS is a 1-year course after 10+2 or ITI. You learn fire science, industrial safety basics, emergency planning and safety auditing, with practical yard drills, and get an Acharya Nagarjuna University certificate. Fees depend on centre and mode, so contact NIFS for fees.",
     subjects: [
       "Fire Science & Engineering",
       "Industrial Safety Fundamentals",
@@ -245,10 +245,10 @@ export const courses: Course[] = [
     ],
     image: "/images/course-card-industrial-safety.jpg",
     seoTitle:
-      "ADIS Full Form: Advanced Diploma in Industrial Safety",
+      "ADIS Full Form: Industrial Safety Course, 12 Months | NIFS",
     h1: "Advanced Diploma in Industrial Safety (ADIS) Course 2026",
     seoDescription:
-      "ADIS full form is Advanced Diploma in Industrial Safety: a 12-month NIFS course after 10+2 or a diploma, with an Acharya Nagarjuna University certificate.",
+      "ADIS (Advanced Diploma in Industrial Safety) is a 12-month industrial safety course after 10+2 or a diploma, with an ANU certificate. Contact for fees.",
   },
   {
     slug: "pg-diploma-in-fire-safety-pg-dfs",

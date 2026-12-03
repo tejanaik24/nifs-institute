@@ -46,7 +46,7 @@ export const AHMEDABAD_FAQS = [
   {
     question: "Does NIFS provide placement assistance in Ahmedabad?",
     answer:
-      `Yes. NIFS provides dedicated placement assistance with over ${SITE.studentsPlaced} alumni working across India. Recruiter partners include Torrent Pharma, Cadila, L&T, Adani, and ITC. Placement drives and interviews are organized regularly at our regional centers.`,
+      "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
     question: "Does NIFS offer placement in Ahmedabad pharma companies?",

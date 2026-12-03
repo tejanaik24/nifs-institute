@@ -250,7 +250,7 @@ Bokaro
                     </span>
                     <span className="font-bold text-slate-900 flex items-center gap-1">
                       <Calendar className="h-3.5 w-3.5 text-primary" />
-                      <span>Upcoming Monday</span>
+                      <span>Ask the centre for the date</span>
                     </span>
                   </div>
 

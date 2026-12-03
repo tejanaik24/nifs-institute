@@ -46,12 +46,12 @@ export const HAZRAKOLKATA_FAQS = [
   {
     question: "Does NIFS provide placement assistance in Hazra (Kolkata)?",
     answer:
-      `Yes. NIFS provides dedicated placement assistance with over ${SITE.studentsPlaced} alumni working across India.`,
+      "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
     question: "Are NIFS certifications recognized by the Government and industry?",
     answer:
-      "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU). Certificates are officially accepted across private corporations, PSUs, and international industrial compliance standards.",
+      "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU).",
   },
 ];
 

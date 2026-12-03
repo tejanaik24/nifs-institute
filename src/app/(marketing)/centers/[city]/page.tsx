@@ -552,7 +552,7 @@ export async function generateMetadata({
 
   return {
     title: `Fire and Safety Officer Course in ${cityName}, ${stateName} | NIFS India`,
-    description: `Enroll in government-approved Fire and Safety Officer courses in ${cityName}, ${stateName}. 1-Year Diploma (DFS, ADIS), B.Sc degree, practical training yard, and placement support.`,
+    description: `Fire and Safety Officer courses in ${cityName}, ${stateName}: 1-Year Diploma (DFS, ADIS) and B.Sc degree, with a practical training yard. NSDC approved. Contact for fees.`,
     alternates: { canonical: `/centers/${normalizedSlug}/` },
   };
 }
@@ -602,7 +602,7 @@ export default async function DynamicCenterPage({
   const faqs = cityMeta?.localFaqs ?? [
     {
       question: `Which Fire and Safety course should I choose in ${cityName}?`,
-      answer: `The Advanced Diploma in Industrial Safety (ADIS) and 1-Year Diploma in Fire & Safety (DFS) are the recognized courses for fast placement in ${cityName} and surrounding industrial zones.`,
+      answer: `The Advanced Diploma in Industrial Safety (ADIS) and 1-Year Diploma in Fire & Safety (DFS) are the courses most students ask about for ${cityName} and surrounding industrial zones. Contact the centre to choose the right one.`,
     },
     {
       question: `What is the eligibility for Safety Officer training in ${cityName}?`,
@@ -610,7 +610,7 @@ export default async function DynamicCenterPage({
     },
     {
       question: `Does NIFS provide placement assistance in ${cityName}?`,
-      answer: `Yes, NIFS provides dedicated placement support with over ${SITE.studentsPlaced} alumni.`,
+      answer: "Ask the centre about the course. NIFS cannot promise a job.",
     },
   ];
 
@@ -665,7 +665,7 @@ export default async function DynamicCenterPage({
           title={`Fire and Safety Officer Training in ${cityName}`}
           description={
             cityMeta?.heroDesc ??
-            `Govt-approved NSDC & Skill India accredited Fire and Industrial Safety Officer programs serving ${cityName} and surrounding industrial belts.`
+            `NSDC approved Fire and Industrial Safety Officer programs serving ${cityName} and surrounding industrial belts. Contact NIFS for fees.`
           }
         />
 
@@ -839,7 +839,7 @@ export default async function DynamicCenterPage({
               NIFS Training in Action
             </h2>
             <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-              Classroom lectures, practical drills, campus placements, and
+              Classroom lectures, practical drills and
               industrial visits across NIFS centers.
             </p>
             <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-3">

@@ -103,6 +103,22 @@ export default async function CourseDetailPage({
             <p className="speakable-summary mt-6 max-w-2xl text-lg text-muted-foreground">
               {course.summary}
             </p>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <a
+                href="/admissions"
+                className="bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground"
+              >
+                Enquire Now
+              </a>
+              <a
+                href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I want to know more about ${course.name}, course fees, eligibility and admissions.`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-border px-7 py-3.5 text-sm font-medium hover:bg-muted"
+              >
+                WhatsApp Us
+              </a>
+            </div>
             {course.slug === "advanced-diploma-in-industrial-safety-adis" && (
               <>
                 <p className="mt-3 max-w-2xl text-base text-muted-foreground">
@@ -194,7 +210,7 @@ export default async function CourseDetailPage({
           >
             <span className="flex items-center gap-1.5 font-medium text-foreground">
               <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-              Transparent Govt-Approved Fee Structure with Flexible Installment / EMI options across all 60+ centers.
+              Contact for fees. Flexible Installment / EMI options across all 60+ centers.
             </span>
             <a
               href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I want to know the 2026 fee structure, installment plans, and syllabus for ${course.name}.`)}`}

@@ -52,7 +52,7 @@ export const PATAUDI_FAQS = [
   {
     question: "Does NIFS provide placement assistance in Gurgaon district?",
     answer:
-      `Yes. NIFS provides dedicated placement assistance with over ${SITE.studentsPlaced} alumni working across India. Graduates are eligible for placements across Pan-India corporate recruiters including L&T, Adani, Tata Projects, ITC, and regional industrial employers.`,
+      "Ask the centre about the course. NIFS cannot promise a job.",
   },
 ];
 
