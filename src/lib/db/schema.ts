@@ -95,6 +95,7 @@ export const leadWhatsApp = pgTable("lead_whatsapp", {
   optedInAt: timestamp("opted_in_at", { withTimezone: true }).notNull().defaultNow(),
   state: text("state").notNull().default("pending"),
   attemptedAt: timestamp("attempted_at", { withTimezone: true }),
+  attempts: integer("attempts").notNull().default(0),
   messageId: text("message_id"),
 });
 
