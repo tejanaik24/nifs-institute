@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { getSession } from "@/lib/auth/session";
 import { hashPassword } from "@/lib/auth/password";
 import { createUser, deleteUser, getUserByEmail } from "@/lib/db/users";
+import { STAFF_ROLES } from "@/lib/auth/role-pages";
 
 export async function addStaffAction(formData: FormData): Promise<{ error?: string; success?: boolean }> {
   const session = await getSession();
@@ -14,6 +15,10 @@ export async function addStaffAction(formData: FormData): Promise<{ error?: stri
   const name = String(formData.get("name") ?? "").trim();
   const email = String(formData.get("email") ?? "").trim().toLowerCase();
   const password = String(formData.get("password") ?? "");
+  const role = String(formData.get("role") ?? "leads");
+  if (!STAFF_ROLES.some((r) => r.value === role)) {
+    return { error: "Please choose a valid access type." };
+  }
 
   if (!name || !email || !password) {
     return { error: "Please fill out all fields (Name, Email, Password)." };
@@ -29,7 +34,7 @@ export async function addStaffAction(formData: FormData): Promise<{ error?: stri
     name,
     email,
     passwordHash,
-    role: "staff",
+    role,
   });
 
   revalidatePath("/dashboard/admin/staff");

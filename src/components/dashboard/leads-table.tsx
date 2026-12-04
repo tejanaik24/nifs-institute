@@ -21,10 +21,16 @@ const exportCols = [
   { key: "outcome", label: "Outcome" },
   { key: "reason", label: "Reason" },
   { key: "note", label: "Note" },
-  { key: "updatedBy", label: "Updated by" },
+  { key: "updatedBy", label: "Attended by" },
   { key: "updatedAt", label: "Updated at" },
   { key: "dateReceived", label: "Date Received" },
 ];
+
+// created_at is stored in UTC without a zone (node-postgres reads it as server
+// time, UTC on Vercel), so always print it in India time.
+function receivedIST(d: Date): string {
+  return d.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata" });
+}
 
 const whatsappLabels: Record<string, string> = {
   pending: "Queued",
@@ -105,7 +111,7 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
           })
         : "",
       dateReceived: row.createdAt
-        ? new Date(row.createdAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })
+        ? receivedIST(row.createdAt)
         : "",
     };
   });
@@ -145,6 +151,7 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
                 <th className="px-4 py-2 font-medium">Came from</th>
                 <th className="px-4 py-2 font-medium">City</th>
                 <th className="px-4 py-2 font-medium">State</th>
+                <th className="px-4 py-2 font-medium">Attended by</th>
                 <th className="px-4 py-2 font-medium">Feedback</th>
                 {!freeCourse && <th className="px-4 py-2 font-medium">WhatsApp</th>}
                 <th className="px-4 py-2 font-medium">Received</th>
@@ -169,6 +176,11 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
                   <td className="px-4 py-2">{row.pagePath || "—"}</td>
                   <td className="px-4 py-2">{row.city || "—"}</td>
                   <td className="px-4 py-2">{row.state || "—"}</td>
+                  <td className="whitespace-nowrap px-4 py-2 font-medium">
+                    {feedbackByEnquiryId.get(row.id)?.staffName || (
+                      <span className="text-[var(--dash-text-muted)]">Not yet</span>
+                    )}
+                  </td>
                   <td className="px-4 py-2">
                     <LeadFeedbackControl
                       enquiryId={row.id}
@@ -182,7 +194,7 @@ export async function LeadsTable({ freeCourse }: { freeCourse: boolean }) {
                     </td>
                   )}
                   <td className="px-4 py-2 text-[var(--dash-text-muted)]">
-                    {row.createdAt.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}
+                    {receivedIST(row.createdAt)}
                   </td>
                   <td className="px-4 py-2">
                     {leadStatus(row) === "Half-filled" && (

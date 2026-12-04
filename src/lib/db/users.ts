@@ -44,7 +44,7 @@ export async function createUser(data: {
   name: string;
   email: string;
   passwordHash: string;
-  role?: "admin" | "staff";
+  role?: string;
 }) {
   const rows = await db
     .insert(users)

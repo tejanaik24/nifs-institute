@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { addStaffAction, deleteStaffAction } from "@/app/dashboard/admin/staff/actions";
 import { UserPlus, Trash2, ShieldCheck, User } from "lucide-react";
+import { STAFF_ROLES, roleLabel } from "@/lib/auth/role-pages";
 
 type StaffUser = {
   id: number;
@@ -81,7 +82,7 @@ export function StaffManager({
           Add New Staff
         </h2>
 
-        <form onSubmit={handleAddStaff} className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <form onSubmit={handleAddStaff} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div>
             <label className={LABEL}>Full Name *</label>
             <input
@@ -111,8 +112,18 @@ export function StaffManager({
               className={FIELD}
             />
           </div>
+          <div>
+            <label className={LABEL}>Access *</label>
+            <select name="role" defaultValue="leads" className={FIELD}>
+              {STAFF_ROLES.map((r) => (
+                <option key={r.value} value={r.value}>
+                  {r.label}
+                </option>
+              ))}
+            </select>
+          </div>
 
-          <div className="sm:col-span-3 flex justify-end">
+          <div className="sm:col-span-2 flex justify-end">
             <button
               type="submit"
               disabled={isSubmitting}
@@ -173,7 +184,7 @@ export function StaffManager({
                             : "bg-black/5 text-[var(--dash-text-muted)]"
                         }`}
                       >
-                        {u.role}
+                        {roleLabel(u.role)}
                       </span>
                     </td>
                     <td className="py-3 font-mono text-xs text-[var(--dash-text-muted)]">
