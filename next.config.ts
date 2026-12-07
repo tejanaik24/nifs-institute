@@ -71,6 +71,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       // New blog cover/OG images uploaded via the dashboard land here.
       { protocol: "https", hostname: "cirwtkrwzqipuhmqxbwp.supabase.co" },
+      { protocol: "https", hostname: "nifs-api.36.50.82.174.sslip.io" },
     ],
   },
   async redirects() {
