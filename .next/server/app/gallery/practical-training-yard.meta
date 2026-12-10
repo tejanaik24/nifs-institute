@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/gallery/layout,_N_T_/(marketing)/gallery/practical-training-yard/layout,_N_T_/(marketing)/gallery/practical-training-yard/page,_N_T_/gallery/practical-training-yard"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/gallery/practical-training-yard/__PAGE__",
+    "/!KG1hcmtldGluZyk/gallery/practical-training-yard",
+    "/!KG1hcmtldGluZyk/gallery",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

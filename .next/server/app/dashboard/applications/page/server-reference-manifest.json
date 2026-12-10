@@ -1,0 +1,17 @@
+{
+  "node": {
+    "408a339878bf9e500e57f5abdb782dd06639aecadc": {
+      "workers": {
+        "app/dashboard/applications/page": {
+          "moduleId": 625061,
+          "async": true,
+          "exportedName": "openApplicationAction",
+          "filename": "src/app/dashboard/applications/actions.ts"
+        }
+      },
+      "exportedName": "openApplicationAction",
+      "filename": "src/app/dashboard/applications/actions.ts"
+    }
+  },
+  "edge": {}
+}

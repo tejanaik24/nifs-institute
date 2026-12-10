@@ -1,0 +1,17 @@
+{
+  "node": {
+    "60e59a5d7d72099c0898fb6a22c49aba75c7817bd2": {
+      "workers": {
+        "app/dashboard/course-exams/[id]/certificate/page": {
+          "moduleId": 894242,
+          "async": true,
+          "exportedName": "sendCertificateEmailAction",
+          "filename": "src/app/dashboard/course-exams/actions.ts"
+        }
+      },
+      "exportedName": "sendCertificateEmailAction",
+      "filename": "src/app/dashboard/course-exams/actions.ts"
+    }
+  },
+  "edge": {}
+}

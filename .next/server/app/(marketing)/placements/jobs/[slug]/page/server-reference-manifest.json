@@ -1,0 +1,17 @@
+{
+  "node": {
+    "405e14a3676929aae70c8c5fed252db610c8f759db": {
+      "workers": {
+        "app/(marketing)/placements/jobs/[slug]/page": {
+          "moduleId": 882703,
+          "async": true,
+          "exportedName": "submitApplicationAction",
+          "filename": "src/app/(marketing)/placements/jobs/actions.ts"
+        }
+      },
+      "exportedName": "submitApplicationAction",
+      "filename": "src/app/(marketing)/placements/jobs/actions.ts"
+    }
+  },
+  "edge": {}
+}

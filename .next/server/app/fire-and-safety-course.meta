@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/fire-and-safety-course/layout,_N_T_/(marketing)/fire-and-safety-course/page,_N_T_/fire-and-safety-course"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/fire-and-safety-course/__PAGE__",
+    "/!KG1hcmtldGluZyk/fire-and-safety-course",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

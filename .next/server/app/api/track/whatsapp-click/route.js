@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/track/whatsapp-click/route.js")
+R.c("server/chunks/[root-of-the-server]__19c98cr._.js")
+R.c("server/chunks/node_modules_next_dist_0asya_d._.js")
+R.c("server/chunks/node_modules_next_1lo724y._.js")
+R.c("server/chunks/[root-of-the-server]__0--l0zb._.js")
+R.c("server/chunks/_1nsn76u._.js")
+R.c("server/chunks/node_modules_next_dist_0tqk7ox._.js")
+R.c("server/chunks/_next-internal_server_app_api_track_whatsapp-click_route_actions_0a8r7cy.js")
+R.m(439503)
+module.exports=R.m(439503).exports

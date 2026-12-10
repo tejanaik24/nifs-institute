@@ -1,0 +1,77 @@
+{
+  "node": {
+    "40406c1cb7a68126f0c76b35b1835556d148aa7e5a": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "uploadImageAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "uploadImageAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    },
+    "40c497959e2d2d8cc32d105e34f8a753efe64cc419": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "saveDraftAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "saveDraftAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    },
+    "601e4cbf0096a6f3b4565d50cedd305d9b95900c8c": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "deletePostAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "deletePostAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    },
+    "605748fd06ee4ca9c2c540e1f8cc98c07415684ce0": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "unpublishPostAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "unpublishPostAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    },
+    "6090efc3ddd577b4b370818149ba13afc2f877dc16": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "publishPostAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "publishPostAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    },
+    "60be9d15f5771a389a36b196f946d4b479efda4a7a": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "updatePostAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "updatePostAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    }
+  },
+  "edge": {}
+}

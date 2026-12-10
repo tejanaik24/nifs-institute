@@ -1,0 +1,507 @@
+{
+  "app": {
+    "[project]/src/app/(marketing)/about/[slug]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/about/governance/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/about/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/abroad-students/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/admissions/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/blog/[slug]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/blog/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/[city]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/ahmedabad/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/allahabad/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/amritsar/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/apply-for-new-center/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/apply/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/badarpur-delhi-south/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/ballia/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/bangalore/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/barrackpur-kolkata/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/berhampur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/bhubaneswar/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/bokaro/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/borivali-w-mumbai/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/calicut/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/chennai/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/chittorgarh/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/coimbatore/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/cuddalore/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/gorakhpur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/guntur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/gurgaon/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/guwahati/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/haldia/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/hazra-kolkata/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/hoshiarpur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/hyderabad/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/jalandhar/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/jhalawar/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/kanpur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/kolkata/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/kota/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/lakshminagar-delhi-east/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/lucknow/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/madurai/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/mangalore/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/nagpur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/nangal/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/pataudi/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/patna/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/pondicherry/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/raipur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/ranchi/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/rourkela/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/siban/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/surat/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/tata-jamshedpur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/thane/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/thrissur/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/trichy/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/vashi-navi-mumbai/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/vijayawada/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/centers/visakhapatnam/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/contact/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/courses/[slug]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/courses/abroad-students/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/courses/ergonomic-safety/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/courses/online/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/courses/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/courses/safety-officer-course/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/fire-and-safety-course/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/gallery/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/gallery/practical-training-yard/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/how-to-become-a-safety-officer-in-india/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/industrial-services/[slug]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/industrial-services/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/placements/jobs/[slug]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/placements/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/privacy-policy/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/safety-officer-course-after-12th/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/(marketing)/safety-officer-salary-in-india/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/_not-found/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/abroad-students/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/admin/staff/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/agent/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/analytics/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/applications/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/center-applications/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/code-fixer/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/content/[id]/edit/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/content/new/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/content/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/course-exams/[id]/certificate/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/course-exams/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/enquiries/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/free-course-leads/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/jobs/[id]/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/jobs/new/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/jobs/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/dashboard/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/src/app/login/page": [
+      "static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

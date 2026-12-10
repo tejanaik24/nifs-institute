@@ -1,0 +1,2300 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:file((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/]+\\.\\w+)/",
+      "destination": "/:file",
+      "internal": true,
+      "priority": true,
+      "missing": [
+        {
+          "type": "header",
+          "key": "x-nextjs-data"
+        }
+      ],
+      "statusCode": 308,
+      "regex": "^(?:/((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/]+\\.\\w+))/$"
+    },
+    {
+      "source": "/:notfile((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/\\.]+)",
+      "destination": "/:notfile/",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/\\.]+))$"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nifsindia.net"
+        }
+      ],
+      "destination": "https://nifsindia.net/:path*",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/homepage.html",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/homepage\\.html(?:/)?$"
+    },
+    {
+      "source": "/nifs-visakhapatnam",
+      "destination": "/centers/visakhapatnam/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nifs-visakhapatnam(?:/)?$"
+    },
+    {
+      "source": "/practical-training-yard",
+      "destination": "/gallery/practical-training-yard/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/practical-training-yard(?:/)?$"
+    },
+    {
+      "source": "/courses/b-sc-in-health-safety-environment",
+      "destination": "/courses/b-sc-in-fire-industrial-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/courses/b-sc-in-health-safety-environment(?:/)?$"
+    },
+    {
+      "source": "/blog/everything-you-need-to-know-about-nsdc-fire-and-safety-courses-in-vizag/",
+      "destination": "/blog/build-a-safer-tomorrow-with-nsdc-certified-fire-and-safety-courses-in-vizag/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/everything-you-need-to-know-about-nsdc-fire-and-safety-courses-in-vizag/(?:/)?$"
+    },
+    {
+      "source": "/blog/nsdc-fire-safety-courses-in-vizag-your-gateway-to-a-secure-career/",
+      "destination": "/blog/build-a-safer-tomorrow-with-nsdc-certified-fire-and-safety-courses-in-vizag/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/nsdc-fire-safety-courses-in-vizag-your-gateway-to-a-secure-career/(?:/)?$"
+    },
+    {
+      "source": "/blog/become-a-certified-safety-executive-in-vizag-with-job-ready-training-programs/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/become-a-certified-safety-executive-in-vizag-with-job-ready-training-programs/(?:/)?$"
+    },
+    {
+      "source": "/blog/industrial-safety-training-in-vizag-that-meets-national-and-global-standards/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/industrial-safety-training-in-vizag-that-meets-national-and-global-standards/(?:/)?$"
+    },
+    {
+      "source": "/blog/how-trained-safety-technicians-in-vizag-are-transforming-workplace-safety-standards/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/how-trained-safety-technicians-in-vizag-are-transforming-workplace-safety-standards/(?:/)?$"
+    },
+    {
+      "source": "/blog/hands-on-fire-and-safety-training-in-vizag-for-real-world-emergency-skills/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/hands-on-fire-and-safety-training-in-vizag-for-real-world-emergency-skills/(?:/)?$"
+    },
+    {
+      "source": "/blog/job-oriented-safety-courses-in-visakhapatnam-at-nifs-build-your-future-with-confidence/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/job-oriented-safety-courses-in-visakhapatnam-at-nifs-build-your-future-with-confidence/(?:/)?$"
+    },
+    {
+      "source": "/blog/diploma-in-fire-and-safety-in-vishakhapatnam-courses-fees-salary-jobs-and-scope/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/diploma-in-fire-and-safety-in-vishakhapatnam-courses-fees-salary-jobs-and-scope/(?:/)?$"
+    },
+    {
+      "source": "/blog/fire-and-safety-courses-in-visakhapatnam-a-path-to-secure-careers/",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/fire-and-safety-courses-in-visakhapatnam-a-path-to-secure-careers/(?:/)?$"
+    },
+    {
+      "source": "/blog/start-a-rewarding-career-by-joining-the-fire-and-safety-course-in-tambaram-by-nifs-india/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/start-a-rewarding-career-by-joining-the-fire-and-safety-course-in-tambaram-by-nifs-india/(?:/)?$"
+    },
+    {
+      "source": "/blog/kickstart-your-career-with-government-recognized-fireman-safety-course-in-hyderabad/",
+      "destination": "/blog/fire-and-safety-courses-in-hyderabad-enhancing-workplace-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/kickstart-your-career-with-government-recognized-fireman-safety-course-in-hyderabad/(?:/)?$"
+    },
+    {
+      "source": "/blog/how-to-use-a-fire-extinguisher-your-complete-guide-to-fire-safety-2/",
+      "destination": "/blog/how-to-use-a-fire-extinguisher-your-complete-guide-to-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/how-to-use-a-fire-extinguisher-your-complete-guide-to-fire-safety-2/(?:/)?$"
+    },
+    {
+      "source": "/blog/fire-and-safety-courses-in-chennai-essential-training-for-a-safe-and-secure-future/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/fire-and-safety-courses-in-chennai-essential-training-for-a-safe-and-secure-future/(?:/)?$"
+    },
+    {
+      "source": "/blog/explore-nsdc-approved-fire-and-safety-courses-in-chennai-for-high-demand-jobs/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/explore-nsdc-approved-fire-and-safety-courses-in-chennai-for-high-demand-jobs/(?:/)?$"
+    },
+    {
+      "source": "/blog/unleashing-your-potential-how-a-fire-and-safety-course-in-chennai-can-boost-your-career/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/unleashing-your-potential-how-a-fire-and-safety-course-in-chennai-can-boost-your-career/(?:/)?$"
+    },
+    {
+      "source": "/blog/fire-and-safety-courses-in-vijayawada-a-path-to-secure-future/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/fire-and-safety-courses-in-vijayawada-a-path-to-secure-future/(?:/)?$"
+    },
+    {
+      "source": "/blog/choosing-the-best-institute-for-fire-and-safety-course-in-guntur-your-guide-to-a-successful-career/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/choosing-the-best-institute-for-fire-and-safety-course-in-guntur-your-guide-to-a-successful-career/(?:/)?$"
+    },
+    {
+      "source": "/blog/industrial-safety-course-in-bhubaneswar-best-institute-certifications-and-career-opportunities/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/industrial-safety-course-in-bhubaneswar-best-institute-certifications-and-career-opportunities/(?:/)?$"
+    },
+    {
+      "source": "/blog/fire-safety-management-training-and-job-placement-services-in-bhubaneswar/",
+      "destination": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/fire-safety-management-training-and-job-placement-services-in-bhubaneswar/(?:/)?$"
+    },
+    {
+      "source": "/fire-safety-course-full-forms-explained",
+      "destination": "/blog/fire-safety-course-full-forms-explained/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-safety-course-full-forms-explained(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-officer-jobs-2026-vacancies-salary-eligibility",
+      "destination": "/blog/fire-and-safety-officer-jobs-2026-vacancies-salary-eligibility/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-officer-jobs-2026-vacancies-salary-eligibility(?:/)?$"
+    },
+    {
+      "source": "/how-to-get-safety-officer-job-in-gulf-countries-guide",
+      "destination": "/blog/how-to-get-safety-officer-job-in-gulf-countries-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-get-safety-officer-job-in-gulf-countries-guide(?:/)?$"
+    },
+    {
+      "source": "/adis-vs-pdis-vs-nebosh-which-safety-course-is-best-2026",
+      "destination": "/blog/adis-vs-pdis-vs-nebosh-which-safety-course-is-best-2026/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/adis-vs-pdis-vs-nebosh-which-safety-course-is-best-2026(?:/)?$"
+    },
+    {
+      "source": "/ev-battery-and-industrial-fire-safety-in-india-2026-guide",
+      "destination": "/blog/ev-battery-and-industrial-fire-safety-in-india-2026-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/ev-battery-and-industrial-fire-safety-in-india-2026-guide(?:/)?$"
+    },
+    {
+      "source": "/how-to-become-a-safety-officer-in-india-2026-guide",
+      "destination": "/blog/how-to-become-a-safety-officer-in-india-2026-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-become-a-safety-officer-in-india-2026-guide(?:/)?$"
+    },
+    {
+      "source": "/top-10-fire-and-safety-institutes-in-india-2026-ranking",
+      "destination": "/blog/top-10-fire-and-safety-institutes-in-india-2026-ranking/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/top-10-fire-and-safety-institutes-in-india-2026-ranking(?:/)?$"
+    },
+    {
+      "source": "/which-fire-and-safety-course-is-best-2026-guide",
+      "destination": "/blog/which-fire-and-safety-course-is-best-2026-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/which-fire-and-safety-course-is-best-2026-guide(?:/)?$"
+    },
+    {
+      "source": "/fire-safety-courses-after-12th",
+      "destination": "/blog/fire-safety-courses-after-12th/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-safety-courses-after-12th(?:/)?$"
+    },
+    {
+      "source": "/adis-vs-bsc-fire-and-industrial-safety-which-is-better-2026",
+      "destination": "/blog/adis-vs-bsc-fire-and-industrial-safety-which-is-better-2026/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/adis-vs-bsc-fire-and-industrial-safety-which-is-better-2026(?:/)?$"
+    },
+    {
+      "source": "/integrated-safety-management-system-isms",
+      "destination": "/blog/integrated-safety-management-system-isms/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/integrated-safety-management-system-isms(?:/)?$"
+    },
+    {
+      "source": "/is-industrial-safety-diploma-worth-it-fees-vs-salary",
+      "destination": "/blog/is-industrial-safety-diploma-worth-it-fees-vs-salary/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/is-industrial-safety-diploma-worth-it-fees-vs-salary(?:/)?$"
+    },
+    {
+      "source": "/career-paths-after-industrial-safety-diploma",
+      "destination": "/blog/career-paths-after-industrial-safety-diploma/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/career-paths-after-industrial-safety-diploma(?:/)?$"
+    },
+    {
+      "source": "/diploma-in-fire-and-safety-dfs-eligibility-duration-career",
+      "destination": "/blog/diploma-in-fire-and-safety-dfs-eligibility-duration-career/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/diploma-in-fire-and-safety-dfs-eligibility-duration-career(?:/)?$"
+    },
+    {
+      "source": "/dis-vs-adis-vs-dfs-vs-adfs-diploma-comparison",
+      "destination": "/blog/dis-vs-adis-vs-dfs-vs-adfs-diploma-comparison/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/dis-vs-adis-vs-dfs-vs-adfs-diploma-comparison(?:/)?$"
+    },
+    {
+      "source": "/how-to-verify-fire-safety-institute-is-legitimate",
+      "destination": "/blog/how-to-verify-fire-safety-institute-is-legitimate/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-verify-fire-safety-institute-is-legitimate(?:/)?$"
+    },
+    {
+      "source": "/government-recognized-fire-safety-course-india",
+      "destination": "/blog/government-recognized-fire-safety-course-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/government-recognized-fire-safety-course-india(?:/)?$"
+    },
+    {
+      "source": "/safety-intelligence-predict-before-you-protect-dr-gpr-krishna",
+      "destination": "/blog/safety-intelligence-predict-before-you-protect-dr-gpr-krishna/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-intelligence-predict-before-you-protect-dr-gpr-krishna(?:/)?$"
+    },
+    {
+      "source": "/fire-safety-training-visakhapatnam-complete-guide",
+      "destination": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-safety-training-visakhapatnam-complete-guide(?:/)?$"
+    },
+    {
+      "source": "/government-recognized-degree-vs-private-certificate-fire-safety-institute-india",
+      "destination": "/blog/government-recognized-degree-vs-private-certificate-fire-safety-institute-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/government-recognized-degree-vs-private-certificate-fire-safety-institute-india(?:/)?$"
+    },
+    {
+      "source": "/ai-industrial-safety-computer-vision-next-safety-officer",
+      "destination": "/blog/ai-industrial-safety-computer-vision-next-safety-officer/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/ai-industrial-safety-computer-vision-next-safety-officer(?:/)?$"
+    },
+    {
+      "source": "/why-fresh-engineers-are-switching-to-fire-safety-careers-2026",
+      "destination": "/blog/why-fresh-engineers-are-switching-to-fire-safety-careers-2026/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-fresh-engineers-are-switching-to-fire-safety-careers-2026(?:/)?$"
+    },
+    {
+      "source": "/top-fire-and-safety-courses-after-10th-12th-graduation-2026",
+      "destination": "/blog/top-fire-and-safety-courses-after-10th-12th-graduation-2026/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/top-fire-and-safety-courses-after-10th-12th-graduation-2026(?:/)?$"
+    },
+    {
+      "source": "/safety-intelligence-industrial-safety-predictive-ai-india",
+      "destination": "/blog/safety-intelligence-industrial-safety-predictive-ai-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-intelligence-industrial-safety-predictive-ai-india(?:/)?$"
+    },
+    {
+      "source": "/safety-officer-salary-in-india-2026-complete-guide",
+      "destination": "/blog/safety-officer-salary-in-india-2026-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-officer-salary-in-india-2026-complete-guide(?:/)?$"
+    },
+    {
+      "source": "/pdis-course-eligibility-criteria-based-on-academic-and-work-background",
+      "destination": "/blog/pdis-course-eligibility-criteria-based-on-academic-and-work-background/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/pdis-course-eligibility-criteria-based-on-academic-and-work-background(?:/)?$"
+    },
+    {
+      "source": "/what-you-can-learn-in-6-to-12-months-of-safety-officer-course-training",
+      "destination": "/blog/what-you-can-learn-in-6-to-12-months-of-safety-officer-course-training/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/what-you-can-learn-in-6-to-12-months-of-safety-officer-course-training(?:/)?$"
+    },
+    {
+      "source": "/how-to-choose-a-credible-industrial-safety-online-course-with-practical-training",
+      "destination": "/blog/how-to-choose-a-credible-industrial-safety-online-course-with-practical-training/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-choose-a-credible-industrial-safety-online-course-with-practical-training(?:/)?$"
+    },
+    {
+      "source": "/advantages-of-studying-industrial-safety-from-a-government-recognized-institute",
+      "destination": "/blog/advantages-of-studying-industrial-safety-from-a-government-recognized-institute/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/advantages-of-studying-industrial-safety-from-a-government-recognized-institute(?:/)?$"
+    },
+    {
+      "source": "/pdis-course-eligibility-for-working-professionals-and-fresh-graduates",
+      "destination": "/blog/pdis-course-eligibility-for-working-professionals-and-fresh-graduates/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/pdis-course-eligibility-for-working-professionals-and-fresh-graduates(?:/)?$"
+    },
+    {
+      "source": "/how-the-pdis-safety-course-equips-you-with-emergency-response-skills",
+      "destination": "/blog/how-the-pdis-safety-course-equips-you-with-emergency-response-skills/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-the-pdis-safety-course-equips-you-with-emergency-response-skills(?:/)?$"
+    },
+    {
+      "source": "/complete-fee-structure-of-pdis-course-from-top-safety-institutes-in-india",
+      "destination": "/blog/complete-fee-structure-of-pdis-course-from-top-safety-institutes-in-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/complete-fee-structure-of-pdis-course-from-top-safety-institutes-in-india(?:/)?$"
+    },
+    {
+      "source": "/how-a-post-diploma-in-industrial-safety-enhances-workplace-compliance-skills",
+      "destination": "/blog/how-a-post-diploma-in-industrial-safety-enhances-workplace-compliance-skills/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-a-post-diploma-in-industrial-safety-enhances-workplace-compliance-skills(?:/)?$"
+    },
+    {
+      "source": "/pdis-course-fees-in-india-and-what-they-include-at-top-institutes",
+      "destination": "/blog/pdis-course-fees-in-india-and-what-they-include-at-top-institutes/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/pdis-course-fees-in-india-and-what-they-include-at-top-institutes(?:/)?$"
+    },
+    {
+      "source": "/key-modules-covered-in-a-post-graduate-diploma-in-industrial-safety-program",
+      "destination": "/blog/key-modules-covered-in-a-post-graduate-diploma-in-industrial-safety-program/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/key-modules-covered-in-a-post-graduate-diploma-in-industrial-safety-program(?:/)?$"
+    },
+    {
+      "source": "/industrial-safety-courses-that-align-with-iso-45001-and-ohsas-standards",
+      "destination": "/blog/industrial-safety-courses-that-align-with-iso-45001-and-ohsas-standards/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/industrial-safety-courses-that-align-with-iso-45001-and-ohsas-standards(?:/)?$"
+    },
+    {
+      "source": "/role-of-diploma-in-industrial-safety-in-meeting-factory-act-compliance",
+      "destination": "/blog/role-of-diploma-in-industrial-safety-in-meeting-factory-act-compliance/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/role-of-diploma-in-industrial-safety-in-meeting-factory-act-compliance(?:/)?$"
+    },
+    {
+      "source": "/top-recognized-certifications-in-fire-and-industrial-safety-for-career-growth",
+      "destination": "/blog/top-recognized-certifications-in-fire-and-industrial-safety-for-career-growth/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/top-recognized-certifications-in-fire-and-industrial-safety-for-career-growth(?:/)?$"
+    },
+    {
+      "source": "/learn-fire-and-safety-skills-from-anywhere-with-top-online-certified-courses",
+      "destination": "/blog/learn-fire-and-safety-skills-from-anywhere-with-top-online-certified-courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/learn-fire-and-safety-skills-from-anywhere-with-top-online-certified-courses(?:/)?$"
+    },
+    {
+      "source": "/explore-nsdc-approved-fire-and-safety-courses-in-chennai-for-high-demand-jobs",
+      "destination": "/blog/explore-nsdc-approved-fire-and-safety-courses-in-chennai-for-high-demand-jobs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/explore-nsdc-approved-fire-and-safety-courses-in-chennai-for-high-demand-jobs(?:/)?$"
+    },
+    {
+      "source": "/build-a-safer-tomorrow-with-nsdc-certified-fire-and-safety-courses-in-vizag",
+      "destination": "/blog/build-a-safer-tomorrow-with-nsdc-certified-fire-and-safety-courses-in-vizag/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/build-a-safer-tomorrow-with-nsdc-certified-fire-and-safety-courses-in-vizag(?:/)?$"
+    },
+    {
+      "source": "/things-to-know-before-enrolling-in-fire-and-safety-courses",
+      "destination": "/blog/things-to-know-before-enrolling-in-fire-and-safety-courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/things-to-know-before-enrolling-in-fire-and-safety-courses(?:/)?$"
+    },
+    {
+      "source": "/why-petroleum-safety-training-is-crucial-for-oil-and-gas-professionals",
+      "destination": "/blog/why-petroleum-safety-training-is-crucial-for-oil-and-gas-professionals/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-petroleum-safety-training-is-crucial-for-oil-and-gas-professionals(?:/)?$"
+    },
+    {
+      "source": "/how-nsdc-certified-courses-can-boost-your-career-opportunities",
+      "destination": "/blog/how-nsdc-certified-courses-can-boost-your-career-opportunities/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-nsdc-certified-courses-can-boost-your-career-opportunities(?:/)?$"
+    },
+    {
+      "source": "/the-key-difference-between-preventive-action-and-corrective-action-explained",
+      "destination": "/blog/the-key-difference-between-preventive-action-and-corrective-action-explained/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-key-difference-between-preventive-action-and-corrective-action-explained(?:/)?$"
+    },
+    {
+      "source": "/exploring-high-demand-jobs-in-the-fire-and-safety-industry",
+      "destination": "/blog/exploring-high-demand-jobs-in-the-fire-and-safety-industry/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/exploring-high-demand-jobs-in-the-fire-and-safety-industry(?:/)?$"
+    },
+    {
+      "source": "/industrial-safety-practices-to-prevent-major-accidents",
+      "destination": "/blog/industrial-safety-practices-to-prevent-major-accidents/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/industrial-safety-practices-to-prevent-major-accidents(?:/)?$"
+    },
+    {
+      "source": "/how-fire-safety-training-can-save-lives-and-boost-workplace-readiness",
+      "destination": "/blog/how-fire-safety-training-can-save-lives-and-boost-workplace-readiness/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-fire-safety-training-can-save-lives-and-boost-workplace-readiness(?:/)?$"
+    },
+    {
+      "source": "/a-complete-guide-to-building-a-career-through-fire-and-safety-courses",
+      "destination": "/blog/a-complete-guide-to-building-a-career-through-fire-and-safety-courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/a-complete-guide-to-building-a-career-through-fire-and-safety-courses(?:/)?$"
+    },
+    {
+      "source": "/what-you-need-to-know-before-starting-a-career-in-petroleum-safety",
+      "destination": "/blog/what-you-need-to-know-before-starting-a-career-in-petroleum-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/what-you-need-to-know-before-starting-a-career-in-petroleum-safety(?:/)?$"
+    },
+    {
+      "source": "/begin-your-safety-career-with-specialized-assistant-officer-training",
+      "destination": "/blog/begin-your-safety-career-with-specialized-assistant-officer-training/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/begin-your-safety-career-with-specialized-assistant-officer-training(?:/)?$"
+    },
+    {
+      "source": "/step-into-a-leadership-role-with-safety-executive-training-programs",
+      "destination": "/blog/step-into-a-leadership-role-with-safety-executive-training-programs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/step-into-a-leadership-role-with-safety-executive-training-programs(?:/)?$"
+    },
+    {
+      "source": "/how-industry-specific-safety-training-can-help-you-land-better-jobs",
+      "destination": "/blog/how-industry-specific-safety-training-can-help-you-land-better-jobs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-industry-specific-safety-training-can-help-you-land-better-jobs(?:/)?$"
+    },
+    {
+      "source": "/train-for-tomorrow-with-industry-focused-safety-and-risk-management-courses",
+      "destination": "/blog/train-for-tomorrow-with-industry-focused-safety-and-risk-management-courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/train-for-tomorrow-with-industry-focused-safety-and-risk-management-courses(?:/)?$"
+    },
+    {
+      "source": "/everything-you-need-to-know-about-becoming-an-assistant-safety-officer",
+      "destination": "/blog/everything-you-need-to-know-about-becoming-an-assistant-safety-officer/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/everything-you-need-to-know-about-becoming-an-assistant-safety-officer(?:/)?$"
+    },
+    {
+      "source": "/build-a-future-in-safety-management-with-nationally-recognized-programs",
+      "destination": "/blog/build-a-future-in-safety-management-with-nationally-recognized-programs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/build-a-future-in-safety-management-with-nationally-recognized-programs(?:/)?$"
+    },
+    {
+      "source": "/get-trained-to-respond-quickly-with-practical-fire-safety-skills",
+      "destination": "/blog/get-trained-to-respond-quickly-with-practical-fire-safety-skills/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/get-trained-to-respond-quickly-with-practical-fire-safety-skills(?:/)?$"
+    },
+    {
+      "source": "/how-safety-officer-training-equips-you-to-lead-in-industrial-environments",
+      "destination": "/blog/how-safety-officer-training-equips-you-to-lead-in-industrial-environments/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-safety-officer-training-equips-you-to-lead-in-industrial-environments(?:/)?$"
+    },
+    {
+      "source": "/career-boost-with-government-recognized-fire-and-safety-certifications",
+      "destination": "/blog/career-boost-with-government-recognized-fire-and-safety-certifications/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/career-boost-with-government-recognized-fire-and-safety-certifications(?:/)?$"
+    },
+    {
+      "source": "/why-fire-safety-education-is-crucial-for-high-risk-urban-areas",
+      "destination": "/blog/why-fire-safety-education-is-crucial-for-high-risk-urban-areas/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-fire-safety-education-is-crucial-for-high-risk-urban-areas(?:/)?$"
+    },
+    {
+      "source": "/essential-skills-you-gain-from-a-certified-fire-safety-training-program",
+      "destination": "/blog/essential-skills-you-gain-from-a-certified-fire-safety-training-program/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/essential-skills-you-gain-from-a-certified-fire-safety-training-program(?:/)?$"
+    },
+    {
+      "source": "/how-professional-firemman-rescue-operation-training-prepares-you-for-real-life-fire-emergencies",
+      "destination": "/blog/how-professional-firemman-rescue-operation-training-prepares-you-for-real-life-fire-emergencies/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-professional-firemman-rescue-operation-training-prepares-you-for-real-life-fire-emergencies(?:/)?$"
+    },
+    {
+      "source": "/empowering-careers-with-comprehensive-safety-education-at-nifs-india",
+      "destination": "/blog/empowering-careers-with-comprehensive-safety-education-at-nifs-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/empowering-careers-with-comprehensive-safety-education-at-nifs-india(?:/)?$"
+    },
+    {
+      "source": "/skills-that-will-help-you-succeed-as-a-assistant-safety-officer-jobs",
+      "destination": "/blog/skills-that-will-help-you-succeed-as-a-assistant-safety-officer-jobs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/skills-that-will-help-you-succeed-as-a-assistant-safety-officer-jobs(?:/)?$"
+    },
+    {
+      "source": "/what-safety-technicians-do-and-where-they-work",
+      "destination": "/blog/what-safety-technicians-do-and-where-they-work/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/what-safety-technicians-do-and-where-they-work(?:/)?$"
+    },
+    {
+      "source": "/requirements-and-opportunities-for-sub-fire-officer-careers",
+      "destination": "/blog/requirements-and-opportunities-for-sub-fire-officer-careers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/requirements-and-opportunities-for-sub-fire-officer-careers(?:/)?$"
+    },
+    {
+      "source": "/the-role-of-an-auditor-in-fire-and-safety-careers-unveiled",
+      "destination": "/blog/the-role-of-an-auditor-in-fire-and-safety-careers-unveiled/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-role-of-an-auditor-in-fire-and-safety-careers-unveiled(?:/)?$"
+    },
+    {
+      "source": "/the-rise-of-fire-safety-online-courses-in-2025",
+      "destination": "/blog/the-rise-of-fire-safety-online-courses-in-2025/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-rise-of-fire-safety-online-courses-in-2025(?:/)?$"
+    },
+    {
+      "source": "/the-ultimate-course-for-fire-safety-skills-you-cant-ignore",
+      "destination": "/blog/the-ultimate-course-for-fire-safety-skills-you-cant-ignore/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-ultimate-course-for-fire-safety-skills-you-cant-ignore(?:/)?$"
+    },
+    {
+      "source": "/certified-online-courses-to-master-occupational-health-and-safety",
+      "destination": "/blog/certified-online-courses-to-master-occupational-health-and-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/certified-online-courses-to-master-occupational-health-and-safety(?:/)?$"
+    },
+    {
+      "source": "/why-safe-training-and-certification-matter-in-every-industry",
+      "destination": "/blog/why-safe-training-and-certification-matter-in-every-industry/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-safe-training-and-certification-matter-in-every-industry(?:/)?$"
+    },
+    {
+      "source": "/top-picks-for-free-online-safety-courses-you-can-trust",
+      "destination": "/blog/top-picks-for-free-online-safety-courses-you-can-trust/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/top-picks-for-free-online-safety-courses-you-can-trust(?:/)?$"
+    },
+    {
+      "source": "/elementor-6959",
+      "destination": "/blog/elementor-6959/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/elementor-6959(?:/)?$"
+    },
+    {
+      "source": "/safety-courses-that-can-save-lives-and-boost-careers",
+      "destination": "/blog/safety-courses-that-can-save-lives-and-boost-careers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-courses-that-can-save-lives-and-boost-careers(?:/)?$"
+    },
+    {
+      "source": "/enhance-workplace-safety-with-online-safety-training-courses",
+      "destination": "/blog/enhance-workplace-safety-with-online-safety-training-courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/enhance-workplace-safety-with-online-safety-training-courses(?:/)?$"
+    },
+    {
+      "source": "/mba-in-safety-management-a-career-path-to-leadership-in-workplace-safety",
+      "destination": "/blog/mba-in-safety-management-a-career-path-to-leadership-in-workplace-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/mba-in-safety-management-a-career-path-to-leadership-in-workplace-safety(?:/)?$"
+    },
+    {
+      "source": "/nsqf-courses-at-nifs-boost-your-career-with-job-oriented-training",
+      "destination": "/blog/nsqf-courses-at-nifs-boost-your-career-with-job-oriented-training/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nsqf-courses-at-nifs-boost-your-career-with-job-oriented-training(?:/)?$"
+    },
+    {
+      "source": "/why-safety-engineering-courses-by-nifs-are-your-best-for-a-secure-future",
+      "destination": "/blog/why-safety-engineering-courses-by-nifs-are-your-best-for-a-secure-future/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-safety-engineering-courses-by-nifs-are-your-best-for-a-secure-future(?:/)?$"
+    },
+    {
+      "source": "/pg-diploma-in-health-safety-environment-pg-dhse-at-nifs-your-gateway-to-a-secure-career",
+      "destination": "/blog/pg-diploma-in-health-safety-environment-pg-dhse-at-nifs-your-gateway-to-a-secure-career/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/pg-diploma-in-health-safety-environment-pg-dhse-at-nifs-your-gateway-to-a-secure-career(?:/)?$"
+    },
+    {
+      "source": "/dhse-diploma-in-health-safety-and-environment-at-nifs-your-gateway-to-a-safer-tomorrow",
+      "destination": "/blog/dhse-diploma-in-health-safety-and-environment-at-nifs-your-gateway-to-a-safer-tomorrow/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/dhse-diploma-in-health-safety-and-environment-at-nifs-your-gateway-to-a-safer-tomorrow(?:/)?$"
+    },
+    {
+      "source": "/become-a-safety-hero-join-the-safety-coordinator-course-at-nifs",
+      "destination": "/blog/become-a-safety-hero-join-the-safety-coordinator-course-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/become-a-safety-hero-join-the-safety-coordinator-course-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/build-your-future-with-nsqf-courses-at-nifs",
+      "destination": "/blog/build-your-future-with-nsqf-courses-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/build-your-future-with-nsqf-courses-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/advance-your-career-with-an-advanced-diploma-in-industrial-safety-adis-at-nifs",
+      "destination": "/blog/advance-your-career-with-an-advanced-diploma-in-industrial-safety-adis-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/advance-your-career-with-an-advanced-diploma-in-industrial-safety-adis-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/everything-you-need-to-know-about-pursuing-a-safety-officer-course",
+      "destination": "/blog/everything-you-need-to-know-about-pursuing-a-safety-officer-course/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/everything-you-need-to-know-about-pursuing-a-safety-officer-course(?:/)?$"
+    },
+    {
+      "source": "/adfs-advanced-diploma-in-fire-and-safety-you-can-start-a-solid-career-while-protecting-safety",
+      "destination": "/blog/adfs-advanced-diploma-in-fire-and-safety-you-can-start-a-solid-career-while-protecting-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/adfs-advanced-diploma-in-fire-and-safety-you-can-start-a-solid-career-while-protecting-safety(?:/)?$"
+    },
+    {
+      "source": "/build-a-safe-future-enroll-in-the-health-and-safety-officer-course-at-nifs",
+      "destination": "/blog/build-a-safe-future-enroll-in-the-health-and-safety-officer-course-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/build-a-safe-future-enroll-in-the-health-and-safety-officer-course-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/boost-up-your-career-in-fire-safety-management-course-by-choosing-a-right-place-at-nifs",
+      "destination": "/blog/boost-up-your-career-in-fire-safety-management-course-by-choosing-a-right-place-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/boost-up-your-career-in-fire-safety-management-course-by-choosing-a-right-place-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/ad-qhse-advanced-diploma-in-quality-health-safety-and-environment-2",
+      "destination": "/blog/ad-qhse-advanced-diploma-in-quality-health-safety-and-environment-2/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/ad-qhse-advanced-diploma-in-quality-health-safety-and-environment-2(?:/)?$"
+    },
+    {
+      "source": "/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university",
+      "destination": "/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university(?:/)?$"
+    },
+    {
+      "source": "/ad-qhse-advanced-diploma-in-quality-health-safety-and-environment",
+      "destination": "/blog/ad-qhse-advanced-diploma-in-quality-health-safety-and-environment/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/ad-qhse-advanced-diploma-in-quality-health-safety-and-environment(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-jobs-what-to-study-during-college-to-land-your-dream-job",
+      "destination": "/blog/fire-and-safety-jobs-what-to-study-during-college-to-land-your-dream-job/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-jobs-what-to-study-during-college-to-land-your-dream-job(?:/)?$"
+    },
+    {
+      "source": "/enroll-in-ccfs-certificate-course-in-fire-safety-at-nifs",
+      "destination": "/blog/enroll-in-ccfs-certificate-course-in-fire-safety-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/enroll-in-ccfs-certificate-course-in-fire-safety-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/explore-exciting-careers-health-and-environmental-safety-officer-jobs",
+      "destination": "/blog/explore-exciting-careers-health-and-environmental-safety-officer-jobs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/explore-exciting-careers-health-and-environmental-safety-officer-jobs(?:/)?$"
+    },
+    {
+      "source": "/unlock-your-career-potential-with-industrial-safety-jobs",
+      "destination": "/blog/unlock-your-career-potential-with-industrial-safety-jobs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/unlock-your-career-potential-with-industrial-safety-jobs(?:/)?$"
+    },
+    {
+      "source": "/top-residential-fire-safety-solutions-to-keep-your-home-protected",
+      "destination": "/blog/top-residential-fire-safety-solutions-to-keep-your-home-protected/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/top-residential-fire-safety-solutions-to-keep-your-home-protected(?:/)?$"
+    },
+    {
+      "source": "/fireman-rescue-operations-saving-lives-protecting-property-and-safeguarding-the-environment",
+      "destination": "/blog/fireman-rescue-operations-saving-lives-protecting-property-and-safeguarding-the-environment/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fireman-rescue-operations-saving-lives-protecting-property-and-safeguarding-the-environment(?:/)?$"
+    },
+    {
+      "source": "/correction-vs-corrective-action-vs-preventive-action-preliminary-concepts-for-safety-at-workplace",
+      "destination": "/blog/correction-vs-corrective-action-vs-preventive-action-preliminary-concepts-for-safety-at-workplace/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/correction-vs-corrective-action-vs-preventive-action-preliminary-concepts-for-safety-at-workplace(?:/)?$"
+    },
+    {
+      "source": "/fire-risk-assessment-for-businesses-protecting-your-workplace-and-employees",
+      "destination": "/blog/fire-risk-assessment-for-businesses-protecting-your-workplace-and-employees/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-risk-assessment-for-businesses-protecting-your-workplace-and-employees(?:/)?$"
+    },
+    {
+      "source": "/why-is-it-important-for-your-business-to-hire-commercial-fire-protection-services",
+      "destination": "/blog/why-is-it-important-for-your-business-to-hire-commercial-fire-protection-services/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-is-it-important-for-your-business-to-hire-commercial-fire-protection-services(?:/)?$"
+    },
+    {
+      "source": "/employment-in-fire-and-safety-aspiring-to-a-safe-career-through-your-gateway",
+      "destination": "/blog/employment-in-fire-and-safety-aspiring-to-a-safe-career-through-your-gateway/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/employment-in-fire-and-safety-aspiring-to-a-safe-career-through-your-gateway(?:/)?$"
+    },
+    {
+      "source": "/the-future-of-fire-fighting-trends-you-need-to-know",
+      "destination": "/blog/the-future-of-fire-fighting-trends-you-need-to-know/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-future-of-fire-fighting-trends-you-need-to-know(?:/)?$"
+    },
+    {
+      "source": "/exploring-career-opportunities-in-fire-safety-jobs-roles-skills-responsibilities-and-certification",
+      "destination": "/blog/exploring-career-opportunities-in-fire-safety-jobs-roles-skills-responsibilities-and-certification/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/exploring-career-opportunities-in-fire-safety-jobs-roles-skills-responsibilities-and-certification(?:/)?$"
+    },
+    {
+      "source": "/phd-in-fire-and-safety-at-nifs-a-comprehensive-guide",
+      "destination": "/blog/phd-in-fire-and-safety-at-nifs-a-comprehensive-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/phd-in-fire-and-safety-at-nifs-a-comprehensive-guide(?:/)?$"
+    },
+    {
+      "source": "/masters-degree-in-fire-and-safety-at-nifs-a-complete-guide",
+      "destination": "/blog/masters-degree-in-fire-and-safety-at-nifs-a-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/masters-degree-in-fire-and-safety-at-nifs-a-complete-guide(?:/)?$"
+    },
+    {
+      "source": "/glossary-of-essential-fire-safety-terms-part-2-advanced-concepts-and-key-definitions",
+      "destination": "/blog/glossary-of-essential-fire-safety-terms-part-2-advanced-concepts-and-key-definitions/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/glossary-of-essential-fire-safety-terms-part-2-advanced-concepts-and-key-definitions(?:/)?$"
+    },
+    {
+      "source": "/dual-diploma-in-fire-and-safety-vizag",
+      "destination": "/blog/dual-diploma-in-fire-and-safety-vizag/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/dual-diploma-in-fire-and-safety-vizag(?:/)?$"
+    },
+    {
+      "source": "/the-importance-of-an-industrial-safety-course",
+      "destination": "/blog/the-importance-of-an-industrial-safety-course/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-importance-of-an-industrial-safety-course(?:/)?$"
+    },
+    {
+      "source": "/fire-fighting-course-a-comprehensive-guide-for-professionals",
+      "destination": "/blog/fire-fighting-course-a-comprehensive-guide-for-professionals/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-fighting-course-a-comprehensive-guide-for-professionals(?:/)?$"
+    },
+    {
+      "source": "/building-a-safer-tomorrow-the-role-of-fire-and-safety-training-in-modern-workplaces",
+      "destination": "/blog/building-a-safer-tomorrow-the-role-of-fire-and-safety-training-in-modern-workplaces/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/building-a-safer-tomorrow-the-role-of-fire-and-safety-training-in-modern-workplaces(?:/)?$"
+    },
+    {
+      "source": "/top-5-benefits-of-basic-safety-training-for-your-workforce",
+      "destination": "/blog/top-5-benefits-of-basic-safety-training-for-your-workforce/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/top-5-benefits-of-basic-safety-training-for-your-workforce(?:/)?$"
+    },
+    {
+      "source": "/navigating-fire-safety-regulations-compliance-strategies-for-organizations",
+      "destination": "/blog/navigating-fire-safety-regulations-compliance-strategies-for-organizations/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/navigating-fire-safety-regulations-compliance-strategies-for-organizations(?:/)?$"
+    },
+    {
+      "source": "/the-importance-of-fire-suppression-system-maintenance-a-comprehensive-guide",
+      "destination": "/blog/the-importance-of-fire-suppression-system-maintenance-a-comprehensive-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-importance-of-fire-suppression-system-maintenance-a-comprehensive-guide(?:/)?$"
+    },
+    {
+      "source": "/a-comprehensive-guide-to-fire-suppression-equipment-types-usage-and-benefits",
+      "destination": "/blog/a-comprehensive-guide-to-fire-suppression-equipment-types-usage-and-benefits/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/a-comprehensive-guide-to-fire-suppression-equipment-types-usage-and-benefits(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-jobs-in-india-the-courses-offered-at-nifs",
+      "destination": "/blog/fire-and-safety-jobs-in-india-the-courses-offered-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-jobs-in-india-the-courses-offered-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/how-to-use-a-fire-extinguisher-your-complete-guide-to-fire-safety",
+      "destination": "/blog/how-to-use-a-fire-extinguisher-your-complete-guide-to-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-use-a-fire-extinguisher-your-complete-guide-to-fire-safety(?:/)?$"
+    },
+    {
+      "source": "/a-complete-guide-on-fire-courses-at-nifs",
+      "destination": "/blog/a-complete-guide-on-fire-courses-at-nifs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/a-complete-guide-on-fire-courses-at-nifs(?:/)?$"
+    },
+    {
+      "source": "/mastering-fire-safety-a-comprehensive-glossary-for-protecting-lives-and-property",
+      "destination": "/blog/mastering-fire-safety-a-comprehensive-glossary-for-protecting-lives-and-property/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/mastering-fire-safety-a-comprehensive-glossary-for-protecting-lives-and-property(?:/)?$"
+    },
+    {
+      "source": "/industrial-safety-course-in-bhubaneswar-best-institute-certifications-and-career-opportunities",
+      "destination": "/blog/industrial-safety-course-in-bhubaneswar-best-institute-certifications-and-career-opportunities/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/industrial-safety-course-in-bhubaneswar-best-institute-certifications-and-career-opportunities(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-courses-in-india-at-nifs-building-a-secure-future",
+      "destination": "/blog/fire-and-safety-courses-in-india-at-nifs-building-a-secure-future/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-courses-in-india-at-nifs-building-a-secure-future(?:/)?$"
+    },
+    {
+      "source": "/elements-of-developing-a-remarkable-safety-culture-at-the-workplace",
+      "destination": "/blog/elements-of-developing-a-remarkable-safety-culture-at-the-workplace/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/elements-of-developing-a-remarkable-safety-culture-at-the-workplace(?:/)?$"
+    },
+    {
+      "source": "/nifs-is-the-right-place-to-help-unleash-your-career-prowess-through-the-best-sbtet-courses",
+      "destination": "/blog/nifs-is-the-right-place-to-help-unleash-your-career-prowess-through-the-best-sbtet-courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nifs-is-the-right-place-to-help-unleash-your-career-prowess-through-the-best-sbtet-courses(?:/)?$"
+    },
+    {
+      "source": "/advanced-diploma-in-industrial-safety-a-comprehensive-guide-for-nifs-aspirants",
+      "destination": "/blog/advanced-diploma-in-industrial-safety-a-comprehensive-guide-for-nifs-aspirants/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/advanced-diploma-in-industrial-safety-a-comprehensive-guide-for-nifs-aspirants(?:/)?$"
+    },
+    {
+      "source": "/why-to-choose-amu-courses-at-nifs-institute-a-students-perspective",
+      "destination": "/blog/why-to-choose-amu-courses-at-nifs-institute-a-students-perspective/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-to-choose-amu-courses-at-nifs-institute-a-students-perspective(?:/)?$"
+    },
+    {
+      "source": "/exploring-anu-courses-offered-by-nifs-pathways-to-academic-excellence",
+      "destination": "/blog/exploring-anu-courses-offered-by-nifs-pathways-to-academic-excellence/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/exploring-anu-courses-offered-by-nifs-pathways-to-academic-excellence(?:/)?$"
+    },
+    {
+      "source": "/nsdc-courses-offered-by-nifs-bridging-learning-through-online-and-offline-modes",
+      "destination": "/blog/nsdc-courses-offered-by-nifs-bridging-learning-through-online-and-offline-modes/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nsdc-courses-offered-by-nifs-bridging-learning-through-online-and-offline-modes(?:/)?$"
+    },
+    {
+      "source": "/exploring-the-world-of-safety-and-management-courses-career-opportunities-and-institutes-in-india",
+      "destination": "/blog/exploring-the-world-of-safety-and-management-courses-career-opportunities-and-institutes-in-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/exploring-the-world-of-safety-and-management-courses-career-opportunities-and-institutes-in-india(?:/)?$"
+    },
+    {
+      "source": "/improve-your-career-with-safety-management-course-in-nifs-institute",
+      "destination": "/blog/improve-your-career-with-safety-management-course-in-nifs-institute/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/improve-your-career-with-safety-management-course-in-nifs-institute(?:/)?$"
+    },
+    {
+      "source": "/why-you-should-consider-a-career-in-industrial-safety-training-options-and-benefits",
+      "destination": "/blog/why-you-should-consider-a-career-in-industrial-safety-training-options-and-benefits/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/why-you-should-consider-a-career-in-industrial-safety-training-options-and-benefits(?:/)?$"
+    },
+    {
+      "source": "/7-reasons-to-consider-enrolling-in-an-advanced-diploma-in-industrial-safety-adis-program",
+      "destination": "/blog/7-reasons-to-consider-enrolling-in-an-advanced-diploma-in-industrial-safety-adis-program/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/7-reasons-to-consider-enrolling-in-an-advanced-diploma-in-industrial-safety-adis-program(?:/)?$"
+    },
+    {
+      "source": "/the-importance-of-petroleum-safety-training-a-look-inside-nifs-institute",
+      "destination": "/blog/the-importance-of-petroleum-safety-training-a-look-inside-nifs-institute/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/the-importance-of-petroleum-safety-training-a-look-inside-nifs-institute(?:/)?$"
+    },
+    {
+      "source": "/a-promising-future-the-job-market-for-fire-and-safety-professionals-in-india",
+      "destination": "/blog/a-promising-future-the-job-market-for-fire-and-safety-professionals-in-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/a-promising-future-the-job-market-for-fire-and-safety-professionals-in-india(?:/)?$"
+    },
+    {
+      "source": "/elevate-your-career-with-premier-fire-and-safety-courses-in-bangalore",
+      "destination": "/blog/elevate-your-career-with-premier-fire-and-safety-courses-in-bangalore/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/elevate-your-career-with-premier-fire-and-safety-courses-in-bangalore(?:/)?$"
+    },
+    {
+      "source": "/mastering-fire-safety-with-nifs-indias-industrial-safety-course-in-secunderabad",
+      "destination": "/blog/mastering-fire-safety-with-nifs-indias-industrial-safety-course-in-secunderabad/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/mastering-fire-safety-with-nifs-indias-industrial-safety-course-in-secunderabad(?:/)?$"
+    },
+    {
+      "source": "/lighten-your-future-in-fire-safety-a-guide-to-fire-and-safety-course-admissions-in-india-2024",
+      "destination": "/blog/lighten-your-future-in-fire-safety-a-guide-to-fire-and-safety-course-admissions-in-india-2024/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/lighten-your-future-in-fire-safety-a-guide-to-fire-and-safety-course-admissions-in-india-2024(?:/)?$"
+    },
+    {
+      "source": "/safety-and-security-pursue-a-diploma-in-industrial-safety-course-in-calicut-kerala-with-guaranteed-job-placement",
+      "destination": "/blog/safety-and-security-pursue-a-diploma-in-industrial-safety-course-in-calicut-kerala-with-guaranteed-job-placement/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-and-security-pursue-a-diploma-in-industrial-safety-course-in-calicut-kerala-with-guaranteed-job-placement(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-management-course-with-certification-and-job-placement-in-thrissur-kerala",
+      "destination": "/blog/fire-and-safety-management-course-with-certification-and-job-placement-in-thrissur-kerala/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-management-course-with-certification-and-job-placement-in-thrissur-kerala(?:/)?$"
+    },
+    {
+      "source": "/guide-to-pursue-a-diploma-in-industrial-safety-course-at-trivandrum-kerala",
+      "destination": "/blog/guide-to-pursue-a-diploma-in-industrial-safety-course-at-trivandrum-kerala/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/guide-to-pursue-a-diploma-in-industrial-safety-course-at-trivandrum-kerala(?:/)?$"
+    },
+    {
+      "source": "/mastering-safety-regulations-diploma-in-industrial-safety-course-in-kochi-kerala",
+      "destination": "/blog/mastering-safety-regulations-diploma-in-industrial-safety-course-in-kochi-kerala/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/mastering-safety-regulations-diploma-in-industrial-safety-course-in-kochi-kerala(?:/)?$"
+    },
+    {
+      "source": "/navigating-safety-careers-choosing-the-right-institute-for-fire-and-safety-courses-with-certification-in-kolkata-west-bengal",
+      "destination": "/blog/navigating-safety-careers-choosing-the-right-institute-for-fire-and-safety-courses-with-certification-in-kolkata-west-bengal/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/navigating-safety-careers-choosing-the-right-institute-for-fire-and-safety-courses-with-certification-in-kolkata-west-bengal(?:/)?$"
+    },
+    {
+      "source": "/charting-your-career-how-to-pick-the-perfect-institute-for-a-diploma-in-industrial-safety-course-in-ankleshwar-gujarat",
+      "destination": "/blog/charting-your-career-how-to-pick-the-perfect-institute-for-a-diploma-in-industrial-safety-course-in-ankleshwar-gujarat/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/charting-your-career-how-to-pick-the-perfect-institute-for-a-diploma-in-industrial-safety-course-in-ankleshwar-gujarat(?:/)?$"
+    },
+    {
+      "source": "/get-certified-for-industrial-safety-course-by-nifs-in-surat-gujarat",
+      "destination": "/blog/get-certified-for-industrial-safety-course-by-nifs-in-surat-gujarat/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/get-certified-for-industrial-safety-course-by-nifs-in-surat-gujarat(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-courses-in-coimbatore",
+      "destination": "/blog/fire-and-safety-courses-in-coimbatore/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-courses-in-coimbatore(?:/)?$"
+    },
+    {
+      "source": "/how-to-choose-a-right-institute-for-diploma-course-in-fire-and-safety-in-ahmedabad-gujarat",
+      "destination": "/blog/how-to-choose-a-right-institute-for-diploma-course-in-fire-and-safety-in-ahmedabad-gujarat/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-choose-a-right-institute-for-diploma-course-in-fire-and-safety-in-ahmedabad-gujarat(?:/)?$"
+    },
+    {
+      "source": "/fire-safety-management-training-and-job-placement-services-in-bhubaneswar",
+      "destination": "/blog/fire-safety-management-training-and-job-placement-services-in-bhubaneswar/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-safety-management-training-and-job-placement-services-in-bhubaneswar(?:/)?$"
+    },
+    {
+      "source": "/unlock-exciting-career-opportunities-in-fire-safety-management-enroll-in-our-job-placement-course-in-hosur-tamil-nadu",
+      "destination": "/blog/unlock-exciting-career-opportunities-in-fire-safety-management-enroll-in-our-job-placement-course-in-hosur-tamil-nadu/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/unlock-exciting-career-opportunities-in-fire-safety-management-enroll-in-our-job-placement-course-in-hosur-tamil-nadu(?:/)?$"
+    },
+    {
+      "source": "/launching-your-career-everything-you-need-to-know-about-safety-management-training-with-job-placement-in-trichy-tamil-nadu",
+      "destination": "/blog/launching-your-career-everything-you-need-to-know-about-safety-management-training-with-job-placement-in-trichy-tamil-nadu/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/launching-your-career-everything-you-need-to-know-about-safety-management-training-with-job-placement-in-trichy-tamil-nadu(?:/)?$"
+    },
+    {
+      "source": "/a-comprehensive-guide-to-choosing-the-best-institute-of-fire-and-safety-courses-in-mumbai",
+      "destination": "/blog/a-comprehensive-guide-to-choosing-the-best-institute-of-fire-and-safety-courses-in-mumbai/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/a-comprehensive-guide-to-choosing-the-best-institute-of-fire-and-safety-courses-in-mumbai(?:/)?$"
+    },
+    {
+      "source": "/choosing-the-best-institute-for-fire-and-safety-course-in-guntur-your-guide-to-a-successful-career",
+      "destination": "/blog/choosing-the-best-institute-for-fire-and-safety-course-in-guntur-your-guide-to-a-successful-career/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/choosing-the-best-institute-for-fire-and-safety-course-in-guntur-your-guide-to-a-successful-career(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-institute-in-nellore-with-100-job-placement",
+      "destination": "/blog/fire-and-safety-institute-in-nellore-with-100-job-placement/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-institute-in-nellore-with-100-job-placement(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-courses-in-vijayawada-a-path-to-secure-future",
+      "destination": "/blog/fire-and-safety-courses-in-vijayawada-a-path-to-secure-future/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-courses-in-vijayawada-a-path-to-secure-future(?:/)?$"
+    },
+    {
+      "source": "/unleashing-your-potential-how-a-fire-and-safety-course-in-chennai-can-boost-your-career",
+      "destination": "/blog/unleashing-your-potential-how-a-fire-and-safety-course-in-chennai-can-boost-your-career/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/unleashing-your-potential-how-a-fire-and-safety-course-in-chennai-can-boost-your-career(?:/)?$"
+    },
+    {
+      "source": "/fire-and-safety-courses-in-hyderabad-enhancing-workplace-safety",
+      "destination": "/blog/fire-and-safety-courses-in-hyderabad-enhancing-workplace-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/fire-and-safety-courses-in-hyderabad-enhancing-workplace-safety(?:/)?$"
+    },
+    {
+      "source": "/unlocking-a-fiery-career-exploring-opportunities-and-qualifications-for-aspiring-fire-and-safety-engineers-in-india",
+      "destination": "/blog/unlocking-a-fiery-career-exploring-opportunities-and-qualifications-for-aspiring-fire-and-safety-engineers-in-india/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/unlocking-a-fiery-career-exploring-opportunities-and-qualifications-for-aspiring-fire-and-safety-engineers-in-india(?:/)?$"
+    },
+    {
+      "source": "/safety-first-the-imperative-of-fire-and-safety-courses-in-all-industries",
+      "destination": "/blog/safety-first-the-imperative-of-fire-and-safety-courses-in-all-industries/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-first-the-imperative-of-fire-and-safety-courses-in-all-industries(?:/)?$"
+    },
+    {
+      "source": "/safety-intelligence-5d-leadership-model",
+      "destination": "/blog/safety-intelligence-5d-leadership-model/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-intelligence-5d-leadership-model(?:/)?$"
+    },
+    {
+      "source": "/safety-is-not-an-expense-cheapest-insurance",
+      "destination": "/blog/safety-is-not-an-expense-cheapest-insurance/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-is-not-an-expense-cheapest-insurance(?:/)?$"
+    },
+    {
+      "source": "/nebosh-iosh-vs-sbtet-adis-pdis-what-safety-students-must-know",
+      "destination": "/blog/nebosh-iosh-vs-sbtet-adis-pdis-what-safety-students-must-know/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nebosh-iosh-vs-sbtet-adis-pdis-what-safety-students-must-know(?:/)?$"
+    },
+    {
+      "source": "/certificate-course-in-fire-safety",
+      "destination": "/courses/certificate-course-in-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/certificate-course-in-fire-safety(?:/)?$"
+    },
+    {
+      "source": "/diploma-in-fire-safety",
+      "destination": "/courses/diploma-in-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/diploma-in-fire-safety(?:/)?$"
+    },
+    {
+      "source": "/diploma-in-health-safety-environment",
+      "destination": "/courses/diploma-in-health-safety-environment/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/diploma-in-health-safety-environment(?:/)?$"
+    },
+    {
+      "source": "/advanced-diploma-in-fire-safety-adfs",
+      "destination": "/courses/advanced-diploma-in-fire-safety-adfs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/advanced-diploma-in-fire-safety-adfs(?:/)?$"
+    },
+    {
+      "source": "/advanced-diploma-in-industrial-safety-adis",
+      "destination": "/courses/advanced-diploma-in-industrial-safety-adis/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/advanced-diploma-in-industrial-safety-adis(?:/)?$"
+    },
+    {
+      "source": "/pg-diploma-in-fire-safety-pg-dfs",
+      "destination": "/courses/pg-diploma-in-fire-safety-pg-dfs/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/pg-diploma-in-fire-safety-pg-dfs(?:/)?$"
+    },
+    {
+      "source": "/pg-diploma-in-health-safety-environment-pg-dhse",
+      "destination": "/courses/pg-diploma-in-health-safety-environment-pg-dhse/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/pg-diploma-in-health-safety-environment-pg-dhse(?:/)?$"
+    },
+    {
+      "source": "/b-sc-in-fire-industrial-safety",
+      "destination": "/courses/b-sc-in-fire-industrial-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/b-sc-in-fire-industrial-safety(?:/)?$"
+    },
+    {
+      "source": "/b-sc-honours-in-fire-industrial-safety",
+      "destination": "/courses/b-sc-honours-in-fire-industrial-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/b-sc-honours-in-fire-industrial-safety(?:/)?$"
+    },
+    {
+      "source": "/nebosh-igc",
+      "destination": "/courses/nebosh-igc/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nebosh-igc(?:/)?$"
+    },
+    {
+      "source": "/diploma-in-fire-safety-dfs",
+      "destination": "/courses/diploma-in-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/diploma-in-fire-safety-dfs(?:/)?$"
+    },
+    {
+      "source": "/certificate-course-in-fire-safety-ccfs",
+      "destination": "/courses/certificate-course-in-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/certificate-course-in-fire-safety-ccfs(?:/)?$"
+    },
+    {
+      "source": "/sbtet-certificate-course-in-industrial-safety",
+      "destination": "/courses/certificate-course-in-fire-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/sbtet-certificate-course-in-industrial-safety(?:/)?$"
+    },
+    {
+      "source": "/nebosh-course",
+      "destination": "/courses/nebosh-igc/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nebosh-course(?:/)?$"
+    },
+    {
+      "source": "/nebosh-training",
+      "destination": "/courses/nebosh-igc/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nebosh-training(?:/)?$"
+    },
+    {
+      "source": "/gallery/infrastructure",
+      "destination": "/gallery/?category=infrastructure",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/infrastructure(?:/)?$"
+    },
+    {
+      "source": "/gallery/study-tours-gallery",
+      "destination": "/gallery/?category=study-tours-gallery",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/study-tours-gallery(?:/)?$"
+    },
+    {
+      "source": "/gallery/industrial-visit-gallery",
+      "destination": "/gallery/?category=industrial-visit-gallery",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/industrial-visit-gallery(?:/)?$"
+    },
+    {
+      "source": "/gallery/corporate-yard-gallery",
+      "destination": "/gallery/?category=corporate-yard-gallery",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/corporate-yard-gallery(?:/)?$"
+    },
+    {
+      "source": "/gallery/in-house-training",
+      "destination": "/gallery/?category=in-house-training",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/in-house-training(?:/)?$"
+    },
+    {
+      "source": "/gallery/achievements",
+      "destination": "/gallery/?category=achievements",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/achievements(?:/)?$"
+    },
+    {
+      "source": "/gallery/graduation-celebration",
+      "destination": "/gallery/?category=graduation-celebration",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/graduation-celebration(?:/)?$"
+    },
+    {
+      "source": "/gallery/guest-lectures-gallery",
+      "destination": "/gallery/?category=guest-lectures-gallery",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/guest-lectures-gallery(?:/)?$"
+    },
+    {
+      "source": "/gallery/events",
+      "destination": "/gallery/?category=events",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/events(?:/)?$"
+    },
+    {
+      "source": "/gallery/campus-drive",
+      "destination": "/gallery/?category=campus-drive",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/gallery/campus-drive(?:/)?$"
+    },
+    {
+      "source": "/recognition-gallery",
+      "destination": "/gallery/?category=recognition-gallery",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/recognition-gallery(?:/)?$"
+    },
+    {
+      "source": "/practical-training-yard",
+      "destination": "/gallery/practical-training-yard/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/practical-training-yard(?:/)?$"
+    },
+    {
+      "source": "/nifs-visakhapatnam",
+      "destination": "/centers/visakhapatnam/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nifs-visakhapatnam(?:/)?$"
+    },
+    {
+      "source": "/vizag",
+      "destination": "/centers/visakhapatnam/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/vizag(?:/)?$"
+    },
+    {
+      "source": "/visakhapatnam",
+      "destination": "/centers/visakhapatnam/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/visakhapatnam(?:/)?$"
+    },
+    {
+      "source": "/centers/chandigarh",
+      "destination": "/centers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/centers/chandigarh(?:/)?$"
+    },
+    {
+      "source": "/centers/chandigarh-2",
+      "destination": "/centers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/centers/chandigarh-2(?:/)?$"
+    },
+    {
+      "source": "/centers/dehradun",
+      "destination": "/centers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/centers/dehradun(?:/)?$"
+    },
+    {
+      "source": "/centers/hamirpur",
+      "destination": "/centers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/centers/hamirpur(?:/)?$"
+    },
+    {
+      "source": "/centers/borivali-w-mumbai-/",
+      "destination": "/centers/borivali-w-mumbai/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/centers/borivali-w-mumbai-/(?:/)?$"
+    },
+    {
+      "source": "/centers/vashi-navi-mumbai-/",
+      "destination": "/centers/vashi-navi-mumbai/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/centers/vashi-navi-mumbai-/(?:/)?$"
+    },
+    {
+      "source": "/safety-officer-salary-in-india",
+      "destination": "/blog/safety-officer-salary-in-india-2026-complete-guide/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-officer-salary-in-india(?:/)?$"
+    },
+    {
+      "source": "/blog/fire-safety-courses-after-12th",
+      "destination": "/blog/top-fire-and-safety-courses-after-10th-12th-graduation-2026/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/blog/fire-safety-courses-after-12th(?:/)?$"
+    },
+    {
+      "source": "/safety-officer-course-after-12th",
+      "destination": "/blog/top-fire-and-safety-courses-after-10th-12th-graduation-2026/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/safety-officer-course-after-12th(?:/)?$"
+    },
+    {
+      "source": "/nifs-:city([a-z-]+)",
+      "destination": "/centers/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nifs-([a-z-]+)(?:/)?$"
+    },
+    {
+      "source": "/category/safety-officer-course",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/category/safety-officer-course(?:/)?$"
+    },
+    {
+      "source": "/courses/nebosh-igc",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/courses/nebosh-igc(?:/)?$"
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/blog/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/tag(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/blog/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/category(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/how-to-apply",
+      "destination": "/admissions/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/how-to-apply(?:/)?$"
+    },
+    {
+      "source": "/job-openings",
+      "destination": "/placements/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/job-openings(?:/)?$"
+    },
+    {
+      "source": "/jobs",
+      "destination": "/placements/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/jobs(?:/)?$"
+    },
+    {
+      "source": "/online-courses",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/online-courses(?:/)?$"
+    },
+    {
+      "source": "/offline-courses",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/offline-courses(?:/)?$"
+    },
+    {
+      "source": "/nsdc-courses",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/nsdc-courses(?:/)?$"
+    },
+    {
+      "source": "/sbtet",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/sbtet(?:/)?$"
+    },
+    {
+      "source": "/annamalai-university-courses",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/annamalai-university-courses(?:/)?$"
+    },
+    {
+      "source": "/acharya-nagarjuna-university-courses",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/acharya-nagarjuna-university-courses(?:/)?$"
+    },
+    {
+      "source": "/mba-in-safety-management",
+      "destination": "/courses/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/mba-in-safety-management(?:/)?$"
+    },
+    {
+      "source": "/b-sc-in-health-safety-environment",
+      "destination": "/courses/b-sc-in-fire-industrial-safety/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/b-sc-in-health-safety-environment(?:/)?$"
+    },
+    {
+      "source": "/about/mission-vision",
+      "destination": "/about/vision-mission/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/about/mission-vision(?:/)?$"
+    },
+    {
+      "source": "/about/benefits",
+      "destination": "/about/company-profile/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/about/benefits(?:/)?$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/about/[slug]",
+      "regex": "^/about/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/about/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/enquiry/draft/[id]",
+      "regex": "^/api/enquiry/draft/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/enquiry/draft/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/blog/[slug]",
+      "regex": "^/blog/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/blog/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/centers/[city]",
+      "regex": "^/centers/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcity": "nxtPcity"
+      },
+      "namedRegex": "^/centers/(?<nxtPcity>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/courses/[slug]",
+      "regex": "^/courses/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/courses/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/dashboard/content/[id]/edit",
+      "regex": "^/dashboard/content/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/content/(?<nxtPid>[^/]+?)/edit(?:/)?$"
+    },
+    {
+      "page": "/dashboard/course-exams/[id]/certificate",
+      "regex": "^/dashboard/course\\-exams/([^/]+?)/certificate(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/course\\-exams/(?<nxtPid>[^/]+?)/certificate(?:/)?$"
+    },
+    {
+      "page": "/dashboard/jobs/[id]",
+      "regex": "^/dashboard/jobs/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/jobs/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/industrial-services/[slug]",
+      "regex": "^/industrial\\-services/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/industrial\\-services/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/placements/jobs/[slug]",
+      "regex": "^/placements/jobs/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/placements/jobs/(?<nxtPslug>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/about/governance",
+      "regex": "^/about/governance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about/governance(?:/)?$"
+    },
+    {
+      "page": "/abroad-students",
+      "regex": "^/abroad\\-students(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/abroad\\-students(?:/)?$"
+    },
+    {
+      "page": "/admissions",
+      "regex": "^/admissions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admissions(?:/)?$"
+    },
+    {
+      "page": "/api/abroad-enquiry",
+      "regex": "^/api/abroad\\-enquiry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/abroad\\-enquiry(?:/)?$"
+    },
+    {
+      "page": "/api/agent/chat",
+      "regex": "^/api/agent/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/agent/chat(?:/)?$"
+    },
+    {
+      "page": "/api/agent/code-fix/apply",
+      "regex": "^/api/agent/code\\-fix/apply(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/agent/code\\-fix/apply(?:/)?$"
+    },
+    {
+      "page": "/api/agent/code-fix/discard",
+      "regex": "^/api/agent/code\\-fix/discard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/agent/code\\-fix/discard(?:/)?$"
+    },
+    {
+      "page": "/api/agent/code-fix/propose",
+      "regex": "^/api/agent/code\\-fix/propose(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/agent/code\\-fix/propose(?:/)?$"
+    },
+    {
+      "page": "/api/analytics/realtime",
+      "regex": "^/api/analytics/realtime(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/analytics/realtime(?:/)?$"
+    },
+    {
+      "page": "/api/bot/posts",
+      "regex": "^/api/bot/posts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/bot/posts(?:/)?$"
+    },
+    {
+      "page": "/api/bot-hit",
+      "regex": "^/api/bot\\-hit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/bot\\-hit(?:/)?$"
+    },
+    {
+      "page": "/api/centers/apply",
+      "regex": "^/api/centers/apply(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/centers/apply(?:/)?$"
+    },
+    {
+      "page": "/api/dashboard/lead-feedback",
+      "regex": "^/api/dashboard/lead\\-feedback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/dashboard/lead\\-feedback(?:/)?$"
+    },
+    {
+      "page": "/api/enquiry",
+      "regex": "^/api/enquiry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/enquiry(?:/)?$"
+    },
+    {
+      "page": "/api/enquiry/draft",
+      "regex": "^/api/enquiry/draft(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/enquiry/draft(?:/)?$"
+    },
+    {
+      "page": "/api/enquiry/whatsapp",
+      "regex": "^/api/enquiry/whatsapp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/enquiry/whatsapp(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/assignment",
+      "regex": "^/api/free\\-course/assignment(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/assignment(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/exam/retake",
+      "regex": "^/api/free\\-course/exam/retake(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/exam/retake(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/exam/start",
+      "regex": "^/api/free\\-course/exam/start(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/exam/start(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/exam/submit",
+      "regex": "^/api/free\\-course/exam/submit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/exam/submit(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/register",
+      "regex": "^/api/free\\-course/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/register(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/resume",
+      "regex": "^/api/free\\-course/resume(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/resume(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/state",
+      "regex": "^/api/free\\-course/state(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/state(?:/)?$"
+    },
+    {
+      "page": "/api/free-course/suggestion",
+      "regex": "^/api/free\\-course/suggestion(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/free\\-course/suggestion(?:/)?$"
+    },
+    {
+      "page": "/api/placements/lead",
+      "regex": "^/api/placements/lead(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/placements/lead(?:/)?$"
+    },
+    {
+      "page": "/api/track/enquiry-error",
+      "regex": "^/api/track/enquiry\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/track/enquiry\\-error(?:/)?$"
+    },
+    {
+      "page": "/api/track/phone-click",
+      "regex": "^/api/track/phone\\-click(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/track/phone\\-click(?:/)?$"
+    },
+    {
+      "page": "/api/track/whatsapp-click",
+      "regex": "^/api/track/whatsapp\\-click(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/track/whatsapp\\-click(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/centers",
+      "regex": "^/centers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers(?:/)?$"
+    },
+    {
+      "page": "/centers/ahmedabad",
+      "regex": "^/centers/ahmedabad(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/ahmedabad(?:/)?$"
+    },
+    {
+      "page": "/centers/allahabad",
+      "regex": "^/centers/allahabad(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/allahabad(?:/)?$"
+    },
+    {
+      "page": "/centers/amritsar",
+      "regex": "^/centers/amritsar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/amritsar(?:/)?$"
+    },
+    {
+      "page": "/centers/apply",
+      "regex": "^/centers/apply(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/apply(?:/)?$"
+    },
+    {
+      "page": "/centers/apply-for-new-center",
+      "regex": "^/centers/apply\\-for\\-new\\-center(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/apply\\-for\\-new\\-center(?:/)?$"
+    },
+    {
+      "page": "/centers/badarpur-delhi-south",
+      "regex": "^/centers/badarpur\\-delhi\\-south(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/badarpur\\-delhi\\-south(?:/)?$"
+    },
+    {
+      "page": "/centers/ballia",
+      "regex": "^/centers/ballia(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/ballia(?:/)?$"
+    },
+    {
+      "page": "/centers/bangalore",
+      "regex": "^/centers/bangalore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/bangalore(?:/)?$"
+    },
+    {
+      "page": "/centers/barrackpur-kolkata",
+      "regex": "^/centers/barrackpur\\-kolkata(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/barrackpur\\-kolkata(?:/)?$"
+    },
+    {
+      "page": "/centers/berhampur",
+      "regex": "^/centers/berhampur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/berhampur(?:/)?$"
+    },
+    {
+      "page": "/centers/bhubaneswar",
+      "regex": "^/centers/bhubaneswar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/bhubaneswar(?:/)?$"
+    },
+    {
+      "page": "/centers/bokaro",
+      "regex": "^/centers/bokaro(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/bokaro(?:/)?$"
+    },
+    {
+      "page": "/centers/borivali-w-mumbai",
+      "regex": "^/centers/borivali\\-w\\-mumbai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/borivali\\-w\\-mumbai(?:/)?$"
+    },
+    {
+      "page": "/centers/calicut",
+      "regex": "^/centers/calicut(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/calicut(?:/)?$"
+    },
+    {
+      "page": "/centers/chennai",
+      "regex": "^/centers/chennai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/chennai(?:/)?$"
+    },
+    {
+      "page": "/centers/chittorgarh",
+      "regex": "^/centers/chittorgarh(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/chittorgarh(?:/)?$"
+    },
+    {
+      "page": "/centers/coimbatore",
+      "regex": "^/centers/coimbatore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/coimbatore(?:/)?$"
+    },
+    {
+      "page": "/centers/cuddalore",
+      "regex": "^/centers/cuddalore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/cuddalore(?:/)?$"
+    },
+    {
+      "page": "/centers/gorakhpur",
+      "regex": "^/centers/gorakhpur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/gorakhpur(?:/)?$"
+    },
+    {
+      "page": "/centers/guntur",
+      "regex": "^/centers/guntur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/guntur(?:/)?$"
+    },
+    {
+      "page": "/centers/gurgaon",
+      "regex": "^/centers/gurgaon(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/gurgaon(?:/)?$"
+    },
+    {
+      "page": "/centers/guwahati",
+      "regex": "^/centers/guwahati(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/guwahati(?:/)?$"
+    },
+    {
+      "page": "/centers/haldia",
+      "regex": "^/centers/haldia(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/haldia(?:/)?$"
+    },
+    {
+      "page": "/centers/hazra-kolkata",
+      "regex": "^/centers/hazra\\-kolkata(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/hazra\\-kolkata(?:/)?$"
+    },
+    {
+      "page": "/centers/hoshiarpur",
+      "regex": "^/centers/hoshiarpur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/hoshiarpur(?:/)?$"
+    },
+    {
+      "page": "/centers/hyderabad",
+      "regex": "^/centers/hyderabad(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/hyderabad(?:/)?$"
+    },
+    {
+      "page": "/centers/jalandhar",
+      "regex": "^/centers/jalandhar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/jalandhar(?:/)?$"
+    },
+    {
+      "page": "/centers/jhalawar",
+      "regex": "^/centers/jhalawar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/jhalawar(?:/)?$"
+    },
+    {
+      "page": "/centers/kanpur",
+      "regex": "^/centers/kanpur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/kanpur(?:/)?$"
+    },
+    {
+      "page": "/centers/kolkata",
+      "regex": "^/centers/kolkata(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/kolkata(?:/)?$"
+    },
+    {
+      "page": "/centers/kota",
+      "regex": "^/centers/kota(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/kota(?:/)?$"
+    },
+    {
+      "page": "/centers/lakshminagar-delhi-east",
+      "regex": "^/centers/lakshminagar\\-delhi\\-east(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/lakshminagar\\-delhi\\-east(?:/)?$"
+    },
+    {
+      "page": "/centers/lucknow",
+      "regex": "^/centers/lucknow(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/lucknow(?:/)?$"
+    },
+    {
+      "page": "/centers/madurai",
+      "regex": "^/centers/madurai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/madurai(?:/)?$"
+    },
+    {
+      "page": "/centers/mangalore",
+      "regex": "^/centers/mangalore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/mangalore(?:/)?$"
+    },
+    {
+      "page": "/centers/nagpur",
+      "regex": "^/centers/nagpur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/nagpur(?:/)?$"
+    },
+    {
+      "page": "/centers/nangal",
+      "regex": "^/centers/nangal(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/nangal(?:/)?$"
+    },
+    {
+      "page": "/centers/pataudi",
+      "regex": "^/centers/pataudi(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/pataudi(?:/)?$"
+    },
+    {
+      "page": "/centers/patna",
+      "regex": "^/centers/patna(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/patna(?:/)?$"
+    },
+    {
+      "page": "/centers/pondicherry",
+      "regex": "^/centers/pondicherry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/pondicherry(?:/)?$"
+    },
+    {
+      "page": "/centers/raipur",
+      "regex": "^/centers/raipur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/raipur(?:/)?$"
+    },
+    {
+      "page": "/centers/ranchi",
+      "regex": "^/centers/ranchi(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/ranchi(?:/)?$"
+    },
+    {
+      "page": "/centers/rourkela",
+      "regex": "^/centers/rourkela(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/rourkela(?:/)?$"
+    },
+    {
+      "page": "/centers/siban",
+      "regex": "^/centers/siban(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/siban(?:/)?$"
+    },
+    {
+      "page": "/centers/surat",
+      "regex": "^/centers/surat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/surat(?:/)?$"
+    },
+    {
+      "page": "/centers/tata-jamshedpur",
+      "regex": "^/centers/tata\\-jamshedpur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/tata\\-jamshedpur(?:/)?$"
+    },
+    {
+      "page": "/centers/thane",
+      "regex": "^/centers/thane(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/thane(?:/)?$"
+    },
+    {
+      "page": "/centers/thrissur",
+      "regex": "^/centers/thrissur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/thrissur(?:/)?$"
+    },
+    {
+      "page": "/centers/trichy",
+      "regex": "^/centers/trichy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/trichy(?:/)?$"
+    },
+    {
+      "page": "/centers/vashi-navi-mumbai",
+      "regex": "^/centers/vashi\\-navi\\-mumbai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/vashi\\-navi\\-mumbai(?:/)?$"
+    },
+    {
+      "page": "/centers/vijayawada",
+      "regex": "^/centers/vijayawada(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/vijayawada(?:/)?$"
+    },
+    {
+      "page": "/centers/visakhapatnam",
+      "regex": "^/centers/visakhapatnam(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/centers/visakhapatnam(?:/)?$"
+    },
+    {
+      "page": "/contact",
+      "regex": "^/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact(?:/)?$"
+    },
+    {
+      "page": "/courses",
+      "regex": "^/courses(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/courses(?:/)?$"
+    },
+    {
+      "page": "/courses/abroad-students",
+      "regex": "^/courses/abroad\\-students(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/courses/abroad\\-students(?:/)?$"
+    },
+    {
+      "page": "/courses/ergonomic-safety",
+      "regex": "^/courses/ergonomic\\-safety(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/courses/ergonomic\\-safety(?:/)?$"
+    },
+    {
+      "page": "/courses/online",
+      "regex": "^/courses/online(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/courses/online(?:/)?$"
+    },
+    {
+      "page": "/courses/safety-officer-course",
+      "regex": "^/courses/safety\\-officer\\-course(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/courses/safety\\-officer\\-course(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/dashboard/abroad-students",
+      "regex": "^/dashboard/abroad\\-students(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/abroad\\-students(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/staff",
+      "regex": "^/dashboard/admin/staff(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/staff(?:/)?$"
+    },
+    {
+      "page": "/dashboard/agent",
+      "regex": "^/dashboard/agent(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/agent(?:/)?$"
+    },
+    {
+      "page": "/dashboard/analytics",
+      "regex": "^/dashboard/analytics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/analytics(?:/)?$"
+    },
+    {
+      "page": "/dashboard/applications",
+      "regex": "^/dashboard/applications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/applications(?:/)?$"
+    },
+    {
+      "page": "/dashboard/center-applications",
+      "regex": "^/dashboard/center\\-applications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/center\\-applications(?:/)?$"
+    },
+    {
+      "page": "/dashboard/code-fixer",
+      "regex": "^/dashboard/code\\-fixer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/code\\-fixer(?:/)?$"
+    },
+    {
+      "page": "/dashboard/content",
+      "regex": "^/dashboard/content(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/content(?:/)?$"
+    },
+    {
+      "page": "/dashboard/content/new",
+      "regex": "^/dashboard/content/new(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/content/new(?:/)?$"
+    },
+    {
+      "page": "/dashboard/course-exams",
+      "regex": "^/dashboard/course\\-exams(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/course\\-exams(?:/)?$"
+    },
+    {
+      "page": "/dashboard/enquiries",
+      "regex": "^/dashboard/enquiries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/enquiries(?:/)?$"
+    },
+    {
+      "page": "/dashboard/free-course-leads",
+      "regex": "^/dashboard/free\\-course\\-leads(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/free\\-course\\-leads(?:/)?$"
+    },
+    {
+      "page": "/dashboard/jobs",
+      "regex": "^/dashboard/jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/jobs(?:/)?$"
+    },
+    {
+      "page": "/dashboard/jobs/new",
+      "regex": "^/dashboard/jobs/new(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/jobs/new(?:/)?$"
+    },
+    {
+      "page": "/fire-and-safety-course",
+      "regex": "^/fire\\-and\\-safety\\-course(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/fire\\-and\\-safety\\-course(?:/)?$"
+    },
+    {
+      "page": "/gallery",
+      "regex": "^/gallery(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gallery(?:/)?$"
+    },
+    {
+      "page": "/gallery/practical-training-yard",
+      "regex": "^/gallery/practical\\-training\\-yard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gallery/practical\\-training\\-yard(?:/)?$"
+    },
+    {
+      "page": "/how-to-become-a-safety-officer-in-india",
+      "regex": "^/how\\-to\\-become\\-a\\-safety\\-officer\\-in\\-india(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/how\\-to\\-become\\-a\\-safety\\-officer\\-in\\-india(?:/)?$"
+    },
+    {
+      "page": "/icon.png",
+      "regex": "^/icon\\.png(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/icon\\.png(?:/)?$"
+    },
+    {
+      "page": "/industrial-services",
+      "regex": "^/industrial\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industrial\\-services(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/logout",
+      "regex": "^/logout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/logout(?:/)?$"
+    },
+    {
+      "page": "/placements",
+      "regex": "^/placements(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/placements(?:/)?$"
+    },
+    {
+      "page": "/privacy-policy",
+      "regex": "^/privacy\\-policy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy\\-policy(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/safety-officer-course-after-12th",
+      "regex": "^/safety\\-officer\\-course\\-after\\-12th(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/safety\\-officer\\-course\\-after\\-12th(?:/)?$"
+    },
+    {
+      "page": "/safety-officer-salary-in-india",
+      "regex": "^/safety\\-officer\\-salary\\-in\\-india(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/safety\\-officer\\-salary\\-in\\-india(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

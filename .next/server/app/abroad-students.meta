@@ -1,0 +1,18 @@
+{
+  "status": 307,
+  "headers": {
+    "location": "/courses/abroad-students/",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/abroad-students/layout,_N_T_/(marketing)/abroad-students/page,_N_T_/abroad-students"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/abroad-students/__PAGE__",
+    "/!KG1hcmtldGluZyk/abroad-students",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

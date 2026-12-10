@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/industrial-services/layout,_N_T_/(marketing)/industrial-services/[slug]/layout,_N_T_/(marketing)/industrial-services/[slug]/page,_N_T_/industrial-services/manpower-deployment"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/industrial-services/$d$slug/__PAGE__",
+    "/!KG1hcmtldGluZyk/industrial-services/$d$slug",
+    "/!KG1hcmtldGluZyk/industrial-services",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

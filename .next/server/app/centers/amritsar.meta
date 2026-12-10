@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/centers/layout,_N_T_/(marketing)/centers/amritsar/layout,_N_T_/(marketing)/centers/amritsar/page,_N_T_/centers/amritsar"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/centers/amritsar/__PAGE__",
+    "/!KG1hcmtldGluZyk/centers/amritsar",
+    "/!KG1hcmtldGluZyk/centers",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

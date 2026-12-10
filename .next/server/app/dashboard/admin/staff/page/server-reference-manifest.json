@@ -1,0 +1,29 @@
+{
+  "node": {
+    "4070896cfa8c77abdaebcd5e250075d2fe26eeed08": {
+      "workers": {
+        "app/dashboard/admin/staff/page": {
+          "moduleId": 73622,
+          "async": true,
+          "exportedName": "addStaffAction",
+          "filename": "src/app/dashboard/admin/staff/actions.ts"
+        }
+      },
+      "exportedName": "addStaffAction",
+      "filename": "src/app/dashboard/admin/staff/actions.ts"
+    },
+    "40e30db63721cd399e4195670c53215f88f6ad1085": {
+      "workers": {
+        "app/dashboard/admin/staff/page": {
+          "moduleId": 73622,
+          "async": true,
+          "exportedName": "deleteStaffAction",
+          "filename": "src/app/dashboard/admin/staff/actions.ts"
+        }
+      },
+      "exportedName": "deleteStaffAction",
+      "filename": "src/app/dashboard/admin/staff/actions.ts"
+    }
+  },
+  "edge": {}
+}

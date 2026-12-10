@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/centers/layout,_N_T_/(marketing)/centers/pataudi/layout,_N_T_/(marketing)/centers/pataudi/page,_N_T_/centers/pataudi"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/centers/pataudi/__PAGE__",
+    "/!KG1hcmtldGluZyk/centers/pataudi",
+    "/!KG1hcmtldGluZyk/centers",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

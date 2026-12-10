@@ -1,0 +1,17 @@
+{
+  "node": {
+    "409ac144871077e3b1663d5597d76d8c43035bc804": {
+      "workers": {
+        "app/dashboard/jobs/page": {
+          "moduleId": 671834,
+          "async": true,
+          "exportedName": "deleteJobAction",
+          "filename": "src/app/dashboard/jobs/actions.ts"
+        }
+      },
+      "exportedName": "deleteJobAction",
+      "filename": "src/app/dashboard/jobs/actions.ts"
+    }
+  },
+  "edge": {}
+}

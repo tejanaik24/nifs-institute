@@ -1,0 +1,29 @@
+{
+  "node": {
+    "40e8accfd126fbc157c4b46248186704fe81c16291": {
+      "workers": {
+        "app/dashboard/course-exams/page": {
+          "moduleId": 369241,
+          "async": true,
+          "exportedName": "markCertificateSent",
+          "filename": "src/app/dashboard/course-exams/actions.ts"
+        }
+      },
+      "exportedName": "markCertificateSent",
+      "filename": "src/app/dashboard/course-exams/actions.ts"
+    },
+    "60e59a5d7d72099c0898fb6a22c49aba75c7817bd2": {
+      "workers": {
+        "app/dashboard/course-exams/page": {
+          "moduleId": 369241,
+          "async": true,
+          "exportedName": "sendCertificateEmailAction",
+          "filename": "src/app/dashboard/course-exams/actions.ts"
+        }
+      },
+      "exportedName": "sendCertificateEmailAction",
+      "filename": "src/app/dashboard/course-exams/actions.ts"
+    }
+  },
+  "edge": {}
+}

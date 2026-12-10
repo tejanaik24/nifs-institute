@@ -1,0 +1,53 @@
+{
+  "node": {
+    "706627d5d8479d11d8a8367d062dc29a8e4c7a329b": {
+      "workers": {
+        "app/dashboard/jobs/[id]/page": {
+          "moduleId": 601406,
+          "async": true,
+          "exportedName": "saveJobAction",
+          "filename": "src/app/dashboard/jobs/actions.ts"
+        }
+      },
+      "exportedName": "saveJobAction",
+      "filename": "src/app/dashboard/jobs/actions.ts"
+    },
+    "4055c801c53b8493bef4047d97299a55360dcf8a12": {
+      "workers": {
+        "app/dashboard/jobs/[id]/page": {
+          "moduleId": 601406,
+          "async": true,
+          "exportedName": "closeJobAction",
+          "filename": "src/app/dashboard/jobs/actions.ts"
+        }
+      },
+      "exportedName": "closeJobAction",
+      "filename": "src/app/dashboard/jobs/actions.ts"
+    },
+    "405c588c3afe1647b276d1ad21129067f1a7ed3b35": {
+      "workers": {
+        "app/dashboard/jobs/[id]/page": {
+          "moduleId": 601406,
+          "async": true,
+          "exportedName": "uploadJobPosterAction",
+          "filename": "src/app/dashboard/jobs/actions.ts"
+        }
+      },
+      "exportedName": "uploadJobPosterAction",
+      "filename": "src/app/dashboard/jobs/actions.ts"
+    },
+    "405b9722137309db044acba340fdc7aa0f9afc3b6e": {
+      "workers": {
+        "app/dashboard/jobs/[id]/page": {
+          "moduleId": 601406,
+          "async": true,
+          "exportedName": "addCompanyLogoAction",
+          "filename": "src/app/dashboard/jobs/actions.ts"
+        }
+      },
+      "exportedName": "addCompanyLogoAction",
+      "filename": "src/app/dashboard/jobs/actions.ts"
+    }
+  },
+  "edge": {}
+}
