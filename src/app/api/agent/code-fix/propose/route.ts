@@ -2,9 +2,10 @@ import { NextResponse } from "next/server";
 import { proposeFix } from "@/lib/agent/code-fix";
 
 export async function POST(request: Request) {
-  if (process.env.VERCEL) {
+  // Any production server (Vercel or the VPS) refuses; only local dev may run it.
+  if (process.env.VERCEL || process.env.NODE_ENV === "production") {
     return NextResponse.json(
-      { error: "Code Fixer only works when the dashboard runs locally on your own PC, not on Vercel." },
+      { error: "Code Fixer only works when the dashboard runs locally on your own PC, not on the live site." },
       { status: 400 }
     );
   }

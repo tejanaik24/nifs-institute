@@ -58,6 +58,13 @@ const UTILITY_REDIRECTS: Record<string, string> = {
 const MERGED_BLOG_REDIRECTS: Record<string, string> = mergedBlogRedirects;
 
 const nextConfig: NextConfig = {
+  // VPS (Coolify) runs the self-contained server from .next/standalone (2026-12-10).
+  output: "standalone",
+  // Ship the offline DB-IP visitor-location files with the standalone server
+  // (read from disk at runtime by src/lib/geo.ts; not traceable by import).
+  outputFileTracingIncludes: {
+    "/api/**": ["./data/geo/*.mmdb"],
+  },
   // Isolate the cPanel release build from an interrupted local build.
   distDir: process.env.CPANEL_BUILD === "1" ? ".next-cpanel" : ".next",
   trailingSlash: true,

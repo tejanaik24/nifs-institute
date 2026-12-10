@@ -54,3 +54,10 @@ describe("getRequestLocation", () => {
     expect(result).toEqual({ city: "%zz", state: "" });
   });
 });
+
+describe("lookupIp (VPS offline fallback)", () => {
+  it("returns empty for a non-IP value", async () => {
+    const { lookupIp } = await import("./geo");
+    expect(lookupIp("not-an-ip")).toEqual({ city: "", state: "" });
+  });
+});

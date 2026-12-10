@@ -57,3 +57,6 @@ insert_master_blog.py
 
 scripts/pdf/.edge-profile/
 scripts/out/
+
+# DB-IP city lite, downloaded at build (scripts/fetch-geo-db.mjs)
+/data/geo/
