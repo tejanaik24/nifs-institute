@@ -1,3 +1,5 @@
+import { centrePageContent } from "@/lib/data/centre-page-content";
+import { NIFS_OG_IMAGE } from "@/lib/data/site-constants";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -49,21 +51,20 @@ export const BHUBANESWAR_FAQS = [
       "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
-    question: "Are NIFS certifications recognized by the Government and industry?",
+    question: "Are NIFS courses NSDC approved?",
     answer:
       "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU).",
   },
 ];
 
 export const metadata: Metadata = {
-  title: "Fire and Safety Course in Bhubaneswar | NIFS Odisha",
-  description:
-    "NIFS Bhubaneswar, Unit 4: fire and safety courses with an ANU certificate. Odisha centres also in Rourkela and Berhampur. Contact for fees.",
+  title: centrePageContent.bhubaneswar.title,
+  description: centrePageContent.bhubaneswar.description,
   alternates: { canonical: "/centers/bhubaneswar/" },
   openGraph: {
-    title: "Fire and Safety Course in Bhubaneswar | NIFS Odisha",
-    description:
-      "NIFS Bhubaneswar, Unit 4: fire and safety courses with an ANU certificate. Odisha centres also in Rourkela and Berhampur. Contact for fees.",
+    images: [NIFS_OG_IMAGE],
+    title: centrePageContent.bhubaneswar.title,
+    description: centrePageContent.bhubaneswar.description,
     url: PAGE_URL,
     siteName: "NIFS India",
     locale: "en_IN",

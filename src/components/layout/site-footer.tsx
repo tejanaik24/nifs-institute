@@ -69,7 +69,7 @@ export function SiteFooter() {
               National Institute of Fire and Safety — igniting careers in fire
               engineering and industrial safety since 2004. An ISO 9001:2015
               certified unit of SSB Institute of Higher Studies Educational
-              Society.
+              Society. NIFS brings 25+ years of experience in safety training.
             </p>
           </div>
 

@@ -1,3 +1,5 @@
+import { centrePageContent } from "@/lib/data/centre-page-content";
+import { NIFS_OG_IMAGE } from "@/lib/data/site-constants";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -49,21 +51,20 @@ export const CHENNAI_FAQS = [
       "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
-    question: "Are NIFS certifications recognized by the Government and industry?",
+    question: "Are NIFS courses NSDC approved?",
     answer:
       "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU).",
   },
 ];
 
 export const metadata: Metadata = {
-  title: "Fire and Safety Course in Chennai (Aminjikarai) | NIFS",
-  description:
-    "NIFS Chennai on P.H. Road, Aminjikarai: ADIS, DFS, DHSE, PG DFS and B.Sc courses with an ANU certificate. Call or WhatsApp for fees.",
+  title: centrePageContent.chennai.title,
+  description: centrePageContent.chennai.description,
   alternates: { canonical: "/centers/chennai/" },
   openGraph: {
-    title: "Fire and Safety Course in Chennai (Aminjikarai) | NIFS",
-    description:
-      "NIFS Chennai on P.H. Road, Aminjikarai: ADIS, DFS, DHSE, PG DFS and B.Sc courses with an ANU certificate. Call or WhatsApp for fees.",
+    images: [NIFS_OG_IMAGE],
+    title: centrePageContent.chennai.title,
+    description: centrePageContent.chennai.description,
     url: PAGE_URL,
     siteName: "NIFS India",
     locale: "en_IN",

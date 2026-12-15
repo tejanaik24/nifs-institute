@@ -1,6 +1,8 @@
 import { centers } from "./centers";
 
 export type PracticalYardPhoto = {
+  width: number;
+  height: number;
   title: string;
   subtitle: string;
   src: string;
@@ -27,382 +29,570 @@ type PoolItem = {
 };
 
 // 94 practical training, industrial visit, infrastructure, corporate and field study images
-export const TRAINING_YARD_POOL: PoolItem[] = [
+export const TRAINING_YARD_POOL: (PoolItem & Pick<PracticalYardPhoto, "width" | "height">)[] = [
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-1.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-1.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-1.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-1.webp",
+    "width": 1920,
+    "height": 1080
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-1.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-1.webp",
+    "width": 1500,
+    "height": 1125
   },
   {
     "category": "in-house-training",
-    "src": "/images/gallery/in-house-training/in-house-training-1.webp"
+    "src": "/images/gallery/in-house-training/in-house-training-1.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-1.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-1.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-1.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-1.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-2.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-2.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-2.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-2.webp",
+    "width": 1920,
+    "height": 1080
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-2.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-2.webp",
+    "width": 1500,
+    "height": 1125
   },
   {
     "category": "in-house-training",
-    "src": "/images/gallery/in-house-training/in-house-training-2.webp"
+    "src": "/images/gallery/in-house-training/in-house-training-2.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-2.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-2.webp",
+    "width": 533,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-2.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-2.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-3.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-3.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-3.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-3.webp",
+    "width": 1920,
+    "height": 1080
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-3.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-3.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "in-house-training",
-    "src": "/images/gallery/in-house-training/in-house-training-3.webp"
+    "src": "/images/gallery/in-house-training/in-house-training-3.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-3.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-3.webp",
+    "width": 533,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-3.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-3.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-4.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-4.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-4.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-4.webp",
+    "width": 1920,
+    "height": 1080
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-4.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-4.webp",
+    "width": 1500,
+    "height": 1125
   },
   {
     "category": "in-house-training",
-    "src": "/images/gallery/in-house-training/in-house-training-4.webp"
+    "src": "/images/gallery/in-house-training/in-house-training-4.webp",
+    "width": 1920,
+    "height": 2560
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-4.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-4.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-4.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-4.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-5.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-5.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-5.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-5.webp",
+    "width": 1920,
+    "height": 1080
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-5.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-5.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "in-house-training",
-    "src": "/images/gallery/in-house-training/in-house-training-5.webp"
+    "src": "/images/gallery/in-house-training/in-house-training-5.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-5.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-5.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-5.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-5.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-6.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-6.webp",
+    "width": 1280,
+    "height": 725
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-6.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-6.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-6.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-6.webp",
+    "width": 1500,
+    "height": 1125
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-6.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-6.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-6.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-6.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-7.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-7.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-7.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-7.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "corporate-yard-gallery",
-    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-7.webp"
+    "src": "/images/gallery/corporate-yard-gallery/corporate-yard-gallery-7.webp",
+    "width": 1500,
+    "height": 1125
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-7.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-7.webp",
+    "width": 1500,
+    "height": 729
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-7.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-7.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-8.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-8.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-8.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-8.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-8.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-8.webp",
+    "width": 1500,
+    "height": 729
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-8.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-8.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-9.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-9.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-9.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-9.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-9.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-9.webp",
+    "width": 1500,
+    "height": 729
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-9.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-9.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-10.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-10.webp",
+    "width": 1280,
+    "height": 725
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-10.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-10.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-10.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-10.webp",
+    "width": 1500,
+    "height": 774
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-10.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-10.webp",
+    "width": 1000,
+    "height": 563
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-11.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-11.webp",
+    "width": 1280,
+    "height": 725
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-11.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-11.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-11.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-11.webp",
+    "width": 1500,
+    "height": 774
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-11.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-11.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-12.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-12.webp",
+    "width": 588,
+    "height": 1040
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-12.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-12.webp",
+    "width": 1920,
+    "height": 1080
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-12.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-12.webp",
+    "width": 1500,
+    "height": 844
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-12.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-12.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-13.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-13.webp",
+    "width": 725,
+    "height": 1280
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-13.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-13.webp",
+    "width": 1920,
+    "height": 1434
   },
   {
     "category": "infrastructure",
-    "src": "/images/gallery/infrastructure/infrastructure-13.webp"
+    "src": "/images/gallery/infrastructure/infrastructure-13.webp",
+    "width": 1500,
+    "height": 1000
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-13.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-13.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-14.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-14.webp",
+    "width": 1920,
+    "height": 1440
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-14.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-14.webp",
+    "width": 1920,
+    "height": 1434
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-14.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-14.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-15.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-15.webp",
+    "width": 1920,
+    "height": 2560
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-15.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-15.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-15.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-15.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-16.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-16.webp",
+    "width": 1920,
+    "height": 2560
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-16.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-16.webp",
+    "width": 1920,
+    "height": 864
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-16.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-16.webp",
+    "width": 1000,
+    "height": 1000
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-17.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-17.webp",
+    "width": 1280,
+    "height": 720
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-17.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-17.webp",
+    "width": 1040,
+    "height": 585
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-17.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-17.webp",
+    "width": 402,
+    "height": 300
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-18.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-18.webp",
+    "width": 1280,
+    "height": 720
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-18.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-18.webp",
+    "width": 695,
+    "height": 1280
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-18.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-18.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-19.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-19.webp",
+    "width": 1280,
+    "height": 720
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-19.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-19.webp",
+    "width": 1184,
+    "height": 904
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-19.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-19.webp",
+    "width": 402,
+    "height": 300
   },
   {
     "category": "practical-training-yard",
-    "src": "/images/gallery/practical-training-yard/practical-training-yard-20.webp"
+    "src": "/images/gallery/practical-training-yard/practical-training-yard-20.webp",
+    "width": 1280,
+    "height": 720
   },
   {
     "category": "industrial-visit-gallery",
-    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-20.webp"
+    "src": "/images/gallery/industrial-visit-gallery/industrial-visit-gallery-20.webp",
+    "width": 1280,
+    "height": 437
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-20.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-20.webp",
+    "width": 1000,
+    "height": 747
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-21.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-21.webp",
+    "width": 402,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-22.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-22.webp",
+    "width": 649,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-23.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-23.webp",
+    "width": 649,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-24.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-24.webp",
+    "width": 649,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-25.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-25.webp",
+    "width": 400,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-26.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-26.webp",
+    "width": 1000,
+    "height": 750
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-27.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-27.webp",
+    "width": 400,
+    "height": 300
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-28.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-28.webp",
+    "width": 931,
+    "height": 603
   },
   {
     "category": "study-tours-gallery",
-    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-29.webp"
+    "src": "/images/gallery/study-tours-gallery/study-tours-gallery-29.webp",
+    "width": 400,
+    "height": 300
   }
 ];
 
@@ -1098,6 +1288,8 @@ export function getCenterGallery(citySlug: string): CenterGallery {
 
     trainingYardPhotos.push({
       src: item.src,
+      width: item.width,
+      height: item.height,
       category: item.category,
       title: caption.title,
       subtitle: caption.subtitle,

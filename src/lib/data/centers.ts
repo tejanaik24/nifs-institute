@@ -461,6 +461,8 @@ export const centers: Center[] = [
     city: "Tambaram",
     state: "Tamil Nadu",
     isInformationCentre: true,
+    address:
+      "No:6/7, Balakrishna Nagar, Mudichur Road (next to Krishnanagar), West Tambaram, Chennai 600045",
     x: 46.8,
     y: 74.6,
   },
