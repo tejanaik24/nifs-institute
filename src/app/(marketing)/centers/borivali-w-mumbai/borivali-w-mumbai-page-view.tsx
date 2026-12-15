@@ -1,4 +1,5 @@
 "use client";
+import { CentreJobsBadge } from "@/components/sections/centre-jobs-badge";
 import { SITE } from "@/lib/data/site-constants";
 
 import { TiltWrapper } from "@/components/motion/tilt-wrapper";
@@ -101,7 +102,7 @@ const QUALIFICATIONS = [
     slug: "pg-diploma-in-fire-safety-pg-dfs",
     highlights: [
       "Flexible Hybrid Sessions",
-      "International Safety Officer Placement",
+      "Contact the centre for batch details",
     ],
   },
 ];
@@ -157,7 +158,7 @@ Borivali
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed font-medium">
-                Government-approved NSDC safety certifications with NIFS practical fire training yard drills in Maharashtra.
+                NIFS is NSDC approved and offers fire and industrial safety training with practical drills.
               </p>
               <CenterQuickAnswer
                 slug="borivali-w-mumbai"
@@ -194,8 +195,7 @@ Borivali
                   </p>
                 </div>
                 <div>
-                  <p className="font-display text-3xl sm:text-4xl font-black text-primary">Active</p>
-                  <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Placement Support</p>
+                  <CentreJobsBadge />
                 </div>
                 <div>
                   <p className="font-display text-3xl sm:text-4xl font-black text-slate-900">
@@ -309,8 +309,9 @@ Borivali
                   <Image
                     src={recruiter.logo}
                     alt={recruiter.name}
-                    fill
-                    className="object-contain"
+                    width={150}
+                    height={150}
+                    className="absolute inset-0 h-full w-full object-contain"
                   />
                 </div>
               </div>
@@ -350,8 +351,10 @@ Borivali
                 <Image
                   src={drill.src}
                   alt={drill.title}
-                  fill
-                  className="object-cover object-center group-hover:scale-110 transition-transform duration-700 opacity-90"
+                  width={drill.width}
+                  height={drill.height}
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  className="absolute inset-0 h-full w-full object-cover object-center group-hover:scale-110 transition-transform duration-700 opacity-90"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-transparent" />
 
@@ -397,7 +400,7 @@ Borivali
             </h2>
             <p className="text-sm text-slate-600">
               Select your qualification to see the recommended
-              government-approved course.
+              NSDC approved course.
             </p>
           </div>
 
@@ -663,7 +666,7 @@ Borivali
             How to Apply at NIFS Borivali-W (Mumbai)
           </h2>
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Get government-recognized certifications with dedicated practical fire
+            Explore NSDC approved courses with practical fire
             ground drills.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

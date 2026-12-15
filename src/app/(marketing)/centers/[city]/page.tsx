@@ -1,4 +1,5 @@
-import { SITE } from "@/lib/data/site-constants";
+import { centrePageContent } from "@/lib/data/centre-page-content";
+import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 import { PageHero } from "@/components/sections/page-hero";
 import { centers } from "@/lib/data/centers";
 import { courses } from "@/lib/data/courses";
@@ -31,50 +32,74 @@ export function slugifyCity(cityName: string): string {
 const GALLERY_PHOTOS = [
   {
     src: "/images/centers-gallery/classroom-01.jpg",
+    width: 4096,
+    height: 1844,
     alt: "NIFS Fire & Safety classroom lecture session",
   },
   {
     src: "/images/centers-gallery/classroom-02.jpg",
+    width: 1280,
+    height: 583,
     alt: "NIFS students during theoretical training",
   },
   {
     src: "/images/centers-gallery/campus-drive-01.jpg",
+    width: 4096,
+    height: 3072,
     alt: "NIFS campus placement drive with industry recruiters",
   },
   {
     src: "/images/centers-gallery/campus-drive-02.jpg",
+    width: 4032,
+    height: 1960,
     alt: "NIFS students at campus recruitment event",
   },
   {
     src: "/images/centers-gallery/industrial-visit-01.jpg",
+    width: 1280,
+    height: 582,
     alt: "NIFS industrial visit to a manufacturing facility",
   },
   {
     src: "/images/centers-gallery/industrial-visit-02.jpg",
+    width: 1280,
+    height: 583,
     alt: "NIFS students during an industrial plant tour",
   },
   {
     src: "/images/centers-gallery/training-yard-01.jpg",
+    width: 960,
+    height: 1280,
     alt: "NIFS Fire & Safety practical training yard",
   },
   {
     src: "/images/centers-gallery/training-yard-02.jpg",
+    width: 1280,
+    height: 720,
     alt: "NIFS live fire suppression drill at training yard",
   },
   {
     src: "/images/centers-gallery/inhouse-training-01.jpg",
+    width: 1600,
+    height: 723,
     alt: "NIFS in-house fire safety training session",
   },
   {
     src: "/images/centers-gallery/inhouse-training-02.jpg",
+    width: 1600,
+    height: 723,
     alt: "NIFS hands-on safety equipment training",
   },
   {
     src: "/images/centers-gallery/corporate-training-01.jpg",
+    width: 1280,
+    height: 582,
     alt: "NIFS corporate fire safety training program",
   },
   {
     src: "/images/centers-gallery/corporate-training-02.jpg",
+    width: 4032,
+    height: 3024,
     alt: "NIFS railway safety training workshop",
   },
 ];
@@ -508,11 +533,7 @@ export function generateStaticParams() {
 }
 
 const CITY_META_OVERRIDES: Record<string, { title: string; description: string }> = {
-  mumbai: {
-    title: "Fire and Safety Course in Mumbai: 3 NIFS Centres",
-    description:
-      "Fire and safety courses in Mumbai at 3 NIFS centres: Borivali, Thane and Vashi. ANU certificate on paid courses. Call or WhatsApp for fees.",
-  },
+  mumbai: centrePageContent.mumbai,
   delhi: {
     title: "Fire and Safety Course in Delhi | NIFS Delhi NCR",
     description:
@@ -546,7 +567,12 @@ export async function generateMetadata({
       title: custom.title,
       description: custom.description,
       alternates: { canonical: `/centers/${normalizedSlug}/` },
-      openGraph: { title: custom.title, description: custom.description, url: `https://nifsindia.net/centers/${normalizedSlug}/` },
+      openGraph: {
+        title: custom.title,
+        description: custom.description,
+        url: `https://nifsindia.net/centers/${normalizedSlug}/`,
+        ...(normalizedSlug === "mumbai" ? { images: [NIFS_OG_IMAGE] } : {}),
+      },
     };
   }
 
@@ -664,7 +690,7 @@ export default async function DynamicCenterPage({
           eyebrow={`NIFS Training Center • ${stateName}`}
           title={`Fire and Safety Officer Training in ${cityName}`}
           description={
-            cityMeta?.heroDesc ??
+            (normalizedSlug === "mumbai" ? centrePageContent.mumbai.intro : cityMeta?.heroDesc) ??
             `NSDC approved Fire and Industrial Safety Officer programs serving ${cityName} and surrounding industrial belts. Contact NIFS for fees.`
           }
         />
@@ -673,7 +699,7 @@ export default async function DynamicCenterPage({
           <section aria-labelledby="mumbai-centres" className="border-b border-border">
             <div className="mx-auto max-w-6xl px-6 py-8 lg:px-10">
               <h2 id="mumbai-centres" className="font-display text-2xl italic sm:text-3xl">
-                Our Mumbai centres
+                Which Mumbai centre is nearest to you?
               </h2>
               <ul className="mt-4 divide-y divide-border">
                 {["borivali-w-mumbai", "thane", "vashi-navi-mumbai"].map((slug) => {
@@ -794,7 +820,7 @@ export default async function DynamicCenterPage({
               </h2>
               <ul className="space-y-3">
                 {[
-                  "Government recognized: NSDC, Skill India & State Board approved",
+                  "NSDC and Skill India approved",
                   `25+ years educational legacy with ${SITE.studentsPlaced} alumni nationwide`,
                   "Access to Asia's dedicated Practical Firefighting Training Yard in Visakhapatnam",
                   "Regular campus interview drives with L&T, Adani, ITC, Reliance & Amazon",
@@ -882,9 +908,10 @@ export default async function DynamicCenterPage({
                   <Image
                     src={photo.src}
                     alt={photo.alt}
-                    fill
+                    width={photo.width}
+                    height={photo.height}
                     sizes="(max-width: 640px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-300 hover:scale-105"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 hover:scale-105"
                     loading={i < 3 ? "eager" : "lazy"}
                   />
                 </div>

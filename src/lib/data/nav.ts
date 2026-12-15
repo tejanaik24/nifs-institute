@@ -28,7 +28,7 @@ export const primaryNav: NavItem[] = [
       {
         label: "Company Profile",
         href: "/about/company-profile",
-        description: `25+ years, 60+ centers, ${SITE.studentsPlaced} alumni`,
+        description: `25+ years, ${SITE.tagline}, ${SITE.studentsPlaced} alumni`,
       },
       {
         label: "Vision & Mission",
@@ -175,7 +175,7 @@ export const primaryNav: NavItem[] = [
       {
         label: "All Training Centers",
         href: "/centers",
-        description: `Verified centers across ${SITE.stateCount} states & UTs`,
+        description: SITE.tagline,
         highlight: "green",
         badge: "Directory",
       },

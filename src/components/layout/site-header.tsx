@@ -66,6 +66,8 @@ export function SiteHeader() {
           decoding="async"
           src="/images/nifs-official-logo-v3.png"
           alt="NIFS India"
+          width={800}
+          height={800}
           className="h-20 w-20 sm:h-24 sm:w-24 2xl:h-28 2xl:w-28 object-contain drop-shadow-xl transition-transform duration-300 group-hover:scale-105"
         />
         <span className="hidden sm:flex flex-col leading-[1.1]">

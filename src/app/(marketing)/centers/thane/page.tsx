@@ -1,3 +1,4 @@
+import { NIFS_OG_IMAGE } from "@/lib/data/site-constants";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -49,7 +50,7 @@ export const THANE_FAQS = [
       "Ask the centre about the course. NIFS cannot promise a job.",
   },
   {
-    question: "Are NIFS certifications recognized by the Government and industry?",
+    question: "Are NIFS courses NSDC approved?",
     answer:
       "Yes. NIFS courses are approved by NSDC (National Skill Development Corporation) and Skill India, certified under ISO 9001:2015, with academic university affiliations including Acharya Nagarjuna University (ANU).",
   },
@@ -61,6 +62,7 @@ export const metadata: Metadata = {
     "NIFS Thane, near Thane Railway Station (West): fire and safety courses with an ANU certificate. Call or WhatsApp for fees and the next batch.",
   alternates: { canonical: "/centers/thane/" },
   openGraph: {
+    images: [NIFS_OG_IMAGE],
     title: "Fire and Safety Course in Thane (Near Station) | NIFS",
     description:
       "NIFS Thane, near Thane Railway Station (West): fire and safety courses with an ANU certificate. Call or WhatsApp for fees and the next batch.",

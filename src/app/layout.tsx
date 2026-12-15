@@ -2,7 +2,7 @@ import { DevAnnotations } from "@/components/DevAnnotations";
 import { PhoneClickTracker } from "@/components/analytics/phone-click-tracker";
 import { WhatsAppClickTracker } from "@/components/analytics/whatsapp-click-tracker";
 import { CombinedGraphSchema } from "@/lib/seo/schema";
-import { SITE } from "@/lib/data/site-constants";
+import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
@@ -54,22 +54,15 @@ export const metadata: Metadata = {
     siteName: "NIFS India",
     title: "NIFS India — Fire & Industrial Safety Training Institute",
     description:
-      `25+ years. 60+ verified training centers across 20 states & UTs. ${SITE.studentsPlaced} alumni. NSDC approved and university-collaborated fire and industrial safety courses.`,
-    images: [
-      {
-        url: "/images/og-default.jpg",
-        width: 1200,
-        height: 630,
-        alt: "NIFS India — Fire & Safety Training",
-      },
-    ],
+      `25+ years. ${SITE.tagline}. ${SITE.studentsPlaced} alumni. NSDC approved and university-collaborated fire and industrial safety courses.`,
+    images: [NIFS_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "NIFS India — Fire & Industrial Safety Training",
     description:
-      `Fire and industrial safety training. Est. 2004, 60+ centers across 20 states & UTs, ${SITE.studentsPlaced} alumni.`,
-    images: ["/images/og-default.jpg"],
+      `Fire and industrial safety training. Est. 2004, ${SITE.tagline}, ${SITE.studentsPlaced} alumni.`,
+    images: [NIFS_OG_IMAGE.url],
   },
   robots: {
     index: true,
