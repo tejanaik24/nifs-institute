@@ -1,6 +1,1 @@
 /data/geo/
-# This branch is build output: keep folders the global ignore list skips.
-!node_modules/
-!.next/
-!/.next/**
-!/node_modules/**

@@ -1,6 +1,6 @@
 {
   "node": {
-    "6090efc3ddd577b4b370818149ba13afc2f877dc16": {
+    "60af4dc5f3930c1cf4f57d5d8dee10086f6b63aeba": {
       "workers": {
         "app/dashboard/content/page": {
           "moduleId": 428492,
@@ -12,7 +12,7 @@
       "exportedName": "publishPostAction",
       "filename": "src/app/dashboard/content/actions.ts"
     },
-    "605748fd06ee4ca9c2c540e1f8cc98c07415684ce0": {
+    "60f9ec0bb7af490f4e0d25c5848de0664959d52cb0": {
       "workers": {
         "app/dashboard/content/page": {
           "moduleId": 428492,
@@ -24,7 +24,7 @@
       "exportedName": "unpublishPostAction",
       "filename": "src/app/dashboard/content/actions.ts"
     },
-    "601e4cbf0096a6f3b4565d50cedd305d9b95900c8c": {
+    "60a2c2b6f36e69fe09636db7363e0252851ccf7b30": {
       "workers": {
         "app/dashboard/content/page": {
           "moduleId": 428492,

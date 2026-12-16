@@ -1,6 +1,6 @@
 {
   "node": {
-    "60e59a5d7d72099c0898fb6a22c49aba75c7817bd2": {
+    "60689e97762b33c782ef47d045e166ad7d2af9e8a7": {
       "workers": {
         "app/dashboard/course-exams/[id]/certificate/page": {
           "moduleId": 894242,
