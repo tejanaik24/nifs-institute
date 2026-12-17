@@ -30,5 +30,6 @@ rm -rf "$REL"/node_modules/@img/*win32* "$REL"/node_modules/@img/*darwin*
 if ls -a "$REL" | grep -q '^\.env'; then echo "SECRET FILE IN RELEASE - stopping"; exit 1; fi
 cd "$REL"
 git add -A
+git add -f .next
 git commit -q -m "release: nifs-india $SHA" && git push -q origin vps-release
 echo "Pushed release of $SHA. Now: python C:/Users/user/.claude/tools/vps.py deploy nifs-india"
