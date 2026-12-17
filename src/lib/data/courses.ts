@@ -564,7 +564,7 @@ export const courses: Course[] = [
       {
         question: "What is the Certificate Course in Construction Safety?",
         answer:
-          "NIFS India's Certificate Course in Construction Safety (CCCS) is a short, NSDC-affiliated online course, 1 month long, covering construction site hazards, scaffolding & fall protection, PPE on site, and basic safety supervision. Eligibility is 10th/SSC/HSE.",
+          "NIFS India's Certificate Course in Construction Safety (CCConS) is a short, NSDC-affiliated online course, 1 month long, covering construction site hazards, scaffolding & fall protection, PPE on site, and basic safety supervision. Eligibility is 10th/SSC/HSE.",
       },
       {
         question:
@@ -579,9 +579,9 @@ export const courses: Course[] = [
           "NIFS India's Certificate Course in Construction Safety leads to entry roles such as Construction Safety Assistant or Site Safety Trainee.",
       },
     ],
-    name: "Certificate Course in Construction Safety (CCCS)",
+    name: "Certificate Course in Construction Safety (CCConS)",
     seoTitle: "Certificate Course in Construction Safety | NIFS India",
-    shortName: "CCCS",
+    shortName: "CCConS",
     tier: "Certificate",
     duration: "1 Month",
     eligibility: "10th / SSC / HSE",

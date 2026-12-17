@@ -18,6 +18,12 @@ export const metadata: Metadata = {
   description:
     "NIFS placement outcomes: graduates working as safety officers and EHS professionals at Adani, L&T, MEIL, GMR, ITC, Amazon and more.",
   alternates: { canonical: "/placements/" },
+  openGraph: {
+    title: "Placements — Graduates at Adani, L&T, ITC | NIFS India",
+    description:
+      "NIFS placement outcomes: graduates working as safety officers and EHS professionals at Adani, L&T, MEIL, GMR, ITC, Amazon and more.",
+    url: "https://nifsindia.net/placements/",
+  },
 };
 
 export default async function PlacementsPage() {

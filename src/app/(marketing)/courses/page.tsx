@@ -6,11 +6,19 @@ import { CourseCatalog } from "@/components/sections/course-catalog";
 import { FreeCourseFeature } from "@/components/sections/ergonomic-course/free-course-feature";
 import { AbroadStudentsBanner } from "@/components/sections/abroad-students-banner";
 
+import { SITE } from "@/lib/data/site-constants";
+
 export const metadata: Metadata = {
   title: "Courses — Certificate to B.Sc in Fire Safety | NIFS India",
   description:
     "Explore NIFS's full course ladder: Certificate, Diploma, Advanced Diploma, PG Diploma, and B.Sc in Fire & Industrial Safety. Dedicated admissions open for abroad students.",
   alternates: { canonical: "/courses/" },
+  openGraph: {
+    title: "Courses — Certificate to B.Sc in Fire Safety | NIFS India",
+    description:
+      "Explore NIFS's full course ladder: Certificate, Diploma, Advanced Diploma, PG Diploma, and B.Sc in Fire & Industrial Safety.",
+    url: "https://nifsindia.net/courses/",
+  },
 };
 
 export default function CoursesPage() {
@@ -34,13 +42,13 @@ export default function CoursesPage() {
       </PageHero>
 
       <section className="mx-auto max-w-7xl px-6 py-16 lg:px-10 space-y-12">
-        <AbroadStudentsBanner />
-        <FreeCourseFeature />
-        <div className="pt-8">
+        <div>
           <CourseCatalog />
         </div>
+        <FreeCourseFeature />
+        <AbroadStudentsBanner />
         <p className="text-sm text-muted-foreground">
-          These courses run at 60+ NIFS centres in 20 states &amp; UTs, including{" "}
+          These courses run at {SITE.centerCount} NIFS centres in {SITE.stateCount} states &amp; UTs, including{" "}
           <Link href="/centers/mumbai/" className="font-medium text-primary underline">Mumbai</Link>,{" "}
           <Link href="/centers/chennai/" className="font-medium text-primary underline">Chennai</Link>,{" "}
           <Link href="/centers/guntur/" className="font-medium text-primary underline">Guntur (ANU campus)</Link> and{" "}

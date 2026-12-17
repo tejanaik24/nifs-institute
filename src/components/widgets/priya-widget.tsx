@@ -12,7 +12,11 @@ import { usePathname } from "next/navigation";
 // site's font-sans (Inter) instead of introducing a third typeface.
 export function PriyaWidget() {
   const pathname = usePathname();
-  const isContactPage = pathname === "/contact" || pathname?.startsWith("/contact/");
+  const isFormPage =
+    pathname === "/contact" ||
+    pathname?.startsWith("/contact/") ||
+    pathname === "/admissions" ||
+    pathname?.startsWith("/admissions/");
 
   useEffect(() => {
     type Course = {
@@ -121,34 +125,34 @@ export function PriyaWidget() {
         states: "all",
       },
       {
-        name: "Safety Officer Certification",
-        dur: "3-6 Months",
-        elig: "12th / Diploma holder",
-        badge: "Govt Recognised",
-        desc: "Required for factories, construction & oil sites. Govt approved Safety Officer licence.",
-        goals: ["job", "upgrade"],
-        levels: ["12th", "diploma", "graduate"],
+        name: "Advanced Diploma in Industrial Safety (ADIS)",
+        dur: "1 Year",
+        elig: "10+2 / Diploma (Any Stream)",
+        badge: "Statutory Safety",
+        desc: "Comprehensive industrial safety diploma covering factory safety, hazard control, and HSE management.",
+        goals: ["job", "upgrade", "pro"],
+        levels: ["12th", "diploma", "graduate", "working"],
         states: "all",
       },
       {
-        name: "ISO 45001 Lead Auditor",
-        dur: "5 Days",
-        elig: "Graduate / Professional",
-        badge: "Auditor Cert",
-        desc: "International auditor cert. High demand in manufacturing, oil & gas, pharma sectors.",
-        goals: ["pro", "company", "upgrade"],
-        levels: ["graduate", "working"],
+        name: "Diploma in Health, Safety & Environment (DHSE)",
+        dur: "1 Year",
+        elig: "10+2 / Any Stream",
+        badge: "HSE Specialist",
+        desc: "All-round environmental health and industrial safety diploma for manufacturing, EPC, and plant roles.",
+        goals: ["job", "student", "upgrade", "pro"],
+        levels: ["12th", "diploma", "graduate", "working"],
         states: "all",
       },
       {
-        name: "MSBTE Safety Diploma",
-        dur: "1-2 Years",
-        elig: "10th Pass (Maharashtra)",
-        badge: "MSBTE Approved",
-        desc: "Maharashtra State Board approved. Ideal for Maharashtra students seeking government-recognised qualifications.",
+        name: "Certificate Course in Fire & Safety (CCFS)",
+        dur: "3–6 Months",
+        elig: "10th / 12th Pass",
+        badge: "Fast Track",
+        desc: "Short-term foundational fire & safety certification for quick entry into safety roles.",
         goals: ["job", "student"],
         levels: ["10th", "12th"],
-        states: ["Maharashtra"],
+        states: "all",
       },
     ];
 
@@ -370,13 +374,13 @@ export function PriyaWidget() {
         ).slice(0, 3);
       matches = matches.slice(0, 3);
 
-      const wab = "https://wa.me/918374340999?text=";
+      const wab = "https://wa.me/917093058594?text=";
       let h = '<div class="cf-q">🎯 Best courses for <em>you</em></div>';
 
       if (!matches.length) {
         h +=
           '<div style="text-align:center;padding:16px 0;color:#555;font-size:13px">Our counsellors will guide you personally.<br><br>' +
-          '<a href="https://wa.me/918374340999?text=I+need+help+choosing+a+course" target="_blank" class="cf-ap" style="display:block;padding:10px;border-radius:10px;text-decoration:none;font-weight:700">💬 Talk to a Counsellor</a></div>';
+          '<a href="https://wa.me/917093058594?text=I+need+help+choosing+a+course" target="_blank" class="cf-ap" style="display:block;padding:10px;border-radius:10px;text-decoration:none;font-weight:700">💬 Talk to a Counsellor</a></div>';
       } else {
         matches.forEach((c) => {
           const wt =
@@ -423,7 +427,7 @@ export function PriyaWidget() {
     // so desktop just goes straight to the reliable wa.me web page instead
     // of gambling on the app link.
     function openWhatsApp(encoded: string) {
-      const webUrl = "https://wa.me/918374340999?text=" + encoded;
+      const webUrl = "https://wa.me/917093058594?text=" + encoded;
       const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
       if (!isMobile) {
         window.open(webUrl, "_blank");
@@ -433,7 +437,7 @@ export function PriyaWidget() {
         if (document.visibilityState !== "hidden")
           window.open(webUrl, "_blank");
       }, 1500);
-      window.location.href = `whatsapp://send?phone=918374340999&text=${encoded}`;
+      window.location.href = `whatsapp://send?phone=917093058594&text=${encoded}`;
     }
 
     // No name/phone form — WhatsApp hands us the sender's real number and
@@ -702,19 +706,24 @@ export function PriyaWidget() {
       <style jsx>{`
         #cf-bubble {
           position: fixed;
-          bottom: 28px;
-          left: 18px;
+          bottom: 20px;
+          left: 16px;
           z-index: 99999;
-          display: flex;
+          display: ${isFormPage ? "none" : "flex"};
           flex-direction: column;
           align-items: flex-start;
           gap: 10px;
         }
         @media (max-width: 767px) {
           #cf-bubble {
-            bottom: 20px;
-            left: 16px;
-            ${isContactPage ? "display: none !important;" : ""}
+            bottom: 16px;
+            left: 12px;
+            ${isFormPage ? "display: none !important;" : ""}
+          }
+          #cf-trig-avatar {
+            width: 52px;
+            height: 52px;
+            border-width: 3px;
           }
         }
         #cf-trigger {
@@ -744,13 +753,13 @@ export function PriyaWidget() {
         }
         #cf-trig-avatar {
           position: relative;
-          width: 80px;
-          height: 80px;
+          width: 58px;
+          height: 58px;
           border-radius: 50%;
           flex-shrink: 0;
           background: #dc1711;
-          border: 4px solid #fff;
-          box-shadow: 0 10px 32px rgba(220, 23, 17, 0.4);
+          border: 3px solid #fff;
+          box-shadow: 0 8px 24px rgba(220, 23, 17, 0.35);
         }
         #cf-trig-avatar img {
           width: 100%;

@@ -22,7 +22,7 @@ export default function CentersPage() {
       <PageHero
         eyebrow="Our Centers"
         title="Find Your Nearest NIFS Fire & Safety Centre"
-        description={`NIFS India has ${SITE.centerCount} fire and safety training centres in ${SITE.stateCount} states & UTs. Pick your state below to see the centre address, phone number and directions. All paid courses give an Acharya Nagarjuna University certificate. Call or WhatsApp +91 83743 40999 for batch dates and fees.`}
+        description={`NIFS India has ${SITE.centerCount} fire and safety training centres in ${SITE.stateCount} states & UTs. Pick your state below to see the centre address, phone number and directions. All paid courses give an Acharya Nagarjuna University certificate. Call +91 83743 40999 or WhatsApp +91 70930 58594 for batch dates and fees.`}
       >
         <div className="flex flex-wrap justify-center gap-3">
           <a href="tel:+918374340999" className="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground">

@@ -7,7 +7,7 @@ import { useInView } from "@/hooks/use-in-view";
 const FACILITIES = [
   { title: "Smart Classrooms", desc: "AC classrooms with digital displays and safety training posters", img: "/images/nifs-hero-classroom.webp", hover: "hover:border-nifs-red/50 hover:shadow-[0_0_40px_rgba(220,23,17,0.25)]" },
   { title: "AC Lecture Theatre", desc: "Tiered lecture theatre with large touchscreen display", img: "/images/classroom-lecture.webp", hover: "hover:border-nifs-green/50 hover:shadow-[0_0_40px_rgba(38,190,41,0.25)]" },
-  { title: "Practical Training Yard", desc: "Real hazard simulations on actual equipment. 85% hands-on curriculum", img: "/images/nifs-hero-training-yard.webp", hover: "hover:border-nifs-orange/50 hover:shadow-[0_0_40px_rgba(252,128,16,0.25)]" },
+  { title: "Practical Training Yard", desc: "Real hazard simulations on actual equipment. 70% hands-on practical curriculum", img: "/images/nifs-hero-training-yard.webp", hover: "hover:border-nifs-orange/50 hover:shadow-[0_0_40px_rgba(252,128,16,0.25)]" },
   { title: "Fire Hazard Drill", desc: "Live fire hazard identification and emergency response drills", img: "/images/training-drill.webp", hover: "hover:border-nifs-red/50 hover:shadow-[0_0_40px_rgba(220,23,17,0.25)]" },
   { title: "Hostel Accommodation", desc: "On-campus housing for out-of-town students across all centers", img: "/images/hostel-facility.webp", hover: "hover:border-nifs-green/50 hover:shadow-[0_0_40px_rgba(38,190,41,0.25)]" },
   { title: "Industry Site Visits", desc: "Industrial visits to power plants, factories, and construction sites", img: "/images/gallery-industrial-visit.webp", hover: "hover:border-nifs-orange/50 hover:shadow-[0_0_40px_rgba(252,128,16,0.25)]" },
@@ -16,7 +16,7 @@ const FACILITIES = [
 const MOBILE_DESC: Record<string, string> = {
   "Smart Classrooms": "AC classrooms with digital displays",
   "AC Lecture Theatre": "Tiered lecture theatre with touchscreen",
-  "Practical Training Yard": "85% hands-on curriculum",
+  "Practical Training Yard": "70% hands-on practical curriculum",
   "Fire Hazard Drill": "Live fire hazard drills",
   "Hostel Accommodation": "On-campus housing",
   "Industry Site Visits": "Power plants, factories, construction",

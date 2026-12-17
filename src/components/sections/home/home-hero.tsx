@@ -386,9 +386,11 @@ export default function HomeHero() {
             ref={h1Ref}
             className="font-sans text-[7.5vh] font-black text-left max-lg:text-[9vw] max-sm:text-[8vw] leading-[105%] max-lg:leading-[100%] max-sm:leading-[112%] w-full text-white md:text-black break-words"
           >
-            India’s Leader in Fire &amp;{" "}
-            <span className="font-display italic text-nifs-red">Industrial Safety</span>{" "}
-            Organization
+            India’s Fire &amp;{" "}
+            <span className="font-display italic text-[#FF524D] md:text-nifs-red drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)] md:drop-shadow-none">
+              Industrial Safety
+            </span>{" "}
+            Training Institute
           </h1>
 
           {/* Hero CTAs: Primary WhatsApp-First + Secondary Courses */}
@@ -458,8 +460,7 @@ export default function HomeHero() {
                   height={150}
                   src={r.src}
                   alt={r.alt}
-                  className="h-9 max-sm:h-6 w-9 max-sm:w-6 object-contain hover:scale-105 transition-transform duration-300"
-                  style={{ clipPath: "inset(4px)" }}
+                  className="h-9 max-sm:h-7 w-9 max-sm:w-7 object-contain hover:scale-105 transition-transform duration-300"
                 />
               </span>
             ))}

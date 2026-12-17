@@ -76,7 +76,7 @@ export default function FireAndSafetyCoursePage() {
                 Get Course Details
               </Link>
               <a href="https://wa.me/917093058594?text=I want details about fire and safety courses at NIFS" target="_blank" rel="noopener noreferrer" className="border border-border px-7 py-3.5 text-sm font-medium hover:bg-muted">
-                WhatsApp: +91-8374-340-999
+                WhatsApp: +91-70930-58594
               </a>
             </div>
           </div>

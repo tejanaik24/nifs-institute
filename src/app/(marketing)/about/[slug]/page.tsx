@@ -20,6 +20,11 @@ export async function generateMetadata({
     title: page.seoTitle,
     description: page.seoDescription,
     alternates: { canonical: `/about/${page.slug}/` },
+    openGraph: {
+      title: page.seoTitle,
+      description: page.seoDescription,
+      url: `https://nifsindia.net/about/${page.slug}/`,
+    },
   };
 }
 

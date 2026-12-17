@@ -88,7 +88,7 @@ export function ApplyNewCenterBanner() {
               rel="noopener noreferrer"
               className="text-center text-xs text-slate-400 hover:text-emerald-300 transition-colors sm:ml-2"
             >
-              WhatsApp: <span className="font-semibold text-slate-200">+91-8374-340-999</span>
+              WhatsApp: <span className="font-semibold text-slate-200">+91-70930-58594</span>
             </a>
           </div>
         </div>

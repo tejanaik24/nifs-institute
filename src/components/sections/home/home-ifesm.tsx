@@ -69,7 +69,7 @@ export default function HomeIfesm() {
             <img
               loading="lazy"
               decoding="async"
-              src="https://ifesm.com/assets/images/ifesm-logo-1-302x117.png"
+              src="/images/logos/ifesm-logo.png"
               alt="IFESM — Industrial Fire Engineering & Safety Management"
               className="h-16 max-sm:h-12 object-contain brightness-0 invert opacity-90 hover:opacity-100 transition-opacity duration-300"
             />
@@ -83,7 +83,7 @@ export default function HomeIfesm() {
               style={{ background: "radial-gradient(circle,rgba(255,255,255,0.35),transparent 70%)" }}
             />
             <span ref={statRef} className="relative text-white font-sans font-black text-[52px] max-sm:text-[38px] leading-none">
-              0+
+              500+
             </span>
             <span className="relative text-white/60 text-[13px] font-semibold mt-1">Companies Served Across India</span>
           </div>

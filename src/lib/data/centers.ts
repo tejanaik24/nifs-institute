@@ -711,7 +711,7 @@ export const accreditations = [
   { name: "National Safety Council", desc: "Affiliated Body" },
   { name: "SBTET", desc: "State Board of Technical Education, AP" },
   { name: "DNV IAF Management", desc: "ISO 9001:2015 Certified" },
-  { name: "Lincon", desc: "Academic Collaboration" },
+  { name: "Lincoln", desc: "Academic Collaboration" },
   { name: "QCFI", desc: "Quality Circle Forum of India" },
 ];
 
@@ -731,6 +731,6 @@ export const accreditationLogos: Recruiter[] = [
     name: "DNV IAF Management",
     logo: "/images/logos/accreditations/dnv-iaf-mgmt.png",
   },
-  { name: "Lincon", logo: "/images/logos/accreditations/lincon.png" },
+  { name: "Lincoln", logo: "/images/logos/accreditations/lincon.png" },
   { name: "QCFI", logo: "/images/logos/accreditations/qcfi.png" },
 ];

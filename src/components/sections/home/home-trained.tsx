@@ -46,7 +46,7 @@ export default function HomeTrained() {
                   Acharya Nagarjuna University
                 </h3>
                 <p className="text-white/80 text-[15px] leading-relaxed">
-                  Official technical collaboration for B.Sc &amp; M.Sc in Fire and Safety, research partnerships, and faculty exchange
+                  Official technical collaboration for B.Sc &amp; B.Sc (Honours) in Fire and Industrial Safety, diploma certifications, and faculty exchange
                   programs across Andhra Pradesh.
                 </p>
               </div>

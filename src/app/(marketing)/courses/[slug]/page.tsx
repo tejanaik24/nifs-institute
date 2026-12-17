@@ -25,10 +25,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const course = courses.find((c) => c.slug === slug);
   if (!course) return {};
+  const title = course.seoTitle ?? `${course.name} | NIFS India`;
+  const description = course.seoDescription ?? course.summary;
+  const canonicalUrl = `https://nifsindia.net/courses/${slug}/`;
   return {
-    title: course.seoTitle ?? `${course.name} | NIFS India`,
-    description: course.seoDescription ?? course.summary,
+    title,
+    description,
     alternates: { canonical: `/courses/${slug}/` },
+    openGraph: { title, description, url: canonicalUrl },
   };
 }
 
@@ -210,7 +214,7 @@ export default async function CourseDetailPage({
           >
             <span className="flex items-center gap-1.5 font-medium text-foreground">
               <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-              Contact for fees. Flexible Installment / EMI options across all 60+ centers.
+              Contact for fees. Flexible Installment / EMI options across all {SITE.centerCount} centers.
             </span>
             <a
               href={`https://wa.me/917093058594?text=${encodeURIComponent(`Hi NIFS, I want to know the 2026 fee structure, installment plans, and syllabus for ${course.name}.`)}`}
@@ -218,7 +222,7 @@ export default async function CourseDetailPage({
               rel="noopener noreferrer"
               className="font-bold text-primary hover:underline inline-flex items-center gap-1 shrink-0"
             >
-              <span>Get Fee Brochure &amp; Syllabus PDF</span>
+              <span>Request Fee &amp; Syllabus on WhatsApp</span>
               <span>&rarr;</span>
             </a>
           </div>

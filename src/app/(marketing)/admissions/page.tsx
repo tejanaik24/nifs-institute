@@ -8,11 +8,17 @@ export const metadata: Metadata = {
   description:
     "Apply to NIFS India's Fire & Industrial Safety and Health, Safety & Environment courses. Education loans available for all courses.",
   alternates: { canonical: "/admissions/" },
+  openGraph: {
+    title: "Admissions — How to Apply | NIFS India",
+    description:
+      "Apply to NIFS India's Fire & Industrial Safety and Health, Safety & Environment courses. Education loans available for all courses.",
+    url: "https://nifsindia.net/admissions/",
+  },
 };
 
 const steps = [
   { title: "Choose your course", body: "Pick a program that matches your current stage — Certificate, Diploma, PG Diploma, or B.Sc." },
-  { title: "Submit your enquiry", body: "Fill the form below or call us directly — our admissions team responds within 24 hours." },
+  { title: "Submit your enquiry", body: "Fill the form below or call us directly at +91 83743 40999 — our admissions team responds within 24 hours." },
   { title: "Document verification", body: "Submit eligibility documents; our team verifies and confirms your seat." },
   { title: "Begin classes", body: "Join classroom or online batches, with education loan support available for all courses." },
 ];
@@ -45,13 +51,15 @@ export default function AdmissionsPage() {
         </div>
 
         <div className="order-1 lg:order-2">
-          <h2 className="font-display text-2xl italic">Enquire Now</h2>
-          <Link
-            href="/courses/abroad-students/"
-            className="mt-4 inline-flex rounded-md bg-primary px-4 py-2 font-semibold text-primary-foreground hover:bg-primary/90"
-          >
-            International Students
-          </Link>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="font-display text-2xl italic">Enquire Now</h2>
+            <Link
+              href="/courses/abroad-students/"
+              className="inline-flex items-center rounded-full border border-border px-3.5 py-1.5 text-xs font-semibold text-muted-foreground hover:border-primary hover:text-primary transition-colors"
+            >
+              International Students →
+            </Link>
+          </div>
           <div className="mt-6">
             <EnquiryForm />
           </div>

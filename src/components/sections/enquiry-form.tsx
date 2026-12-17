@@ -21,10 +21,17 @@ const ADMISSION_COURSES = [
   "B.Sc in Fire & Industrial Safety (ANU Degree)",
   "B.Sc (Honours) in Fire & Industrial Safety (4 Yrs)",
   "Advanced Diploma in Industrial Safety (ADIS)",
+  "Advanced Diploma in Fire & Safety (ADFS)",
+  "Advanced Diploma in QHSE (ADQHSE)",
+  "Industrial Safety Engineer (SBTET AP)",
   "Diploma in Fire & Safety (DFS - 1 Year)",
   "Diploma in Health, Safety & Environment (DHSE)",
+  "Diploma in Industrial Safety (DIS - Online)",
   "PG Diploma in Fire & Safety (PG DFS)",
-  "Certificate Course in Fire Safety (CCFS)",
+  "PG Diploma in HSE (PG DHSE)",
+  "Certificate Course in Fire & Safety (CCFS)",
+  "Certificate Course in Chemical Safety",
+  "Certificate Course in Construction Safety",
 ];
 
 const ADMISSION_CENTERS = [
@@ -38,7 +45,7 @@ const ADMISSION_CENTERS = [
   "Delhi NCR",
   "Bhubaneswar (Odisha)",
   "Kolkata (West Bengal)",
-  "Other Nearest Center (60+ Pan-India)",
+  "Other Nearest Center (65+ Pan-India)",
 ];
 
 export function EnquiryForm() {
@@ -159,7 +166,7 @@ export function EnquiryForm() {
               id="admissions-course-select"
               value={fastTrackCourse}
               onChange={(e) => setFastTrackCourse(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-border bg-background px-3 py-2.5 text-sm font-medium text-foreground focus:border-[#25D366] focus:outline-none focus:ring-1 focus:ring-[#25D366]"
+              className="mt-1 w-full rounded-lg border border-border bg-background pl-3 pr-10 py-2.5 text-sm font-medium text-foreground truncate focus:border-[#25D366] focus:outline-none focus:ring-1 focus:ring-[#25D366]"
             >
               {ADMISSION_COURSES.map((c) => (
                 <option key={c} value={c}>
@@ -180,7 +187,7 @@ export function EnquiryForm() {
               id="admissions-center-select"
               value={fastTrackCenter}
               onChange={(e) => setFastTrackCenter(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-border bg-background px-3 py-2.5 text-sm font-medium text-foreground focus:border-[#25D366] focus:outline-none focus:ring-1 focus:ring-[#25D366]"
+              className="mt-1 w-full rounded-lg border border-border bg-background pl-3 pr-10 py-2.5 text-sm font-medium text-foreground truncate focus:border-[#25D366] focus:outline-none focus:ring-1 focus:ring-[#25D366]"
             >
               {ADMISSION_CENTERS.map((cnt) => (
                 <option key={cnt} value={cnt}>
@@ -204,8 +211,7 @@ export function EnquiryForm() {
           </a>
 
           <p className="pt-1 text-center text-[11px] text-muted-foreground">
-            ⚡ Direct connection with regional admission director • Official
-            brochure &amp; fee structure in PDF.
+            ⚡ Direct connection with admissions counsellor • Fee structure &amp; syllabus shared on WhatsApp.
           </p>
         </div>
       </div>
