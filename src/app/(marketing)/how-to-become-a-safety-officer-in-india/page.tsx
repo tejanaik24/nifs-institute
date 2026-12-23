@@ -1,4 +1,4 @@
-import { SITE } from "@/lib/data/site-constants";
+import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 import { BreadcrumbSchema, FAQSchema } from "@/lib/seo/schema";
 import {
   ArrowRight,
@@ -12,16 +12,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "How to Become a Safety Officer in India (2026 Guide)",
+  title: "How to Become a Safety Officer in India: Courses & Path",
   description:
-    "Become a safety officer in India: finish 10th, 12th or a diploma, take a 1-year safety diploma or 3-year B.Sc, then train on site. Contact for fees.",
+    "Become a safety officer after 10th, 12th or graduation via ADIS, PDIS or B.Sc under Section 40-B. 65+ NIFS centres, ANU certificate on paid courses.",
   alternates: { canonical: "/how-to-become-a-safety-officer-in-india/" },
   openGraph: {
-    title: "How to Become a Safety Officer in India (2026 Guide) — NIFS India",
+    title: "How to Become a Safety Officer in India: Courses & Path",
     description:
-      "Step-by-step roadmap to become a certified Industrial Safety Officer. Eligibility, top diploma courses, salary brackets, and top recruiter insights.",
+      "Become a safety officer after 10th, 12th or graduation via ADIS, PDIS or B.Sc under Section 40-B. 65+ NIFS centres, ANU certificate on paid courses.",
     url: "https://nifsindia.net/how-to-become-a-safety-officer-in-india/",
     type: "article",
+    images: [NIFS_OG_IMAGE],
   },
 };
 
@@ -52,7 +53,7 @@ const faqs = [
   {
     question: "Which institute is best for Safety Officer training in India?",
     answer:
-      `National Institute of Fire and Safety (NIFS) is a training institution with over 25 years of educational excellence, 60+ centers across 20 states & UTs, government approvals (NSDC, Skill India, university affiliations), Asia's dedicated practical training yard, and over ${SITE.studentsPlaced} alumni working with recruiters like L&T, Adani, ITC, and Amazon.`,
+      `National Institute of Fire and Safety (NIFS) is a training institution with over 25 years of educational excellence, ${SITE.centerCount} centres across ${SITE.stateCount} states & UTs, government approvals (NSDC, Skill India, university affiliations), Asia's dedicated practical training yard, and over ${SITE.studentsPlaced} alumni working with recruiters like L&T, Adani, ITC, and Amazon.`,
   },
 ];
 
@@ -132,25 +133,31 @@ export default function HowToBecomeSafetyOfficerPage() {
             </div>
             <p className="mt-4 text-sm text-muted-foreground leading-relaxed">
               <strong>Direct Answer:</strong> To become a Safety Officer in
-              India, you must complete 10+2 or a technical diploma/degree,
-              enroll in a government-approved Fire &amp; Industrial Safety
-              qualification such as the{" "}
+              India, qualify after 10th, 12th, or graduation through an{" "}
               <Link
                 href="/courses/advanced-diploma-in-industrial-safety-adis/"
                 className="text-primary underline font-medium"
               >
-                Advanced Diploma in Industrial Safety (ADIS)
-              </Link>{" "}
-              or{" "}
+                ADIS
+              </Link>
+              , PDIS,{" "}
               <Link
                 href="/courses/diploma-in-fire-safety/"
                 className="text-primary underline font-medium"
               >
-                Diploma in Fire &amp; Safety (DFS)
+                DFS
               </Link>
-              , undergo mandatory hands-on drills at a practical training yard,
-              and clear campus recruitment interviews with top manufacturing,
-              oil &amp; gas, or construction corporations.
+              , or{" "}
+              <Link
+                href="/courses/b-sc-in-fire-industrial-safety/"
+                className="text-primary underline font-medium"
+              >
+                B.Sc
+              </Link>{" "}
+              route at {SITE.centerCount} NIFS centres. Complete practical yard
+              training and earn an Acharya Nagarjuna University certificate on
+              paid courses to meet Section 40-B factory norms and enter
+              industrial EHS roles.
             </p>
           </div>
         </header>
@@ -344,12 +351,12 @@ export default function HowToBecomeSafetyOfficerPage() {
                     <thead className="bg-muted text-foreground">
                       <tr>
                         <th className="p-3 border border-border">
-                          Course Name
+                          Qualification
+                        </th>
+                        <th className="p-3 border border-border">
+                          Eligible Safety Courses
                         </th>
                         <th className="p-3 border border-border">Duration</th>
-                        <th className="p-3 border border-border">
-                          Eligibility
-                        </th>
                         <th className="p-3 border border-border">
                           Target Career Role
                         </th>
@@ -358,32 +365,54 @@ export default function HowToBecomeSafetyOfficerPage() {
                     <tbody className="text-muted-foreground divide-y divide-border">
                       <tr>
                         <td className="p-3 font-medium text-foreground">
-                          ADIS (Advanced Diploma in Industrial Safety)
+                          10th Pass (SSC)
+                        </td>
+                        <td className="p-3">
+                          Certificate in Fire &amp; Safety (CCFS), Diploma in
+                          Industrial Safety (DIS)
+                        </td>
+                        <td className="p-3">3–12 Months</td>
+                        <td className="p-3">
+                          Site Safety Assistant, Junior Fire &amp; Safety Trainee
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 font-medium text-foreground">
+                          12th Pass (10+2 Any Stream)
+                        </td>
+                        <td className="p-3">
+                          Diploma in Fire &amp; Safety (DFS), ADFS, ADIS, B.Sc
+                          in Fire &amp; Industrial Safety
+                        </td>
+                        <td className="p-3">12 Months – 3 Years</td>
+                        <td className="p-3">
+                          Fire Safety Officer, Site Safety Supervisor, Senior
+                          Safety Engineer
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 font-medium text-foreground">
+                          Graduate (Any Stream)
+                        </td>
+                        <td className="p-3">
+                          PG Diploma in Fire &amp; Safety (PG DFS), PG DHSE,
+                          ADIS
                         </td>
                         <td className="p-3">12 Months</td>
-                        <td className="p-3">10+2 / Diploma / Degree</td>
+                        <td className="p-3">
+                          Industrial Safety Officer, EHS Coordinator
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 font-medium text-foreground">
+                          B.Tech / Engineering Diploma
+                        </td>
+                        <td className="p-3">
+                          Advanced Diploma in Industrial Safety (ADIS), PG DFS
+                        </td>
+                        <td className="p-3">12 Months</td>
                         <td className="p-3">
                           Industrial Safety Officer, Plant EHS Manager
-                        </td>
-                      </tr>
-                      <tr>
-                        <td className="p-3 font-medium text-foreground">
-                          Diploma in Fire &amp; Safety (DFS)
-                        </td>
-                        <td className="p-3">12 Months</td>
-                        <td className="p-3">10+2 (Any Stream) / ITI</td>
-                        <td className="p-3">
-                          Fire Safety Officer, Site Safety Supervisor
-                        </td>
-                      </tr>
-                      <tr>
-                        <td className="p-3 font-medium text-foreground">
-                          B.Sc in Fire &amp; Industrial Safety
-                        </td>
-                        <td className="p-3">3 Years</td>
-                        <td className="p-3">10+2 (Science / MPC / BiPC)</td>
-                        <td className="p-3">
-                          Senior Safety Engineer, EHS Executive
                         </td>
                       </tr>
                     </tbody>

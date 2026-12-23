@@ -2,16 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Flame } from "lucide-react";
 import { BreadcrumbSchema, FAQSchema } from "@/lib/seo/schema";
-import { SITE } from "@/lib/data/site-constants";
+import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 
 export const metadata: Metadata = {
   title: { absolute: "Fire and Safety Course 2026: Types, Eligibility, Duration" },
   description:
-    "Fire and safety course at NIFS: certificate, diploma, advanced diploma and B.Sc after 10th or 12th. NSDC approved. Contact NIFS for fees on WhatsApp.",
+    `Compare CCFS, DFS, ADFS, PG DFS, DIS, ADIS & B.Sc fire and safety courses. NSDC approved across ${SITE.tagline}. Contact NIFS for fees.`,
   alternates: { canonical: "/fire-and-safety-course/" },
   openGraph: {
     title: "Fire and Safety Course India 2026 | NIFS",
-    description: "Complete guide to fire and safety courses in India. NSDC-approved programs from NIFS covering DFS, ADFS, BSc, DIS, ADIS and more.",
+    description:
+      `Compare CCFS, DFS, ADFS, PG DFS, DIS, ADIS & B.Sc fire and safety courses. NSDC approved across ${SITE.tagline}. Contact NIFS for fees.`,
+    url: "https://nifsindia.net/fire-and-safety-course/",
+    images: [NIFS_OG_IMAGE],
   },
 };
 
@@ -100,13 +103,13 @@ export default function FireAndSafetyCoursePage() {
               </thead>
               <tbody>
                 {[
-                  { name: "Certificate Course in Fire & Safety (CCFS)", slug: "certificate-course-in-fire-safety", level: "Certificate", duration: "3–6 Months", eligibility: "10th Pass" },
-                  { name: "Diploma in Fire & Safety (DFS)", slug: "diploma-in-fire-safety", level: "Diploma", duration: "1 Year", eligibility: "10+2 / ITI" },
-                  { name: "Advanced Diploma in Fire & Safety (ADFS)", slug: "advanced-diploma-in-fire-safety-adfs", level: "Advanced Diploma", duration: "18 Months", eligibility: "10+2 / Diploma" },
-                  { name: "PG Diploma in Fire & Safety (PG DFS)", slug: "pg-diploma-in-fire-safety-pg-dfs", level: "PG Diploma", duration: "1 Year", eligibility: "Any Graduate" },
-                  { name: "B.Sc in Fire & Industrial Safety", slug: "b-sc-in-fire-industrial-safety", level: "B.Sc Degree", duration: "3 Years", eligibility: "10+2 / ITI / Diploma" },
-                  { name: "Diploma in Industrial Safety (DIS)", slug: "diploma-in-industrial-safety-dis", level: "Diploma", duration: "12 Months", eligibility: "10th / SSC / HSE" },
-                  { name: "Advanced Diploma in Industrial Safety (ADIS)", slug: "advanced-diploma-in-industrial-safety-adis", level: "Advanced Diploma", duration: "12 Months", eligibility: "10+2 / Diploma" },
+                  { name: "Certificate Course in Fire & Safety (CCFS)", shortName: "CCFS Course", slug: "certificate-course-in-fire-safety", level: "Certificate", duration: "3–6 Months", eligibility: "10th Pass" },
+                  { name: "Diploma in Fire & Safety (DFS)", shortName: "DFS Course", slug: "diploma-in-fire-safety", level: "Diploma", duration: "1 Year", eligibility: "10+2 / ITI" },
+                  { name: "Advanced Diploma in Fire & Safety (ADFS)", shortName: "ADFS Course", slug: "advanced-diploma-in-fire-safety-adfs", level: "Advanced Diploma", duration: "18 Months", eligibility: "10+2 / Diploma" },
+                  { name: "PG Diploma in Fire & Safety (PG DFS)", shortName: "PG DFS Course", slug: "pg-diploma-in-fire-safety-pg-dfs", level: "PG Diploma", duration: "1 Year", eligibility: "Any Graduate" },
+                  { name: "B.Sc in Fire & Industrial Safety", shortName: "B.Sc Fire & Safety", slug: "b-sc-in-fire-industrial-safety", level: "B.Sc Degree", duration: "3 Years", eligibility: "10+2 / ITI / Diploma" },
+                  { name: "Diploma in Industrial Safety (DIS)", shortName: "DIS Course", slug: "diploma-in-industrial-safety-dis", level: "Diploma", duration: "12 Months", eligibility: "10th / SSC / HSE" },
+                  { name: "Advanced Diploma in Industrial Safety (ADIS)", shortName: "ADIS Course", slug: "advanced-diploma-in-industrial-safety-adis", level: "Advanced Diploma", duration: "12 Months", eligibility: "10+2 / Diploma" },
                 ].map((c, i) => (
                   <tr key={c.slug} className={i % 2 === 0 ? 'bg-background' : 'bg-muted/30'}>
                     <td className="p-3 font-medium">{c.name}</td>
@@ -114,7 +117,7 @@ export default function FireAndSafetyCoursePage() {
                     <td className="p-3 text-muted-foreground">{c.duration}</td>
                     <td className="p-3 text-muted-foreground">{c.eligibility}</td>
                     <td className="p-3 text-muted-foreground">Contact for fees</td>
-                    <td className="p-3"><Link href={`/courses/${c.slug}`} className="text-primary inline-flex items-center gap-1 font-medium">View <ArrowRight className="h-3 w-3" /></Link></td>
+                    <td className="p-3"><Link href={`/courses/${c.slug}`} className="text-primary inline-flex items-center gap-1 font-medium">{c.shortName} <ArrowRight className="h-3 w-3" /></Link></td>
                   </tr>
                 ))}
               </tbody>
