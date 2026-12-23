@@ -17,6 +17,8 @@ export function IndiaMap({ selectedCity, onSelect }: IndiaMapProps) {
       <img
         src="/images/india-map-v2.png"
         alt="Map of India"
+        width={1536}
+        height={1024}
         className="absolute inset-0 h-full w-full object-contain pointer-events-none select-none"
       />
 

@@ -2,18 +2,23 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/sections/page-hero";
 import { centers } from "@/lib/data/centers";
-import { SITE } from "@/lib/data/site-constants";
+import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 import { CenterDirectory } from "@/components/sections/center-directory";
 import { ApplyNewCenterBanner } from "@/components/sections/apply-new-center-banner";
 
 const TITLE = `Find Your Nearest NIFS Fire & Safety Centre: ${SITE.centerCount} Cities`;
-const DESCRIPTION = `${SITE.centerCount} NIFS fire and safety centres in ${SITE.stateCount} states & UTs. Pick your city for the address, phone and WhatsApp. ANU certificate on paid courses.`;
+const DESCRIPTION = `${SITE.centerCount} NIFS centres in ${SITE.stateCount} states & UTs including Visakhapatnam, Hyderabad, Chennai & Delhi. Address, phone, WhatsApp & ANU certificate on paid courses.`;
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/centers/" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "https://nifsindia.net/centers/" },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: "https://nifsindia.net/centers/",
+    images: [NIFS_OG_IMAGE],
+  },
 };
 
 export default function CentersPage() {
