@@ -18,6 +18,8 @@ export default function HomeTrained() {
             <img
               loading="lazy"
               decoding="async"
+              width={1024}
+              height={768}
               src="/collaboration_bg.webp"
               srcSet="/collaboration_bg-mobile.webp 800w, /collaboration_bg.webp 1024w"
               sizes="(min-width: 1024px) 33vw, 100vw"
@@ -32,6 +34,8 @@ export default function HomeTrained() {
                   <img
                     loading="lazy"
                     decoding="async"
+                    width={200}
+                    height={112}
                     src="/images/logos/accreditations/acharya_nagaarjuna_university.jpg"
                     alt="Acharya Nagarjuna University Logo"
                     className="h-28 max-md:h-14 object-contain transition-transform duration-300 group-hover:scale-105"
@@ -58,6 +62,8 @@ export default function HomeTrained() {
             <img
               loading="lazy"
               decoding="async"
+              width={1024}
+              height={768}
               src="/nsdc_bg.webp"
               alt="NSDC Training"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -70,6 +76,8 @@ export default function HomeTrained() {
                   <img
                     loading="lazy"
                     decoding="async"
+                    width={200}
+                    height={112}
                     src="/images/logos/accreditations/nsdc.png"
                     alt="NSDC Logo"
                     className="h-28 max-md:h-14 object-contain scale-[1.8] max-md:scale-100 transform transition-transform duration-300 group-hover:scale-[2.0]"
@@ -96,6 +104,8 @@ export default function HomeTrained() {
             <img
               loading="lazy"
               decoding="async"
+              width={1024}
+              height={768}
               src="/collaboration_bg.webp"
               srcSet="/collaboration_bg-mobile.webp 800w, /collaboration_bg.webp 1024w"
               sizes="(min-width: 1024px) 33vw, 100vw"

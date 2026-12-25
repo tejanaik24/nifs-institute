@@ -9,6 +9,8 @@ export default function HomeFeaturedNews() {
               <img
                 loading="lazy"
                 decoding="async"
+                width={800}
+                height={420}
                 src="/images/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university-65.jpeg"
                 alt="NIFS India achieves Milestone Collaboration with Acharya Nagarjuna University"
                 className="w-full h-[420px] max-sm:h-[260px] object-cover"

@@ -69,6 +69,8 @@ export default function HomeIfesm() {
             <img
               loading="lazy"
               decoding="async"
+              width={302}
+              height={117}
               src="https://ifesm.com/assets/images/ifesm-logo-1-302x117.png"
               alt="IFESM — Industrial Fire Engineering & Safety Management"
               className="h-16 max-sm:h-12 object-contain brightness-0 invert opacity-90 hover:opacity-100 transition-opacity duration-300"

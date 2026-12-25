@@ -325,6 +325,8 @@ export default function HomeCentersMap() {
               <img
                 loading="lazy"
                 decoding="async"
+                width={868}
+                height={890}
                 src="/images/india-map-v2.webp"
                 alt="NIFS India Centers Map"
                 className="absolute max-w-none"

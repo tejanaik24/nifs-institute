@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Flame } from "lucide-react";
-import { BreadcrumbSchema, FAQSchema } from "@/lib/seo/schema";
+import { BreadcrumbSchema, CourseSchema, FAQSchema } from "@/lib/seo/schema";
+import { EnquiryForm } from "@/components/sections/enquiry-form";
 import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 
 export const metadata: Metadata = {
-  title: { absolute: "Fire and Safety Course 2026: Types, Eligibility, Duration" },
+  title: { absolute: "Fire and Safety Course 2027: Types, Eligibility, Duration" },
   description:
-    `Compare CCFS, DFS, ADFS, PG DFS, DIS, ADIS & B.Sc fire and safety courses. NSDC approved across ${SITE.tagline}. Contact NIFS for fees.`,
+    `Compare DIS, DFS, ADFS, ADIS, PG DFS & B.Sc fire and safety courses. NSDC approved across 65+ centres in 20 states & UTs. Contact NIFS for fees.`,
   alternates: { canonical: "/fire-and-safety-course/" },
   openGraph: {
-    title: "Fire and Safety Course India 2026 | NIFS",
+    title: "Fire and Safety Course India 2027 | NIFS",
     description:
-      `Compare CCFS, DFS, ADFS, PG DFS, DIS, ADIS & B.Sc fire and safety courses. NSDC approved across ${SITE.tagline}. Contact NIFS for fees.`,
+      `Compare DIS, DFS, ADFS, ADIS, PG DFS & B.Sc fire and safety courses. NSDC approved across 65+ centres in 20 states & UTs. Contact NIFS for fees.`,
     url: "https://nifsindia.net/fire-and-safety-course/",
     images: [NIFS_OG_IMAGE],
   },
@@ -62,17 +63,24 @@ export default function FireAndSafetyCoursePage() {
           { name: "Fire and Safety Course", url: "https://nifsindia.net/fire-and-safety-course/" },
         ]}
       />
+      <CourseSchema
+        name="Fire and Safety Courses at NIFS India (DIS, DFS, ADFS, ADIS, B.Sc)"
+        description="NSDC-approved and ISO 9001:2015 certified fire and industrial safety courses across 65+ centres in 20 states & UTs, with Acharya Nagarjuna University certification on paid courses."
+        url="https://nifsindia.net/fire-and-safety-course/"
+        duration="6 Months to 3 Years"
+        tier="Diploma, Advanced Diploma, PG Diploma & Degree"
+      />
       <FAQSchema faqs={faqs} />
 
       <article className="pt-32 lg:pt-36">
         <div className="bg-primary/5 border-b border-border">
           <div className="mx-auto max-w-5xl px-6 py-14 lg:px-10">
-            <span className="text-xs font-semibold uppercase tracking-widest text-primary">NSDC Approved · Skill India Certified</span>
+            <span className="text-xs font-semibold uppercase tracking-widest text-primary">25+ Years · 65+ Centres in 20 States &amp; UTs · NSDC Approved · ISO 9001:2015</span>
             <h1 className="font-display mt-3 max-w-3xl text-4xl italic leading-tight md:text-5xl">
-              Fire and Safety Courses in India — Complete 2026 Guide
+              Fire and Safety Courses in India — Complete 2027 Guide
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
-              A fire and safety course trains you to prevent fires, control workplace hazards and respond to emergencies. NIFS India offers fire and safety programmes from certificate level to B.Sc., and most start after 10+2. Every NIFS course carries an Acharya Nagarjuna University (State Government University) certificate. Contact NIFS for current fees.
+              A fire and safety course trains you to prevent fires, control workplace hazards, and manage emergency response under India&apos;s Occupational Safety, Health and Working Conditions (OSH) Code, 2020. With 25+ years of training, 65+ centres across 20 states &amp; UTs, and 45,000+ alumni, NIFS India offers NSDC-approved, ISO 9001:2015 certified programmes from diploma to B.Sc. Paid courses carry an Acharya Nagarjuna University certificate. Contact NIFS for fees.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/admissions" className="bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground">
@@ -88,7 +96,7 @@ export default function FireAndSafetyCoursePage() {
         <div className="mx-auto max-w-5xl px-6 py-12 lg:px-10">
 
           {/* Course overview table */}
-          <h2 className="font-display text-3xl italic">All Fire & Safety Courses at NIFS (2026)</h2>
+          <h2 className="font-display text-3xl italic">All Fire &amp; Safety Courses at NIFS (2027)</h2>
           <div className="mt-6 overflow-x-auto">
             <table className="w-full text-sm border border-border">
               <thead className="bg-muted">
@@ -103,13 +111,13 @@ export default function FireAndSafetyCoursePage() {
               </thead>
               <tbody>
                 {[
-                  { name: "Certificate Course in Fire & Safety (CCFS)", shortName: "CCFS Course", slug: "certificate-course-in-fire-safety", level: "Certificate", duration: "3–6 Months", eligibility: "10th Pass" },
-                  { name: "Diploma in Fire & Safety (DFS)", shortName: "DFS Course", slug: "diploma-in-fire-safety", level: "Diploma", duration: "1 Year", eligibility: "10+2 / ITI" },
-                  { name: "Advanced Diploma in Fire & Safety (ADFS)", shortName: "ADFS Course", slug: "advanced-diploma-in-fire-safety-adfs", level: "Advanced Diploma", duration: "18 Months", eligibility: "10+2 / Diploma" },
-                  { name: "PG Diploma in Fire & Safety (PG DFS)", shortName: "PG DFS Course", slug: "pg-diploma-in-fire-safety-pg-dfs", level: "PG Diploma", duration: "1 Year", eligibility: "Any Graduate" },
-                  { name: "B.Sc in Fire & Industrial Safety", shortName: "B.Sc Fire & Safety", slug: "b-sc-in-fire-industrial-safety", level: "B.Sc Degree", duration: "3 Years", eligibility: "10+2 / ITI / Diploma" },
                   { name: "Diploma in Industrial Safety (DIS)", shortName: "DIS Course", slug: "diploma-in-industrial-safety-dis", level: "Diploma", duration: "12 Months", eligibility: "10th / SSC / HSE" },
+                  { name: "Diploma in Fire & Safety (DFS)", shortName: "DFS Course", slug: "diploma-in-fire-safety", level: "Diploma", duration: "12 Months", eligibility: "10+2 / ITI" },
+                  { name: "Advanced Diploma in Fire & Safety (ADFS)", shortName: "ADFS Course", slug: "advanced-diploma-in-fire-safety-adfs", level: "Advanced Diploma", duration: "18 Months", eligibility: "10+2 / Diploma" },
                   { name: "Advanced Diploma in Industrial Safety (ADIS)", shortName: "ADIS Course", slug: "advanced-diploma-in-industrial-safety-adis", level: "Advanced Diploma", duration: "12 Months", eligibility: "10+2 / Diploma" },
+                  { name: "PG Diploma in Fire & Safety (PG DFS)", shortName: "PG DFS Course", slug: "pg-diploma-in-fire-safety-pg-dfs", level: "PG Diploma", duration: "12 Months", eligibility: "Any Graduate" },
+                  { name: "B.Sc in Fire & Industrial Safety", shortName: "B.Sc Fire & Safety", slug: "b-sc-in-fire-industrial-safety", level: "B.Sc Degree", duration: "3 Years", eligibility: "10+2 / ITI / Diploma" },
+                  { name: "Certificate Course in Fire & Safety (CCFS)", shortName: "CCFS Course", slug: "certificate-course-in-fire-safety", level: "Certificate", duration: "3–6 Months", eligibility: "10th Pass" },
                 ].map((c, i) => (
                   <tr key={c.slug} className={i % 2 === 0 ? 'bg-background' : 'bg-muted/30'}>
                     <td className="p-3 font-medium">{c.name}</td>
@@ -125,9 +133,9 @@ export default function FireAndSafetyCoursePage() {
           </div>
 
           {/* Fire safety officer course */}
-          <h2 className="font-display text-3xl italic mt-16">Fire safety officer course</h2>
+          <h2 className="font-display text-3xl italic mt-16">Fire safety officer course &amp; OSH Code 2020</h2>
           <p className="mt-4 max-w-3xl text-muted-foreground">
-            A fire safety officer course at NIFS starts with the 1-year Diploma in Fire &amp; Safety (DFS) after 10+2 or ITI. You can go on to the 18-month Advanced Diploma (ADFS) or the 3-year B.Sc in Fire &amp; Industrial Safety. Every paid course carries an Acharya Nagarjuna University certificate. Contact NIFS for fees and the next batch.
+            Under India&apos;s Occupational Safety, Health and Working Conditions (OSH) Code, 2020, large factories and construction projects must appoint qualified safety officers. At NIFS, you can start with the 12-month Diploma in Industrial Safety (DIS) after 10th/SSC/HSE or the 12-month Diploma in Fire &amp; Safety (DFS) after 10+2 or ITI, then progress to ADFS (18 months), ADIS (12 months), or the 3-year B.Sc in Fire &amp; Industrial Safety. Every paid course carries an Acharya Nagarjuna University certificate, backed by NSDC approval and ISO 9001:2015 certification across 65+ centres in 20 states &amp; UTs. Contact NIFS for fees and batch schedules.
           </p>
 
           {/* Why fire and safety */}
@@ -160,6 +168,15 @@ export default function FireAndSafetyCoursePage() {
                 <p className="mt-2 text-sm text-muted-foreground">{f.answer}</p>
               </div>
             ))}
+          </div>
+
+          {/* Inline Enquiry Form */}
+          <div className="mt-16 border border-border bg-card p-6 sm:p-8">
+            <h2 className="font-display text-2xl italic">Request Course Fees &amp; Callback</h2>
+            <p className="mt-2 text-sm text-muted-foreground mb-6">
+              Submit your details below or WhatsApp <strong>+91-8374-340-999</strong> for 2027 admission details.
+            </p>
+            <EnquiryForm />
           </div>
 
           {/* CTA */}

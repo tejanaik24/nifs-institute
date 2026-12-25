@@ -1,4 +1,5 @@
 import { FreeCourseBlogSignup } from "@/components/sections/free-course-blog-signup";
+import { EnquiryForm } from "@/components/sections/enquiry-form";
 import { LiveJobsBanner } from "@/components/sections/live-jobs-banner";
 import { getPostBySlug, toBlogPostView } from "@/lib/db/posts";
 import { getContextualLinks } from "@/lib/seo/contextual-links";
@@ -102,6 +103,17 @@ export default async function BlogPostPage({
     row.updatedAt && row.updatedAt.getTime() - new Date(post.date).getTime() > 86_400_000
       ? row.updatedAt.toISOString()
       : undefined;
+
+  // Strip loading="lazy" from the first content image so hero/first-image LCP is not delayed.
+  const optimizedContentHtml = post.contentHtml.replace(
+    /<img\b([^>]*?)>/i,
+    (match, attrs) => {
+      const cleaned = attrs.replace(/\s+loading=["']lazy["']/gi, "");
+      return /fetchpriority=/i.test(cleaned)
+        ? `<img${cleaned}>`
+        : `<img fetchpriority="high"${cleaned}>`;
+    }
+  );
 
   return (
     <div className="bg-slate-50/50 min-h-screen pt-32 pb-20 lg:pt-36">
@@ -216,7 +228,7 @@ export default async function BlogPostPage({
           {/* Post Content */}
           <div lang={contentLang} className="blog-prose mt-8 border-t border-slate-100 pt-8">
             {/* A post can drop <!--free-course-signup--> anywhere in its HTML to show the free-course sign-up form there. */}
-            {post.contentHtml.split(FREE_COURSE_SIGNUP_MARKER).map((html, i) => (
+            {optimizedContentHtml.split(FREE_COURSE_SIGNUP_MARKER).map((html, i) => (
               <Fragment key={i}>
                 {i > 0 && <FreeCourseBlogSignup />}
                 <div dangerouslySetInnerHTML={{ __html: html }} />
@@ -274,6 +286,17 @@ export default async function BlogPostPage({
               </div>
             </div>
           )}
+
+          {/* Inline Callback / Enquiry Form alongside WhatsApp */}
+          <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+            <h2 className="text-xl font-extrabold text-slate-900">
+              Request Course Details &amp; Callback
+            </h2>
+            <p className="mt-1 text-sm text-slate-600 mb-6">
+              Get eligibility, batch dates, and nearest centre info from NIFS admissions.
+            </p>
+            <EnquiryForm />
+          </div>
 
           {/* Bottom Admission CTA Banner */}
           <div className="mt-12 overflow-hidden rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-[#7A0F0C] p-6 text-white shadow-xl sm:p-8">

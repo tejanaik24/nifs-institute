@@ -1,4 +1,5 @@
 import WhatsAppSeatChecker from "@/components/ui/whatsapp-seat-checker";
+import { EnquiryForm } from "@/components/sections/enquiry-form";
 import { courses } from "@/lib/data/courses";
 import { SITE } from "@/lib/data/site-constants";
 import { BreadcrumbSchema, CourseSchema, FAQSchema } from "@/lib/seo/schema";
@@ -488,6 +489,17 @@ export default async function CourseDetailPage({
               courseName={course.name}
               isUniversityDegree={course.accreditedBy === "ANU"}
             />
+          </div>
+
+          {/* Inline Enquiry Form */}
+          <div className="mt-12 rounded-xl border border-border bg-card p-6 sm:p-8">
+            <h2 className="font-display text-2xl italic text-foreground">
+              Request {course.name} Fees &amp; Callback
+            </h2>
+            <p className="mt-2 text-sm text-muted-foreground mb-6">
+              Submit your details below or WhatsApp us for eligibility, batch dates, and nearest centre info.
+            </p>
+            <EnquiryForm />
           </div>
 
           {/* Action Bar */}
