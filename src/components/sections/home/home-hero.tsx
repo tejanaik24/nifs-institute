@@ -340,6 +340,8 @@ export default function HomeHero() {
             loading="eager"
             fetchPriority="high"
             decoding="async"
+            width={1536}
+            height={864}
             src={img.src}
             srcSet={`${img.mobileSrc} 900w, ${img.src} 1536w`}
             sizes="100vw"
@@ -354,6 +356,8 @@ export default function HomeHero() {
             key={img.src}
             loading="lazy"
             decoding="async"
+            width={1536}
+            height={864}
             data-src={img.src}
             alt={img.alt}
             className="home-cine-img"

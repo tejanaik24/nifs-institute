@@ -42,6 +42,8 @@ export default function HomePlacements() {
                   <img
                     loading="lazy"
                     decoding="async"
+                    width={130}
+                    height={130}
                     src={p.img}
                     alt={p.name}
                     className="w-full h-full object-cover"

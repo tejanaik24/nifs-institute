@@ -23,7 +23,7 @@ import { SITE } from "@/lib/data/site-constants";
 export const metadata: Metadata = {
   title: "National Institute of Fire and Safety (NIFS) — India",
   description:
-    `National Institute of Fire and Safety (NIFS) — Fire and industrial safety training institute. 60+ centers across 20 states & UTs, NSDC approved, ISO certified, ${SITE.studentsPlaced} alumni.`,
+    `NIFS India — NSDC approved, ISO certified fire & industrial safety institute. 65+ centres across 20 states & UTs, ${SITE.studentsPlaced} alumni.`,
   alternates: { canonical: "/" },
 };
 

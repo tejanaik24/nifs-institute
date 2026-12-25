@@ -191,6 +191,8 @@ export default function HomeWhyNifs() {
                   <img
                     loading="lazy"
                     decoding="async"
+                    width={600}
+                    height={400}
                     src={item.img}
                     alt={item.title}
                     className="hidden max-sm:block w-full h-40 object-cover object-top rounded-xl mt-4"
@@ -214,6 +216,8 @@ export default function HomeWhyNifs() {
             <img
               loading="lazy"
               decoding="async"
+              width={384}
+              height={256}
               id="whyPanelImg"
               src="/why_training_yard_bg.webp"
               alt=""
