@@ -1,0 +1,18 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(marketing)/layout,_N_T_/(marketing)/placements/layout,_N_T_/(marketing)/placements/jobs/layout,_N_T_/(marketing)/placements/jobs/[slug]/layout,_N_T_/(marketing)/placements/jobs/[slug]/page,_N_T_/placements/jobs/kpc-projects-ltd-hyderabad-telangana-8"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KG1hcmtldGluZyk/placements/jobs/$d$slug/__PAGE__",
+    "/!KG1hcmtldGluZyk/placements/jobs/$d$slug",
+    "/!KG1hcmtldGluZyk/placements/jobs",
+    "/!KG1hcmtldGluZyk/placements",
+    "/!KG1hcmtldGluZyk",
+    "/_index",
+    "/_head"
+  ]
+}

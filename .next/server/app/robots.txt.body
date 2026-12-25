@@ -6,9 +6,11 @@ Disallow: /dashboard/
 Disallow: /raft-mock/
 
 User-Agent: GPTBot
+User-Agent: OAI-SearchBot
 User-Agent: ChatGPT-User
 User-Agent: PerplexityBot
 User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
 Allow: /
 
 Sitemap: https://nifsindia.net/sitemap.xml
