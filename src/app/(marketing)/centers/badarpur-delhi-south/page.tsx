@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -57,7 +58,7 @@ export const BADARPUR_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Badarpur Delhi South | Govt Approved NIFS",
   description:
     "Join Badarpur's premier Fire & Safety Officer training institute near Metro Station. NSDC approved 1-Year Diploma (DFS, ADIS), live practical yard drills, and placement support.",
@@ -71,7 +72,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function BadarpurCenterPage() {
   return (

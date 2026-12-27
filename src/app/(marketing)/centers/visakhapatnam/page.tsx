@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -123,12 +124,12 @@ const faqs = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire Safety Training in Visakhapatnam | NIFS Institute",
   description:
     "NIFS's Visakhapatnam headquarters offers fire & industrial safety courses built around the city's steel, petroleum, port and pharma industries. Call +91-8374-340-999 or apply online.",
   alternates: { canonical: "/centers/visakhapatnam/" },
-};
+});
 
 export default function VisakhapatnamCenterPage() {
   return (

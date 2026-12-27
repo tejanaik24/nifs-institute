@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { FreeCourseBlogSignup } from "@/components/sections/free-course-blog-signup";
 import { EnquiryForm } from "@/components/sections/enquiry-form";
 import { LiveJobsBanner } from "@/components/sections/live-jobs-banner";
@@ -45,7 +46,7 @@ export async function generateMetadata({
   // Share previews use the post's own image; without this every post showed og-default.jpg.
   const shareImage = absoluteUrl(row.ogImage || post.coverImage);
 
-  return {
+  return fitMeta({
     title,
     description,
     alternates: { canonical: canonicalPath },
@@ -63,7 +64,7 @@ export async function generateMetadata({
           },
         }
       : {}),
-  };
+  });
 }
 
 function absoluteUrl(src: string | null | undefined) {

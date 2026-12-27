@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -55,7 +56,7 @@ export const TATAJAMSHEDPUR_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Jamshedpur | NIFS Jharkhand",
   description:
     "NIFS Jamshedpur: fire and safety courses with an Acharya Nagarjuna University certificate. Centres also in Ranchi and Bokaro. Contact for fees.",
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function TataJamshedpurCenterPage() {
   return (

@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { centrePageContent } from "@/lib/data/centre-page-content";
 import { NIFS_OG_IMAGE } from "@/lib/data/site-constants";
 import { SITE } from "@/lib/data/site-constants";
@@ -57,7 +58,7 @@ export const GUNTUR_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: centrePageContent.guntur.title,
   description: centrePageContent.guntur.description,
   alternates: { canonical: "/centers/guntur/" },
@@ -70,7 +71,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function GunturCenterPage() {
   return (

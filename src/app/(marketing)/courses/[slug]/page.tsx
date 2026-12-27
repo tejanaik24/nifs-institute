@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import WhatsAppSeatChecker from "@/components/ui/whatsapp-seat-checker";
 import { EnquiryForm } from "@/components/sections/enquiry-form";
 import { courses } from "@/lib/data/courses";
@@ -29,12 +30,12 @@ export async function generateMetadata({
   const title = course.seoTitle ?? `${course.name} | NIFS India`;
   const description = course.seoDescription ?? course.summary;
   const canonicalUrl = `https://nifsindia.net/courses/${slug}/`;
-  return {
+  return fitMeta({
     title,
     description,
     alternates: { canonical: `/courses/${slug}/` },
     openGraph: { title, description, url: canonicalUrl },
-  };
+  });
 }
 
 export default async function CourseDetailPage({

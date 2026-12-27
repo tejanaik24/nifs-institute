@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { centrePageContent } from "@/lib/data/centre-page-content";
 import { NIFS_OG_IMAGE, SITE } from "@/lib/data/site-constants";
 import { PageHero } from "@/components/sections/page-hero";
@@ -563,7 +564,7 @@ export async function generateMetadata({
   // Hand-written titles for city hubs that get real search traffic (Bot Desk 305).
   const custom = CITY_META_OVERRIDES[normalizedSlug];
   if (custom) {
-    return {
+    return fitMeta({
       title: custom.title,
       description: custom.description,
       alternates: { canonical: `/centers/${normalizedSlug}/` },
@@ -573,14 +574,14 @@ export async function generateMetadata({
         url: `https://nifsindia.net/centers/${normalizedSlug}/`,
         ...(normalizedSlug === "mumbai" ? { images: [NIFS_OG_IMAGE] } : {}),
       },
-    };
+    });
   }
 
-  return {
+  return fitMeta({
     title: `Fire and Safety Officer Course in ${cityName}, ${stateName} | NIFS India`,
     description: `Fire and Safety Officer courses in ${cityName}, ${stateName}: 1-Year Diploma (DFS, ADIS) and B.Sc degree, with a practical training yard. NSDC approved. Contact for fees.`,
     alternates: { canonical: `/centers/${normalizedSlug}/` },
-  };
+  });
 }
 
 export default async function DynamicCenterPage({

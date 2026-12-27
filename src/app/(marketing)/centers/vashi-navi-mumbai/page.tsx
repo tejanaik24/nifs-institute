@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { NIFS_OG_IMAGE } from "@/lib/data/site-constants";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
@@ -56,7 +57,7 @@ export const VASHINAVIMUMBAI_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Vashi, Navi Mumbai | NIFS",
   description:
     "NIFS Vashi, near Inorbit Mall, Navi Mumbai: fire and safety courses with an ANU certificate. Also in Thane and Borivali. Contact for fees.",
@@ -71,7 +72,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function VashiNaviMumbaiCenterPage() {
   return (

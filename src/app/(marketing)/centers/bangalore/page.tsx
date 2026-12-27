@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -55,7 +56,7 @@ export const BANGALORE_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Bangalore | NIFS Karnataka",
   description:
     "NIFS Bangalore: fire and safety courses with an Acharya Nagarjuna University certificate. NSDC approved, 25+ years. Call or WhatsApp for fees.",
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function BangaloreCenterPage() {
   return (

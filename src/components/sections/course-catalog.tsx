@@ -35,6 +35,7 @@ export function CourseCatalog() {
                       <Image
                         src={course.image}
                         alt={course.name}
+                        priority={tier === courseTiers[0] && i === 0}
                         fill
                         className="object-cover"
                       />

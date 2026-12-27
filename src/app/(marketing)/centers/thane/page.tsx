@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { NIFS_OG_IMAGE } from "@/lib/data/site-constants";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
@@ -56,7 +57,7 @@ export const THANE_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Thane (Near Station) | NIFS",
   description:
     "NIFS Thane, near Thane Railway Station (West): fire and safety courses with an ANU certificate. Call or WhatsApp for fees and the next batch.",
@@ -71,7 +72,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function ThaneCenterPage() {
   return (

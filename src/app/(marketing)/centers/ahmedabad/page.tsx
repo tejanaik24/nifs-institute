@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -55,7 +56,7 @@ export const AHMEDABAD_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Ahmedabad | Govt Approved NIFS Ghatlodia",
   description:
     "Join Ahmedabad's recognized Fire & Safety Officer training institute in Ghatlodia. NSDC approved 1-Year Diploma (DFS, ADIS), live practical yard drills, and placement support in Pharma & GIDC.",
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function AhmedabadCenterPage() {
   return (

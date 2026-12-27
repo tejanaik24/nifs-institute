@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -55,7 +56,7 @@ export const GURGAON_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Gurgaon | Govt Approved NIFS Ashok Vihar",
   description:
     "Join Gurgaon's recognized Fire & Safety Officer training institute in Ashok Vihar. NSDC approved 1-Year Diploma (DFS, ADIS), live practical yard drills, and placement support in Auto & Manufacturing.",
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function GurgaonCenterPage() {
   return (

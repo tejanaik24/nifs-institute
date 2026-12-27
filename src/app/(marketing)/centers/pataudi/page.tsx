@@ -1,3 +1,4 @@
+import { fitMeta } from "@/lib/seo/fit";
 import { SITE } from "@/lib/data/site-constants";
 import type { Metadata } from "next";
 import {
@@ -56,7 +57,7 @@ export const PATAUDI_FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMeta({
   title: "Fire and Safety Course in Pataudi Haryana | Govt Approved NIFS",
   description:
     "Join Pataudi's premier Fire & Safety Officer training center on Palam-Gurgaon Road. NSDC approved 1-Year Diploma (DFS, ADIS), live practical yard drills, and placement support.",
@@ -70,7 +71,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-};
+});
 
 export default function PataudiCenterPage() {
   return (
