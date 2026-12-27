@@ -1,5 +1,5 @@
 var R=require("../../../chunks/ssr/[turbopack]_runtime.js")("server/app/(marketing)/how-to-become-a-safety-officer-in-india/page.js")
-R.c("server/chunks/ssr/[root-of-the-server]__1m08xeh._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1dej_iq._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_1-0kyih._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_1xr-zop.js")
 R.c("server/chunks/ssr/node_modules_next_dist_0890nbp._.js")
