@@ -720,11 +720,6 @@ export function PriyaWidget() {
             left: 12px;
             ${isFormPage ? "display: none !important;" : ""}
           }
-          #cf-trig-avatar {
-            width: 44px;
-            height: 44px;
-            border-width: 2px;
-          }
         }
         #cf-trigger {
           position: relative;
@@ -832,8 +827,9 @@ export function PriyaWidget() {
             display: none;
           }
           #cf-trig-avatar {
-            width: 56px;
-            height: 56px;
+            width: 44px;
+            height: 44px;
+            border-width: 2px;
           }
           #cf-trig-dot {
             width: 14px;
