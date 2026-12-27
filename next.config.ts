@@ -68,6 +68,19 @@ const nextConfig: NextConfig = {
   // Isolate the cPanel release build from an interrupted local build.
   distDir: process.env.CPANEL_BUILD === "1" ? ".next-cpanel" : ".next",
   trailingSlash: true,
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=31536000" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
+    ];
+  },
   experimental: {
     // Default 1MB caps out server actions carrying file uploads (poster
     // flyers, resumes) well before their own type/size checks even run.
