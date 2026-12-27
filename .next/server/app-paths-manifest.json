@@ -126,6 +126,7 @@
   "/dashboard/jobs/page": "app/dashboard/jobs/page.js",
   "/dashboard/page": "app/dashboard/page.js",
   "/icon.png/route": "app/icon.png/route.js",
+  "/links/page": "app/links/page.js",
   "/login/page": "app/login/page.js",
   "/logout/route": "app/logout/route.js",
   "/robots.txt/route": "app/robots.txt/route.js",

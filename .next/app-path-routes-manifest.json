@@ -126,6 +126,7 @@
   "/dashboard/jobs/page": "/dashboard/jobs",
   "/dashboard/page": "/dashboard",
   "/icon.png/route": "/icon.png",
+  "/links/page": "/links",
   "/login/page": "/login",
   "/logout/route": "/logout",
   "/robots.txt/route": "/robots.txt",

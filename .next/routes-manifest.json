@@ -2254,6 +2254,12 @@
       "namedRegex": "^/industrial\\-services(?:/)?$"
     },
     {
+      "page": "/links",
+      "regex": "^/links(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/links(?:/)?$"
+    },
+    {
       "page": "/login",
       "regex": "^/login(?:/)?$",
       "routeKeys": {},
