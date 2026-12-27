@@ -7,4 +7,4 @@
 :HL["/_next/static/chunks/1x9lr9ylfg_sc.css","style"]
 :HL["/images/hero/oil-gas.webp","image",{"fetchPriority":"high","imageSrcSet":"/images/hero/oil-gas-mobile.webp 900w, /images/hero/oil-gas.webp 1536w","imageSizes":"100vw"}]
 :HL["/images/nifs-logo-links.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"links","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"qHvZgpP3vv-pdz0g_zWgt"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"links","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"XmtC3md6IgyALnohYuiZV"}
