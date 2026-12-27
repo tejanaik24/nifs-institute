@@ -91,7 +91,7 @@ export default function HomeFeaturedNews() {
             </div>
 
             <a
-              href="/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university"
+              href="/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university/"
               target="_blank"
               className="inline-flex items-center gap-2 bg-nifs-red text-white font-sans font-bold text-[15px] px-7 py-3.5 rounded-full hover:bg-red-700 transition-colors duration-300 max-lg:self-center group"
             >

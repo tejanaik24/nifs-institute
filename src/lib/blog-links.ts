@@ -1,6 +1,12 @@
 // Older posts link to addresses that redirect or no longer exist. They are
 // corrected when a post is shown, so the stored post text stays as written.
 const MOVED: Record<string, string> = {
+  "/blog/industrial-safety-training-in-vizag-that-meets-national-and-global-standards/": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+  "/blog/hands-on-fire-and-safety-training-in-vizag-for-real-world-emergency-skills/": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+  "/blog/fire-and-safety-courses-in-visakhapatnam-a-path-to-secure-careers/": "/blog/fire-safety-training-visakhapatnam-complete-guide/",
+  "/blog/industrial-safety-course-in-bhubaneswar-best-institute-certifications-and-career-opportunities/": "/blog/nifs-fire-safety-training-centers-chennai-vijayawada-guntur-bhubaneswar/",
+  "/category/online-safety-training-courses/": "/blog/",
+  "/category/health-and-safety-course/": "/blog/",
   "/jobs/": "/placements/",
   "/safety-officer-salary-in-india/": "/blog/safety-officer-salary-in-india-2026-complete-guide/",
   "/safety-officer-course-after-12th/": "/blog/top-fire-and-safety-courses-after-10th-12th-graduation-2026/",

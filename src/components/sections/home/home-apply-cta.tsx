@@ -21,7 +21,7 @@ export default function HomeApplyCta() {
       </p>
       <div className="flex gap-4 max-sm:flex-col max-sm:w-full max-sm:items-center">
         <a
-          href="/admissions"
+          href="/admissions/"
           className="rounded-[48px] bg-white px-[40px] py-[18px] text-[24px] max-sm:text-[18px] text-nifs-red font-sans font-bold cursor-pointer border-2 border-white hover:bg-transparent hover:text-white transition-all duration-300 inline-block"
         >
           Apply Now →

@@ -417,21 +417,21 @@ export default function HomeCentersMap() {
                 <div className="mt-3.5 pt-2.5 border-t border-gray-100 flex items-center justify-between">
                   {info?.state === "Telangana" ? (
                     <a
-                      href="/centers/hyderabad"
+                      href="/centers/hyderabad/"
                       className="inline-flex items-center gap-1 text-[13px] font-bold text-nifs-red hover:underline"
                     >
                       Explore Hyderabad Regional Center →
                     </a>
                   ) : info?.state === "Andhra Pradesh" ? (
                     <a
-                      href="/centers/visakhapatnam"
+                      href="/centers/visakhapatnam/"
                       className="inline-flex items-center gap-1 text-[13px] font-bold text-nifs-red hover:underline"
                     >
                       Explore Visakhapatnam National HQ →
                     </a>
                   ) : (
                     <a
-                      href="/centers"
+                      href="/centers/"
                       className="inline-flex items-center gap-1 text-[13px] font-bold text-gray-700 hover:text-nifs-red hover:underline"
                     >
                       View All Centers in {info?.state ?? "India"} →

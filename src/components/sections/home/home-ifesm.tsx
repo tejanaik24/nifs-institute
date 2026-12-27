@@ -105,7 +105,7 @@ export default function HomeIfesm() {
                 <span className="text-[11px] mt-1">Visit Site →</span>
               </a>
               <a
-                href="/industrial-services"
+                href="/industrial-services/"
                 className="rounded-full bg-transparent border-2 border-white text-white text-[13px] font-bold w-[168px] h-[168px] flex flex-col items-center justify-center shadow-xl hover:shadow-2xl hover:-translate-y-1 hover:bg-white hover:text-nifs-red transition-all duration-300"
               >
                 <span className="text-[15px] font-black">Industrial</span>

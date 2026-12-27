@@ -111,7 +111,7 @@ export default async function CourseDetailPage({
             </p>
             <div className="mt-6 flex flex-wrap gap-4">
               <a
-                href="/admissions"
+                href="/admissions/"
                 className="bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground"
               >
                 Enquire Now
