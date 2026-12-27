@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const POSTS = [
   {
-    href: "/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university",
+    href: "/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university/",
     img: "/images/blog/nifs-india-achieves-milestone-collaboration-with-acharya-nagarjuna-university-65.jpeg",
     alt: "NIFS ANU",
     date: "July 31",
@@ -12,7 +12,7 @@ const POSTS = [
     read: "text-nifs-red",
   },
   {
-    href: "/blog/pdis-course-eligibility-criteria-based-on-academic-and-work-background",
+    href: "/blog/pdis-course-eligibility-criteria-based-on-academic-and-work-background/",
     img: "/images/blog/pdis-course-eligibility-criteria-based-on-academic-and-work-background-1.jpg",
     alt: "PDIS Eligibility",
     date: "July 28",
@@ -22,7 +22,7 @@ const POSTS = [
     read: "text-[#157a17]",
   },
   {
-    href: "/blog/what-you-can-learn-in-6-to-12-months-of-safety-officer-course-training",
+    href: "/blog/what-you-can-learn-in-6-to-12-months-of-safety-officer-course-training/",
     img: "/images/blog/what-you-can-learn-in-6-to-12-months-of-safety-officer-course-training-2.jpg",
     alt: "Safety Officer Training",
     date: "July 26",
@@ -32,7 +32,7 @@ const POSTS = [
     read: "text-[#9a3412]",
   },
   {
-    href: "/blog/how-to-choose-a-credible-industrial-safety-online-course-with-practical-training",
+    href: "/blog/how-to-choose-a-credible-industrial-safety-online-course-with-practical-training/",
     img: "/images/blog/how-to-choose-a-credible-industrial-safety-online-course-with-practical-training-3.jpg",
     alt: "Online Safety Course",
     date: "July 26",
@@ -42,7 +42,7 @@ const POSTS = [
     read: "text-nifs-red",
   },
   {
-    href: "/blog/advantages-of-studying-industrial-safety-from-a-government-recognized-institute",
+    href: "/blog/advantages-of-studying-industrial-safety-from-a-government-recognized-institute/",
     img: "/images/blog/advantages-of-studying-industrial-safety-from-a-government-recognized-institute-4.jpg",
     alt: "Govt Recognized",
     date: "July 26",
