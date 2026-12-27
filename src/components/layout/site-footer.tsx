@@ -154,7 +154,7 @@ export function SiteFooter() {
             <ul className="space-y-2 text-sm text-background/70">
               <li>
                 <Link
-                  href="/safety-officer-salary-in-india/"
+                  href="/blog/safety-officer-salary-in-india-2026-complete-guide/"
                   className="hover:text-background"
                 >
                   Safety Officer Salary 2026
@@ -170,7 +170,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link
-                  href="/safety-officer-course-after-12th/"
+                  href="/blog/top-fire-and-safety-courses-after-10th-12th-graduation-2026/"
                   className="hover:text-background"
                 >
                   Safety Courses After 12th

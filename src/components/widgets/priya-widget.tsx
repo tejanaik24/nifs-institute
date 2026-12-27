@@ -396,7 +396,7 @@ export function PriyaWidget() {
             `<div class="cf-cd">${c.desc}</div>` +
             '<div class="cf-cbs">' +
             `<a href="${wt}" target="_blank" rel="noopener" class="cf-wa">💬 WhatsApp</a>` +
-            '<a href="/admissions" class="cf-ap">Apply Now</a>' +
+            '<a href="/admissions/" class="cf-ap">Apply Now</a>' +
             "</div></div>";
         });
       }
