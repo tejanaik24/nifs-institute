@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { CoursePhoto } from "@/components/course-photo";
 import { useInView } from "@/hooks/use-in-view";
 
 const COURSES = [
@@ -241,12 +241,9 @@ export default function HomeCourses() {
               className="relative overflow-hidden rounded-[32px] p-6 flex flex-col min-h-[340px] justify-end group shadow-xl border border-white/10 shrink-0 snap-start"
               style={{ width: "85vw" }}
             >
-              <Image
+              <CoursePhoto
                 src={c.img}
                 alt={c.title}
-                fill
-                loading="lazy"
-                sizes="85vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-x-0 bottom-0 h-[70%] bg-gradient-to-t from-black/95 via-black/55 to-transparent pointer-events-none" />
@@ -304,14 +301,12 @@ export default function HomeCourses() {
           <div className="grid grid-cols-2 gap-[5rem] items-center">
             <div ref={stackRef} className="relative w-full h-[24rem]">
               {COURSES.map((c, i) => (
-                <Image
+                <CoursePhoto
                   key={c.tag}
                   src={c.img}
                   alt={c.title}
-                  fill
                   data-index={i}
-                  loading="lazy"
-                  sizes="(max-width: 1024px) 0px, 28rem"
+                  desktopWidth="28rem"
                   className="object-cover rounded-[1.5rem]"
                   style={{
                     boxShadow: "0 10px 30px rgba(0,0,0,0.4)",

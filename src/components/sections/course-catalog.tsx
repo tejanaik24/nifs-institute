@@ -1,9 +1,9 @@
 "use client";
 
+import { CoursePhoto } from "@/components/course-photo";
 import { courses, courseTiers } from "@/lib/data/courses";
 import { cn } from "@/lib/utils";
 import { ArrowRight, Phone } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
 export function CourseCatalog() {
@@ -32,11 +32,10 @@ export function CourseCatalog() {
                       data-path-target="true"
                       className="relative aspect-[4/3] w-full overflow-hidden rounded-sm"
                     >
-                      <Image
+                      <CoursePhoto
                         src={course.image}
                         alt={course.name}
                         priority={tier === courseTiers[0] && i === 0}
-                        fill
                         className="object-cover"
                       />
                     </div>

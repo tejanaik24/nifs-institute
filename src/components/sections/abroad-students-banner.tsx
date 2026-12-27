@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { CoursePhoto } from "@/components/course-photo";
 import Link from "next/link";
 import { ArrowRight, Globe, ShieldCheck, GraduationCap, Sparkles } from "lucide-react";
 
@@ -59,14 +59,11 @@ export function AbroadStudentsBanner() {
         {/* Right Column: Dedicated Crystal-Clear Framed Image (5 cols on desktop, top/full on mobile) */}
         <div className="order-1 lg:order-2 lg:col-span-5">
           <div className="relative aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3] w-full overflow-hidden rounded-2xl border border-border/80 shadow-md">
-            <Image
+            <CoursePhoto
               src="/images/courses/abroad-students-banner.jpg"
               alt="International safety engineering students in training uniform reviewing blueprint at campus"
-              fill
-              quality={95}
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 450px"
+              desktopWidth="450px"
               className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
-              priority
             />
             {/* Subtle corner badge on photo */}
             <div className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full bg-black/75 px-3 py-1 text-[11px] font-semibold text-white shadow-md backdrop-blur-md">

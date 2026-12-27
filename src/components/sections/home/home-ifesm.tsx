@@ -54,7 +54,7 @@ export default function HomeIfesm() {
         className="relative w-[92%] max-w-6xl rounded-[32px] shadow-2xl ring-1 ring-white/15 overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg,rgba(220,23,17,0.95),rgba(90,10,8,0.95)),url('/images/gallery-industrial-visit.webp')",
+            "linear-gradient(135deg,rgba(220,23,17,0.95),rgba(90,10,8,0.95)),url('/images/gallery-industrial-visit-720.webp')",
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}

@@ -65,7 +65,7 @@ export function SiteHeader() {
           loading="eager"
           fetchPriority="high"
           decoding="async"
-          src="/images/nifs-official-logo-v3.png"
+          src="/images/nifs-official-logo-v3-288.webp"
           alt="NIFS India"
           width={800}
           height={800}

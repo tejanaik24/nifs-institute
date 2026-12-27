@@ -1,9 +1,9 @@
 "use client";
 
+import { CoursePhoto } from "@/components/course-photo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { courses } from "@/lib/data/courses";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { TiltWrapper } from "@/components/motion/tilt-wrapper";
 
@@ -52,10 +52,10 @@ export function CourseGrid() {
                 className="group flex flex-1 flex-col overflow-hidden border border-border bg-card transition-shadow duration-300 hover:shadow-xl"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
-                  <Image
+                  <CoursePhoto
+                    desktopWidth="25vw"
                     src={course.image}
                     alt={course.name}
-                    fill
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-black/0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />

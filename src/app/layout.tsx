@@ -89,16 +89,6 @@ export default function RootLayout({
     >
       <head>
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-        {/* LCP preload: hero image is above-the-fold — responsive srcset so
-            mobile fetches the 900w variant, not the full 1536w desktop file */}
-        <link
-          rel="preload"
-          as="image"
-          href="/images/hero/oil-gas.webp"
-          imageSrcSet="/images/hero/oil-gas-mobile.webp 900w, /images/hero/oil-gas.webp 1536w"
-          imageSizes="100vw"
-          fetchPriority="high"
-        />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-7N5V22GB89"
           strategy="lazyOnload"

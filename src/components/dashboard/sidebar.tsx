@@ -101,7 +101,7 @@ export function Sidebar({ user }: { user?: SessionPayload | null }) {
         className="group mb-3 flex items-center gap-2.5 rounded-xl border border-transparent p-2 transition-all hover:border-[var(--dash-border)] hover:bg-black/5"
       >
         <img
-          src="/images/nifs-official-logo-v3.png"
+          src="/images/nifs-official-logo-v3-288.webp"
           alt="NIFS India"
           width={38}
           height={38}

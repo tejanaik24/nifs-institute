@@ -65,6 +65,8 @@ export default function HomeTrained() {
               width={1024}
               height={768}
               src="/nsdc_bg.webp"
+              srcSet="/nsdc_bg-720.webp 720w, /nsdc_bg.webp 1024w"
+              sizes="(max-width: 767px) 240px, 33vw"
               alt="NSDC Training"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />

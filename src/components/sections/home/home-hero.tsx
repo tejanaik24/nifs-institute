@@ -19,18 +19,22 @@ const IMAGES = [
   },
   {
     src: "/images/hero/fire-officer.webp",
+    mobileSrc: "/images/hero/fire-officer-mobile.webp",
     alt: "Fire and rescue safety officer on duty",
   },
   {
     src: "/images/hero/airplane-officer.webp",
+    mobileSrc: "/images/hero/airplane-officer-mobile.webp",
     alt: "Airport safety officer at an airfield",
   },
   {
     src: "/images/hero/shipyard-officer.webp",
+    mobileSrc: "/images/hero/shipyard-officer-mobile.webp",
     alt: "Marine and shipyard safety officer",
   },
   {
     src: "/images/hero/power-plant-officer.webp",
+    mobileSrc: "/images/hero/power-plant-officer-mobile.webp",
     alt: "Power plant industrial safety officer",
   },
 ];
@@ -164,7 +168,7 @@ export default function HomeHero() {
           ((cb: () => void) => setTimeout(cb, 300));
         idle(() => {
           cineImgs.forEach((img) => {
-            const lazySrc = img.dataset.src;
+            const lazySrc = isMobile ? img.dataset.srcMobile : img.dataset.src;
             if (lazySrc) img.src = lazySrc;
           });
         });
@@ -359,6 +363,8 @@ export default function HomeHero() {
             width={1536}
             height={864}
             data-src={img.src}
+            data-src-mobile={img.mobileSrc}
+            fetchPriority="low"
             alt={img.alt}
             className="home-cine-img"
             data-cine={i}

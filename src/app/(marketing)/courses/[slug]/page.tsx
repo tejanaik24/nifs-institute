@@ -1,3 +1,4 @@
+import { CoursePhoto } from "@/components/course-photo";
 import { fitMeta } from "@/lib/seo/fit";
 import WhatsAppSeatChecker from "@/components/ui/whatsapp-seat-checker";
 import { EnquiryForm } from "@/components/sections/enquiry-form";
@@ -11,7 +12,6 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -317,10 +317,10 @@ export default async function CourseDetailPage({
             data-path-target="true"
             className="relative mt-8 aspect-[16/7] w-full overflow-hidden rounded-sm border border-border"
           >
-            <Image
+            <CoursePhoto
+              desktopWidth="1024px"
               src={course.image}
               alt={`${course.name} — practical training`}
-              fill
               className="object-cover"
             />
           </div>

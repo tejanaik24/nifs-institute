@@ -1,6 +1,6 @@
+import { CoursePhoto } from "@/components/course-photo";
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/sections/page-hero";
 import { courses } from "@/lib/data/courses";
@@ -44,10 +44,10 @@ export default function OnlineCoursesPage() {
               className="group border border-border p-6 transition-colors hover:border-primary"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
-                <Image
+                <CoursePhoto
+                  desktopWidth="33vw"
                   src={course.image}
                   alt={course.name}
-                  fill
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
