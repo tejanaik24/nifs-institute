@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Safety Officer Course India 2026 | NIFS",
     description:
-      `NSDC-approved safety officer courses. Eligibility 10+2. 60+ centers across India. ${SITE.studentsPlaced} alumni.`,
+      `NSDC-approved safety officer courses. Eligibility 10+2. 65+ centers across India. ${SITE.studentsPlaced} alumni.`,
   },
 };
 
@@ -51,7 +51,7 @@ const faqs = [
   {
     question: "Can I do a Safety Officer course online?",
     answer:
-      "Yes. NIFS offers online and classroom modes for DIS, ADIS, DHSE, PG DHSE, and certificate courses. Classroom-based programs with practical training are available at 60+ centers across India.",
+      "Yes. NIFS offers online and classroom modes for DIS, ADIS, DHSE, PG DHSE, and certificate courses. Classroom-based programs with practical training are available at 65+ centers across India.",
   },
 ];
 

@@ -1,3 +1,4 @@
+import { fixBlogWhatsApp } from "@/lib/blog-whatsapp";
 import { and, desc, eq, sql } from "drizzle-orm";
 import { db } from "./client";
 import { posts } from "./schema";
@@ -40,8 +41,8 @@ export function toBlogPostView(row: typeof posts.$inferSelect): BlogPostView {
     excerpt: row.excerpt,
     wordCount: row.wordCount,
     coverImage: row.coverImage || null,
-    contentHtml: row.content,
-    faqs: row.faqs,
+    contentHtml: fixBlogWhatsApp(row.content),
+    faqs: row.faqs?.map((f) => ({ ...f, answer: fixBlogWhatsApp(f.answer ?? "") })),
     author: row.authorName
       ? { name: row.authorName, title: row.authorTitle }
       : undefined,

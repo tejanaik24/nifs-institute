@@ -8,18 +8,19 @@ import {
   HelpCircle,
   ShieldCheck,
 } from "lucide-react";
+import { EnquiryForm } from "@/components/sections/enquiry-form";
 import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "How to Become a Safety Officer in India: Courses & Path",
+  title: "Safety Officer Qualification in India: How to Become One",
   description:
-    "Become a safety officer after 10th, 12th or graduation via ADIS, PDIS or B.Sc under Section 40-B. 65+ NIFS centres, ANU certificate on paid courses.",
+    "Safety officer qualification after 10th, 12th, diploma or degree: which course to take, how many months it needs, and the starting salary in India.",
   alternates: { canonical: "/how-to-become-a-safety-officer-in-india/" },
   openGraph: {
-    title: "How to Become a Safety Officer in India: Courses & Path",
+    title: "Safety Officer Qualification in India: How to Become One",
     description:
-      "Become a safety officer after 10th, 12th or graduation via ADIS, PDIS or B.Sc under Section 40-B. 65+ NIFS centres, ANU certificate on paid courses.",
+      "Safety officer qualification after 10th, 12th, diploma or degree: which course to take, how many months it needs, and the starting salary in India.",
     url: "https://nifsindia.net/how-to-become-a-safety-officer-in-india/",
     type: "article",
     images: [NIFS_OG_IMAGE],
@@ -611,8 +612,8 @@ export default function HowToBecomeSafetyOfficerPage() {
               <div className="flex items-start gap-2 text-sm text-muted-foreground">
                 <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                 <span>
-                  <strong>{SITE.studentsPlaced} Placements:</strong> Largest alumni network
-                  working across Fortune 500 companies.
+                  <strong>{SITE.studentsPlaced} Alumni:</strong> Working with recruiters
+                  like L&amp;T, Adani, ITC and Amazon.
                 </span>
               </div>
               <div className="flex items-start gap-2 text-sm text-muted-foreground">
@@ -652,6 +653,17 @@ export default function HowToBecomeSafetyOfficerPage() {
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
+          </section>
+
+          {/* Callback form, same block as the blog posts */}
+          <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+            <h2 className="text-xl font-extrabold text-slate-900">
+              Request Course Details &amp; Callback
+            </h2>
+            <p className="mt-1 text-sm text-slate-600 mb-6">
+              Get eligibility, batch dates, and nearest centre info from NIFS admissions.
+            </p>
+            <EnquiryForm />
           </section>
 
           {/* Section 6: Frequently Asked Questions */}
