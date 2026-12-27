@@ -98,8 +98,8 @@ export function CombinedGraphSchema() {
               },
               sameAs: [
                 "https://en.wikipedia.org/wiki/Draft:National_Institute_of_Fire_and_Safety",
-                "https://www.linkedin.com/company/nifs-india",
-                "https://www.facebook.com/nifsindia",
+                "https://www.linkedin.com/school/nifsindia",
+                "https://www.facebook.com/NIFSINDIA.NET",
                 "https://www.instagram.com/nifsindia",
                 "https://www.youtube.com/@nifsinstitute",
               ],

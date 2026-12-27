@@ -21,7 +21,7 @@ const socialLinks = [
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/company/nifs-india",
+    href: "https://www.linkedin.com/school/nifsindia",
     label: "NIFS India on LinkedIn",
     icon: (
       <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -41,7 +41,7 @@ const socialLinks = [
   },
   {
     name: "Facebook",
-    href: "https://www.facebook.com/nifsindia",
+    href: "https://www.facebook.com/NIFSINDIA.NET",
     label: "NIFS India on Facebook",
     icon: (
       <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
