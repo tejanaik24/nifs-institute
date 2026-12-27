@@ -1,3 +1,4 @@
+import { EnquirySection } from "@/components/sections/enquiry-section";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Globe, ArrowRight } from "lucide-react";
@@ -56,6 +57,7 @@ export default function CoursesPage() {
           <Link href="/centers/" className="font-medium text-primary underline">Find your nearest centre</Link>.
         </p>
       </section>
+      <EnquirySection />
     </>
   );
 }

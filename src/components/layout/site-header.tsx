@@ -5,6 +5,7 @@ import { primaryNav } from "@/lib/data/nav";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Phone } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 // Framer Motion removed — replaced with CSS transitions/clip-path animation.
@@ -342,6 +343,16 @@ export function SiteHeader() {
           >
             Join a Course
           </Link>
+
+          {/* Phone: call button on every first screen */}
+          <a
+            href="tel:+918374340999"
+            aria-label="Call NIFS on +91 83743 40999"
+            className="flex h-8 sm:h-9 items-center gap-1.5 rounded-full bg-nifs-red px-3 text-xs font-bold uppercase tracking-wider text-white lg:hidden"
+          >
+            <Phone className="h-3.5 w-3.5" />
+            Call
+          </a>
 
           {/* Hamburger → X */}
           <button

@@ -31,7 +31,7 @@ const socialLinks = [
   },
   {
     name: "YouTube",
-    href: "https://www.youtube.com/@nifsindia",
+    href: "https://www.youtube.com/@nifsinstitute",
     label: "NIFS India on YouTube",
     icon: (
       <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

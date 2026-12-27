@@ -101,7 +101,7 @@ export function CombinedGraphSchema() {
                 "https://www.linkedin.com/company/nifs-india",
                 "https://www.facebook.com/nifsindia",
                 "https://www.instagram.com/nifsindia",
-                "https://www.youtube.com/@nifsindia",
+                "https://www.youtube.com/@nifsinstitute",
               ],
               makesOffer: COURSE_SERVICES,
             },

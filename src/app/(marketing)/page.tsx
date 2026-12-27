@@ -19,6 +19,7 @@ import HomePopularSearches from "@/components/sections/home/home-popular-searche
 import HomeApplyCta from "@/components/sections/home/home-apply-cta";
 import HomeAnimations from "@/components/sections/home/home-animations";
 import { SITE } from "@/lib/data/site-constants";
+import { EnquirySection } from "@/components/sections/enquiry-section";
 
 export const metadata: Metadata = {
   title: "National Institute of Fire and Safety (NIFS) — India",
@@ -47,6 +48,7 @@ export default function HomePage() {
       <HomeTestimonials />
       <HomeFaq />
       <HomePopularSearches />
+      <EnquirySection />
       <HomeApplyCta />
       <HomeAnimations />
     </>
