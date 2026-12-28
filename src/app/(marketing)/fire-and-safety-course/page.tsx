@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     question: "What is the eligibility for fire and safety courses in India?",
-    answer: "Certificate-level courses require 10th pass. Diploma courses (DFS, DIS) require 10+2 or ITI qualification. Advanced Diploma (ADFS, ADIS) requires 10+2 or a diploma. PG programs require a bachelor's degree. B.Sc programs require 10+2 with any stream.",
+    answer: "The Certificate Course in Fire & Safety is open after 10th. DIS (Diploma in Industrial Safety) is open to 10th/SSC/HSE. DFS needs 10+2 or ITI. ADFS and ADIS need 10+2 or a diploma. PG diplomas need a bachelor's degree. B.Sc in Fire & Industrial Safety needs 10+2.",
   },
   {
     question: "What is the fee for fire and safety courses at NIFS?",
@@ -79,8 +79,11 @@ export default function FireAndSafetyCoursePage() {
             <h1 className="font-display mt-3 max-w-3xl text-4xl italic leading-tight md:text-5xl">
               Fire and Safety Courses in India — Complete 2027 Guide
             </h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
-              A fire and safety course trains you to prevent fires, control workplace hazards, and manage emergency response under India&apos;s Occupational Safety, Health and Working Conditions (OSH) Code, 2020. With 25+ years of training, 65+ centres across 20 states &amp; UTs, and 45,000+ alumni, NIFS India offers NSDC-approved, ISO 9001:2015 certified programmes from diploma to B.Sc. Paid courses carry an Acharya Nagarjuna University certificate. Contact NIFS for fees.
+            <p className="mt-6 max-w-2xl text-lg text-foreground">
+              A fire and safety course trains you to prevent fires, control workplace hazards and handle emergencies. At NIFS, options run from a 3–6 month certificate after 10th to DIS and DFS diplomas, ADIS, ADFS and a 3-year B.Sc. Paid courses carry an Acharya Nagarjuna University certificate. Contact NIFS for fees.
+            </p>
+            <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
+              With 25+ years of training, 65+ centres across 20 states &amp; UTs, and 45,000+ alumni, NIFS India offers NSDC-approved, ISO 9001:2015 certified programmes from diploma to B.Sc, taught with India&apos;s Occupational Safety, Health and Working Conditions (OSH) Code, 2020 in view.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/admissions" className="bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground">
@@ -131,6 +134,11 @@ export default function FireAndSafetyCoursePage() {
               </tbody>
             </table>
           </div>
+          <p className="mt-4 text-sm">
+            <Link href="/admissions/" className="font-medium text-primary underline underline-offset-4">
+              Request a call back about fees and batches
+            </Link>
+          </p>
 
           {/* Fire safety officer course */}
           <h2 className="font-display text-3xl italic mt-16">Fire safety officer course &amp; OSH Code 2020</h2>
@@ -142,7 +150,7 @@ export default function FireAndSafetyCoursePage() {
           <h2 className="font-display text-3xl italic mt-16">Why Study Fire & Safety in India?</h2>
           <div className="mt-6 grid sm:grid-cols-2 gap-4">
             {[
-              { point: "Mandatory statutory requirement", desc: "The Factories Act, 1948 and National Building Code mandate certified fire safety officers in industrial and commercial facilities." },
+              { point: "Mandatory statutory requirement", desc: "The Occupational Safety, Health and Working Conditions Code, 2020 (in force since 21 November 2025) sets the rules for appointing safety officers in factories and other establishments." },
               { point: "Shortage of qualified professionals", desc: "India has a significant shortage of certified fire and safety officers, creating strong demand and job security for qualified graduates." },
               { point: "Gulf & international opportunities", desc: "Indian fire and safety qualifications are recognized by Gulf employers. Experienced safety officers also find roles with Gulf employers." },
               { point: "Government and PSU hiring", desc: "Government factories, PSUs, and defense establishments actively hire from government-recognized fire safety programs." },
@@ -158,6 +166,19 @@ export default function FireAndSafetyCoursePage() {
               </div>
             ))}
           </div>
+
+          {/* Fees & government options */}
+          <h2 className="font-display text-3xl italic mt-16">Fire and safety course fees and government options</h2>
+          <p className="mt-4 max-w-3xl text-muted-foreground">
+            Fire and safety course fees at NIFS depend on the course, the centre and classroom or online mode, so NIFS shares the exact fee on request. Ask for the fee breakup in writing. If you are looking for a government fire and safety course, check who signs the certificate: every paid NIFS course carries an Acharya Nagarjuna University (State Government University) certificate, and NIFS is NSDC approved. See our{" "}
+            <Link href="/blog/government-recognized-fire-safety-course-india/" className="font-medium text-primary underline underline-offset-4">
+              guide to government-recognized fire safety courses
+            </Link>{" "}
+            and ask about fees with the Request Call Back form on this page or on{" "}
+            <Link href="/admissions/" className="font-medium text-primary underline underline-offset-4">
+              NIFS admissions
+            </Link>.
+          </p>
 
           {/* FAQ */}
           <h2 className="font-display text-3xl italic mt-16">Frequently Asked Questions</h2>

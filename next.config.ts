@@ -96,11 +96,24 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // www -> apex (canonical domain is https://nifsindia.net)
+      // www -> apex (canonical domain is https://nifsindia.net) with trailing slash in 1 hop
       {
-        source: "/:path*",
+        source: "/",
         has: [{ type: "host", value: "www.nifsindia.net" }],
-        destination: "https://nifsindia.net/:path*",
+        destination: "https://nifsindia.net/",
+        permanent: true,
+      },
+      // files (sitemap.xml, images) keep no trailing slash
+      {
+        source: "/:file((?:.*/)?[^/]+\\.[^/]+)",
+        has: [{ type: "host", value: "www.nifsindia.net" }],
+        destination: "https://nifsindia.net/:file",
+        permanent: true,
+      },
+      {
+        source: "/:path+",
+        has: [{ type: "host", value: "www.nifsindia.net" }],
+        destination: "https://nifsindia.net/:path+/",
         permanent: true,
       },
       { source: "/homepage.html", destination: "/", permanent: true },

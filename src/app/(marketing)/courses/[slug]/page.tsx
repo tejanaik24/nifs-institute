@@ -127,7 +127,35 @@ export default async function CourseDetailPage({
             </div>
             {course.slug === "advanced-diploma-in-industrial-safety-adis" && (
               <>
-                <p className="mt-3 max-w-2xl text-base text-muted-foreground">
+                <div className="mt-6 max-w-2xl rounded-xl border border-border bg-card p-5">
+                  <h2 className="font-display text-xl italic text-foreground">
+                    ADIS course fees
+                  </h2>
+                  <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                    ADIS (Advanced Diploma in Industrial Safety) course fees at NIFS depend on the centre and classroom or online mode, so NIFS shares the exact fee on request. ADIS runs 12 months, is open to 10+2 or diploma students, and carries an ANU certificate.
+                  </p>
+                  <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                    Ask for the fee breakup in writing. To get the ADIS fee for your centre, use the Request Call Back form on this page or{" "}
+                    <Link href="/admissions/" className="font-medium text-primary underline underline-offset-4">
+                      NIFS admissions
+                    </Link>, or WhatsApp{" "}
+                    <a
+                      href="https://wa.me/917093058594?text=Hi%20NIFS%2C%20please%20share%20the%20ADIS%20course%20fee%20for%20my%20centre."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-medium text-primary underline underline-offset-4"
+                    >
+                      +91 70930 58594
+                    </a>. See our{" "}
+                    <Link
+                      href="/blog/safety-officer-course-fees-in-india-what-the-fee-should-cover/"
+                      className="font-medium text-primary underline underline-offset-4"
+                    >
+                      safety officer course fees guide
+                    </Link>.
+                  </p>
+                </div>
+                <p className="mt-4 max-w-2xl text-base text-muted-foreground">
                   ADIS ka full form hai Advanced Diploma in Industrial Safety.
                 </p>
                 <div className="mt-6 max-w-2xl overflow-x-auto">
@@ -366,6 +394,14 @@ export default async function CourseDetailPage({
                   </li>
                 ))}
               </ul>
+              <p className="mt-4 text-sm">
+                <Link
+                  href="/placements/"
+                  className="font-medium text-primary underline underline-offset-4"
+                >
+                  see current safety openings
+                </Link>
+              </p>
             </div>
           </div>
 
@@ -378,17 +414,13 @@ export default async function CourseDetailPage({
               Statutory Legal Mandate &amp; Industrial Demand
             </h2>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Under <strong>The Factories Act, 1948 (Section 40-B)</strong> and
-              the{" "}
+              Under the{" "}
               <strong>
-                Occupational Safety, Health and Working Conditions Code (OSH
-                Code 2026)
-              </strong>
-              , manufacturing plants, construction projects, and hazardous
-              process units across India are legally mandated to appoint
-              certified Safety Officers. Holding an accredited qualification
-              like {course.name} from NIFS India gives you direct compliance
-              eligibility for registered factory inspectorate audits.
+                Occupational Safety, Health and Working Conditions Code, 2020
+              </strong>{" "}
+              (in force since 21 November 2025), factories and other
+              establishments that meet the prescribed thresholds must appoint
+              qualified safety officers.
             </p>
             <p className="text-sm">
               <Link

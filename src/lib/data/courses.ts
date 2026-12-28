@@ -201,7 +201,7 @@ export const courses: Course[] = [
       {
         question: "What is ADIS full form?",
         answer:
-          "ADIS stands for Advanced Diploma in Industrial Safety — a 12-month NIFS India program under the Factories Act framework, focused on plant-floor safety management: hazard control, machine safeguarding, hazardous zone (HT/LT) safety, and safety audits & inspections.",
+          "ADIS stands for Advanced Diploma in Industrial Safety — a 12-month NIFS India program aligned to workplace safety practice under the OSH Code 2020, focused on plant-floor safety management: hazard control, machine safeguarding, hazardous zone (HT/LT) safety, and safety audits & inspections.",
       },
       {
         question: "What is the eligibility and duration for the ADIS course?",
