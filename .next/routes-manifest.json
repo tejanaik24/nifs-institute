@@ -28,16 +28,40 @@
       "regex": "^(?:/((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/\\.]+))$"
     },
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "www.nifsindia.net"
         }
       ],
-      "destination": "https://nifsindia.net/:path*",
+      "destination": "https://nifsindia.net/",
       "statusCode": 308,
-      "regex": "^(?!/_next)(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+      "regex": "^(?!/_next)/(?:/)?$"
+    },
+    {
+      "source": "/:file((?:.*/)?[^/]+\\.[^/]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nifsindia.net"
+        }
+      ],
+      "destination": "https://nifsindia.net/:file",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/((?:.*/)?[^/]+\\.[^/]+))(?:/)?$"
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nifsindia.net"
+        }
+      ],
+      "destination": "https://nifsindia.net/:path+/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))(?:/)?$"
     },
     {
       "source": "/homepage.html",

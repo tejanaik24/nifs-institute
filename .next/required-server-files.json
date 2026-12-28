@@ -327,14 +327,36 @@
     "distDirRoot": ".next",
     "_originalRedirects": [
       {
-        "source": "/:path*",
+        "source": "/",
         "has": [
           {
             "type": "host",
             "value": "www.nifsindia.net"
           }
         ],
-        "destination": "https://nifsindia.net/:path*",
+        "destination": "https://nifsindia.net/",
+        "permanent": true
+      },
+      {
+        "source": "/:file((?:.*/)?[^/]+\\.[^/]+)",
+        "has": [
+          {
+            "type": "host",
+            "value": "www.nifsindia.net"
+          }
+        ],
+        "destination": "https://nifsindia.net/:file",
+        "permanent": true
+      },
+      {
+        "source": "/:path+",
+        "has": [
+          {
+            "type": "host",
+            "value": "www.nifsindia.net"
+          }
+        ],
+        "destination": "https://nifsindia.net/:path+/",
         "permanent": true
       },
       {
