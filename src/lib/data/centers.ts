@@ -598,8 +598,8 @@ export const centers: Center[] = [
     x: 54.16,
     y: 37.22,
     address:
-      "C/o R N International School, Village: Nagra, District: Ballia, Uttar Pradesh – 221711",
-    phones: ["9839082883", "8858907406", "9415178756"],
+      "RN Fire & Safety Institute of Management, Ghosi Road, Nagra (Near Post Office), Ballia, Uttar Pradesh - 221711",
+    phones: ["9792960816", "7665018053"],
   },
 
   // ===== WEST BENGAL =====

@@ -27,7 +27,7 @@ export const BALLIA_FAQS = [
   {
     question: "Where is the NIFS center located in Ballia?",
     answer:
-      "NIFS Ballia campus is located at C/o R N International School, Village: Nagra, District: Ballia, Uttar Pradesh – 221711. For instant batch details, fee structure, and counseling, call +91-9839-082-883 or +91 83743 40999.",
+      "NIFS Ballia campus is located at RN Fire & Safety Institute of Management, Ghosi Road, Nagra (Near Post Office), Ballia, Uttar Pradesh - 221711. For instant batch details, fee structure, and counseling, call +91 97929 60816 (Emergency: +91 76650 18053) or +91 83743 40999.",
   },
   {
     question: "Which industries hire safety officers near Ballia?",
@@ -98,12 +98,12 @@ export default function BalliaCenterPage() {
                   "National Institute of Fire and Safety Ballia",
                 ],
                 url: PAGE_URL,
-                telephone: "+919839082883",
+                telephone: "+919792960816",
                 priceRange: "₹₹",
                 image: "https://nifsindia.net/images/nifs-crest.png",
                 address: {
                   "@type": "PostalAddress",
-                  streetAddress: "C/o R N International School, Village: Nagra, District: Ballia, Uttar Pradesh – 221711",
+                  streetAddress: "RN Fire & Safety Institute of Management, Ghosi Road, Nagra (Near Post Office), Ballia, Uttar Pradesh - 221711",
                   addressLocality: "Ballia",
                   addressRegion: "Uttar Pradesh",
                   addressCountry: "IN",

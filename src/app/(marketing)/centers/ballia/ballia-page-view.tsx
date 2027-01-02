@@ -29,18 +29,20 @@ import Link from "next/link";
 import { CenterQuickAnswer, CenterStickyBar } from "@/components/sections/center-quick-answer";
 import { useState } from "react";
 
-const LOCAL_PHONE = "+91-9839-082-883";
-const LOCAL_TEL = "tel:+919839082883";
+const LOCAL_PHONE = "+91 97929 60816";
+const LOCAL_TEL = "tel:+919792960816";
+const EMERGENCY_PHONE = "+91 76650 18053";
+const EMERGENCY_TEL = "tel:+917665018053";
 const WHATSAPP_URL =
-  "https://wa.me/917093058594?text=" +
+  "https://wa.me/919792960816?text=" +
   encodeURIComponent(
     "Hi NIFS, I am interested in Fire and Safety courses at the Ballia center. Please share fee structure and batch details.",
   );
 const GOOGLE_MAPS_NAV_URL =
   "https://www.google.com/maps/search/?api=1&query=" +
-  encodeURIComponent("NIFS Fire and Safety Village: Nagra, District: Ballia, Uttar Pradesh – 221711");
+  encodeURIComponent("RN Fire & Safety Institute of Management, Ghosi Road, Nagra (Near Post Office), Ballia, Uttar Pradesh - 221711");
 const GOOGLE_REVIEW_URL: string | null = null;
-const CENTER_ADDRESS = "C/o R N International School, Village: Nagra, District: Ballia, Uttar Pradesh – 221711";
+const CENTER_ADDRESS = "RN Fire & Safety Institute of Management, Ghosi Road, Nagra (Near Post Office), Ballia, Uttar Pradesh - 221711";
 
 const RECRUITER_LOGOS = [
   { name: "L&T", logo: "/images/logos/recruiters/lt.png" },
@@ -562,6 +564,16 @@ Ballia
                     </p>
                     <p className="text-slate-600 leading-relaxed font-medium">
                       {CENTER_ADDRESS}
+                    </p>
+                    <p className="text-slate-600 font-medium pt-1">
+                      Contact &amp; WhatsApp:{" "}
+                      <a href={LOCAL_TEL} className="font-semibold text-primary hover:underline">
+                        {LOCAL_PHONE}
+                      </a>
+                      {" · "}Emergency:{" "}
+                      <a href={EMERGENCY_TEL} className="font-semibold text-primary hover:underline">
+                        {EMERGENCY_PHONE}
+                      </a>
                     </p>
                   </div>
                   <button
