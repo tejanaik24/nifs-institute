@@ -1,6 +1,6 @@
 {
   "node": {
-    "40688a1f8c8a6c1b895893b57624c2d4575586414c": {
+    "409b9a35b6e6af73a156955c771a8d8fe8160b502c": {
       "workers": {
         "app/dashboard/course-exams/page": {
           "moduleId": 369241,
@@ -12,7 +12,7 @@
       "exportedName": "markCertificateSent",
       "filename": "src/app/dashboard/course-exams/actions.ts"
     },
-    "60689e97762b33c782ef47d045e166ad7d2af9e8a7": {
+    "603ffdcb6273ce632bf6c78ee9aa6d28474cf5686e": {
       "workers": {
         "app/dashboard/course-exams/page": {
           "moduleId": 369241,

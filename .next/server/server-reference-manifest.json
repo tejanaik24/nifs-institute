@@ -1,6 +1,6 @@
 {
   "node": {
-    "403b6d2adf6abe2a9d40aad3f8a467d3537f0b5457": {
+    "40caccda152685da65744f62907d9a000ac7de5182": {
       "workers": {
         "app/(marketing)/placements/jobs/[slug]/page": {
           "moduleId": 882703,
@@ -12,7 +12,7 @@
       "filename": "src/app/(marketing)/placements/jobs/actions.ts",
       "exportedName": "submitApplicationAction"
     },
-    "40d04a6902196a51d17294e79bd0c23920d2580e0a": {
+    "40a65efe100fe7f75ab809f3fdf818589d442f634d": {
       "workers": {
         "app/dashboard/admin/staff/page": {
           "moduleId": 73622,
@@ -24,7 +24,7 @@
       "filename": "src/app/dashboard/admin/staff/actions.ts",
       "exportedName": "addStaffAction"
     },
-    "40fdf8e0a5a284bcb4c775e6c06d51ba724bac8243": {
+    "405a14234aee29f4ae6fad6e8d102d2afeb797fcc9": {
       "workers": {
         "app/dashboard/admin/staff/page": {
           "moduleId": 73622,
@@ -36,7 +36,7 @@
       "filename": "src/app/dashboard/admin/staff/actions.ts",
       "exportedName": "deleteStaffAction"
     },
-    "4060681a88901f27b306002880b2adfefe12f5f395": {
+    "40fa9b5a5809b6c0661779d61f55cf8ce935bfed08": {
       "workers": {
         "app/dashboard/applications/page": {
           "moduleId": 625061,
@@ -48,7 +48,7 @@
       "filename": "src/app/dashboard/applications/actions.ts",
       "exportedName": "openApplicationAction"
     },
-    "60af4dc5f3930c1cf4f57d5d8dee10086f6b63aeba": {
+    "6068db5c9800aab82bd38d30561827fb54ddeb7962": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -72,7 +72,7 @@
       "filename": "src/app/dashboard/content/actions.ts",
       "exportedName": "publishPostAction"
     },
-    "60f9ec0bb7af490f4e0d25c5848de0664959d52cb0": {
+    "604520bfcab66ae966185efa9003445affeb446f6e": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -96,7 +96,7 @@
       "filename": "src/app/dashboard/content/actions.ts",
       "exportedName": "unpublishPostAction"
     },
-    "60a2c2b6f36e69fe09636db7363e0252851ccf7b30": {
+    "6080762b2437376b5b18c789880a9e548e0f185d51": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -120,7 +120,7 @@
       "filename": "src/app/dashboard/content/actions.ts",
       "exportedName": "deletePostAction"
     },
-    "407a2ca8f03065f63e5aba2024cd87c7ada5cc46b9": {
+    "40528641cbecb5f1f508e839493c597914ef3e083a": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -138,7 +138,7 @@
       "filename": "src/app/dashboard/content/actions.ts",
       "exportedName": "uploadImageAction"
     },
-    "40429fc95b1d04a52f91f97871711d61e0f4bffb7c": {
+    "407166245e2981aabe248b29bbfa3b097b4824f9a1": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -156,7 +156,7 @@
       "filename": "src/app/dashboard/content/actions.ts",
       "exportedName": "saveDraftAction"
     },
-    "602dd0a57c63013d91d55823bc9578680dc035183f": {
+    "60cdf5161a3d2f8617749d0cef5a35d3e472538770": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -174,7 +174,7 @@
       "filename": "src/app/dashboard/content/actions.ts",
       "exportedName": "updatePostAction"
     },
-    "40688a1f8c8a6c1b895893b57624c2d4575586414c": {
+    "409b9a35b6e6af73a156955c771a8d8fe8160b502c": {
       "workers": {
         "app/dashboard/course-exams/page": {
           "moduleId": 369241,
@@ -186,7 +186,7 @@
       "filename": "src/app/dashboard/course-exams/actions.ts",
       "exportedName": "markCertificateSent"
     },
-    "60689e97762b33c782ef47d045e166ad7d2af9e8a7": {
+    "603ffdcb6273ce632bf6c78ee9aa6d28474cf5686e": {
       "workers": {
         "app/dashboard/course-exams/[id]/certificate/page": {
           "moduleId": 894242,
@@ -204,7 +204,7 @@
       "filename": "src/app/dashboard/course-exams/actions.ts",
       "exportedName": "sendCertificateEmailAction"
     },
-    "4051e9ffddaf2ccfddf552e152271a00c5a0fef657": {
+    "401f3d15041694c500e8efd2c627a2b16a34f71136": {
       "workers": {
         "app/dashboard/jobs/page": {
           "moduleId": 671834,
@@ -216,7 +216,7 @@
       "filename": "src/app/dashboard/jobs/actions.ts",
       "exportedName": "deleteJobAction"
     },
-    "70e285eece6712bae84ae7fd4edea59ffccbaead2c": {
+    "700ac658009ec0ee36c32ade0c5c0db5dd6e540563": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -234,7 +234,7 @@
       "filename": "src/app/dashboard/jobs/actions.ts",
       "exportedName": "saveJobAction"
     },
-    "404a2bc6bc2ebe589ba9bff021c18c2899ec016daf": {
+    "40d16e6b7e08363180eaf962a58c7b463b57298392": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -252,7 +252,7 @@
       "filename": "src/app/dashboard/jobs/actions.ts",
       "exportedName": "closeJobAction"
     },
-    "40a83adceca4b9b5a478997ebd2b5b502a34e5fbe0": {
+    "40769b49b2f3c8656350c3431f5660053fbcb2d73d": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -270,7 +270,7 @@
       "filename": "src/app/dashboard/jobs/actions.ts",
       "exportedName": "uploadJobPosterAction"
     },
-    "40a070458633df94bc6e9574427c6bbef1403c49c9": {
+    "40e6e628693199d9615ec89553024855236fe2d779": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -288,7 +288,7 @@
       "filename": "src/app/dashboard/jobs/actions.ts",
       "exportedName": "addCompanyLogoAction"
     },
-    "60491f7b54cfcd62f6d7ea6cdc6a589e2bb80ea605": {
+    "60ee3f21bf6905bbaef77a64372c1d4e65cffcc5ff": {
       "workers": {
         "app/login/page": {
           "moduleId": 540246,
@@ -302,5 +302,5 @@
     }
   },
   "edge": {},
-  "encryptionKey": "uosTXCNnkF+kOYROhQyvgYzs7nlkz+Z6n0BSAkc4slo="
+  "encryptionKey": "qrIsb7T588iAOexXQ1KCZMqdzgXfdjM2rifIXi+RPPM="
 }

@@ -1,6 +1,6 @@
 {
   "node": {
-    "407a2ca8f03065f63e5aba2024cd87c7ada5cc46b9": {
+    "40528641cbecb5f1f508e839493c597914ef3e083a": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -12,7 +12,7 @@
       "exportedName": "uploadImageAction",
       "filename": "src/app/dashboard/content/actions.ts"
     },
-    "40429fc95b1d04a52f91f97871711d61e0f4bffb7c": {
+    "407166245e2981aabe248b29bbfa3b097b4824f9a1": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -24,31 +24,19 @@
       "exportedName": "saveDraftAction",
       "filename": "src/app/dashboard/content/actions.ts"
     },
-    "602dd0a57c63013d91d55823bc9578680dc035183f": {
+    "604520bfcab66ae966185efa9003445affeb446f6e": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
           "async": true,
-          "exportedName": "updatePostAction",
+          "exportedName": "unpublishPostAction",
           "filename": "src/app/dashboard/content/actions.ts"
         }
       },
-      "exportedName": "updatePostAction",
+      "exportedName": "unpublishPostAction",
       "filename": "src/app/dashboard/content/actions.ts"
     },
-    "60a2c2b6f36e69fe09636db7363e0252851ccf7b30": {
-      "workers": {
-        "app/dashboard/content/[id]/edit/page": {
-          "moduleId": 853441,
-          "async": true,
-          "exportedName": "deletePostAction",
-          "filename": "src/app/dashboard/content/actions.ts"
-        }
-      },
-      "exportedName": "deletePostAction",
-      "filename": "src/app/dashboard/content/actions.ts"
-    },
-    "60af4dc5f3930c1cf4f57d5d8dee10086f6b63aeba": {
+    "6068db5c9800aab82bd38d30561827fb54ddeb7962": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
@@ -60,16 +48,28 @@
       "exportedName": "publishPostAction",
       "filename": "src/app/dashboard/content/actions.ts"
     },
-    "60f9ec0bb7af490f4e0d25c5848de0664959d52cb0": {
+    "6080762b2437376b5b18c789880a9e548e0f185d51": {
       "workers": {
         "app/dashboard/content/[id]/edit/page": {
           "moduleId": 853441,
           "async": true,
-          "exportedName": "unpublishPostAction",
+          "exportedName": "deletePostAction",
           "filename": "src/app/dashboard/content/actions.ts"
         }
       },
-      "exportedName": "unpublishPostAction",
+      "exportedName": "deletePostAction",
+      "filename": "src/app/dashboard/content/actions.ts"
+    },
+    "60cdf5161a3d2f8617749d0cef5a35d3e472538770": {
+      "workers": {
+        "app/dashboard/content/[id]/edit/page": {
+          "moduleId": 853441,
+          "async": true,
+          "exportedName": "updatePostAction",
+          "filename": "src/app/dashboard/content/actions.ts"
+        }
+      },
+      "exportedName": "updatePostAction",
       "filename": "src/app/dashboard/content/actions.ts"
     }
   },

@@ -1,6 +1,6 @@
 {
   "node": {
-    "70e285eece6712bae84ae7fd4edea59ffccbaead2c": {
+    "700ac658009ec0ee36c32ade0c5c0db5dd6e540563": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -12,7 +12,7 @@
       "exportedName": "saveJobAction",
       "filename": "src/app/dashboard/jobs/actions.ts"
     },
-    "404a2bc6bc2ebe589ba9bff021c18c2899ec016daf": {
+    "40d16e6b7e08363180eaf962a58c7b463b57298392": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -24,7 +24,7 @@
       "exportedName": "closeJobAction",
       "filename": "src/app/dashboard/jobs/actions.ts"
     },
-    "40a83adceca4b9b5a478997ebd2b5b502a34e5fbe0": {
+    "40769b49b2f3c8656350c3431f5660053fbcb2d73d": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
@@ -36,7 +36,7 @@
       "exportedName": "uploadJobPosterAction",
       "filename": "src/app/dashboard/jobs/actions.ts"
     },
-    "40a070458633df94bc6e9574427c6bbef1403c49c9": {
+    "40e6e628693199d9615ec89553024855236fe2d779": {
       "workers": {
         "app/dashboard/jobs/[id]/page": {
           "moduleId": 601406,
